@@ -1,0 +1,877 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>单词闪卡记忆器</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft Yahei", sans-serif;
+        }
+        body {
+            background-color: #f0f4f8;
+            padding: 20px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 24px;
+        }
+        .container {
+            display: grid;
+            gap: 24px;
+        }
+        .box {
+            background: white;
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+        }
+        .box h2 {
+            font-size: 18px;
+            margin-bottom:16px;
+            color:#34495e;
+        }
+        .form-row{
+            display:flex;
+            gap:10px;
+            flex-wrap:wrap;
+            margin-bottom:12px;
+        }
+        input{
+            flex:1;
+            min-width:140px;
+            padding:10px 12px;
+            border:1px solid #cbd5e1;
+            border-radius:6px;
+            font-size:15px;
+        }
+        button{
+            padding: 10px 18px;
+            border:none;
+            border-radius:6px;
+            cursor:pointer;
+            font-size:15px;
+            transition: 0.2s;
+        }
+        .btn-primary{
+            background-color:#3498db;
+            color:white;
+        }
+        .btn-green{
+            background-color:#27ae60;
+            color:white;
+        }
+        .btn-orange{
+            background-color:#e67e22;
+            color:white;
+        }
+        .btn-red{
+            background-color:#e74c3c;
+            color:white;
+        }
+        .flash-card-area{
+            text-align:center;
+            padding:30px 10px;
+        }
+        .chinese-text{
+            font-size:32px;
+            margin-bottom:12px;
+            min-height:50px;
+        }
+        .pos-text{
+            font-size:20px;
+            color:#555;
+            margin-bottom:16px;
+            min-height:30px;
+        }
+        .phonetic-text{
+            font-size:22px;
+            color:#666;
+            margin-bottom:8px;
+            min-height:30px;
+        }
+        .english-text{
+            font-size:28px;
+            color:#2980b9;
+            margin-bottom:12px;
+            min-height:40px;
+        }
+        .hidden{
+            visibility:hidden;
+        }
+        .file-input{
+            display:none;
+        }
+        .file-label{
+            display:inline-block;
+            background:#9b59b6;
+            color:white;
+            padding:10px 18px;
+            border-radius:6px;
+            cursor:pointer;
+        }
+        .tip{
+            margin-top:8px;
+            font-size:13px;
+            color:#888;
+        }
+        .debug-info{
+            background:#eee;
+            padding:8px;
+            border-radius:6px;
+            font-size:14px;
+            margin:10px 0;
+        }
+        .btn-row{
+            display:flex;
+            gap:12px;
+            justify-content:center;
+            flex-wrap:wrap;
+            margin-top:10px;
+        }
+        /*弹窗样式*/
+        .modal-bg{
+            position:fixed;
+            top:0;
+            left:0;
+            width:100%;
+            height:100%;
+            background:rgba(0,0,0,0.5);
+            display:none;
+            align-items:center;
+            justify-content:center;
+            z-index: 999;
+        }
+        .modal{
+            background:white;
+            padding:25px;
+            border-radius:10px;
+            width: 540px;
+            max-height: 85vh;
+            overflow-y:auto;
+        }
+        .modal h3{
+            margin-bottom: 20px;
+        }
+        .col-item{
+            font-size:17px;
+            margin: 12px 0;
+            display:flex;
+            flex-direction:column;
+        }
+        .col-row{
+            display:flex;
+            align-items:center;
+            gap:8px;
+        }
+        .toggle-text{
+            cursor:pointer;
+        }
+        .word-list-panel{
+            padding-left:28px;
+            margin-top:8px;
+            font-size:14px;
+            color:#444;
+            display:none;
+        }
+        .word-item{
+            margin:4px 0;
+        }
+        .modal-buttons{
+            margin-top: 25px;
+            display:flex;
+            gap:10px;
+            justify-content:flex-end;
+        }
+    </style>
+</head>
+<body>
+    <h1>单词闪卡记忆器</h1>
+    <div class="container">
+        <div class="box">
+            <h2>添加新单词</h2>
+            <div class="form-row">
+                <input id="enInput" placeholder="英文单词" />
+                <input id="phonInput" placeholder="音标（可留空）" />
+                <input id="posInput" placeholder="词性（可留空）" />
+                <input id="cnInput" placeholder="中文释义" />
+            </div>
+            <button class="btn-primary" onclick="addWord()">添加单词</button>
+            <div class="tip">添加后自动保存，刷新页面不会丢失</div>
+        </div>
+        <div class="box">
+            <h2>备份/恢复词库(txt)</h2>
+            <div style="display:flex;gap:12px;flex-wrap:wrap;">
+                <button class="btn-green" onclick="downloadTxt()">下载词库(txt备份)</button>
+                <label class="file-label">
+                    上传txt文件导入
+                    <input id="fileInput" class="file-input" type="file" accept=".txt" onchange="importTxt(event)" />
+                </label>
+                <button class="btn-orange" onclick="openSelectColumnModal()">在词库中选择单词</button>
+            </div>
+            <div class="tip">txt格式：一行一个单词，英文,音标,词性,中文</div>
+        </div>
+        <div class="box flash-card-area">
+            <h2>随机抽卡练习</h2>
+            <div class="debug-info" id="debugPanel"></div>
+            <div class="chinese-text" id="showCn">-- 点击「下一个单词」开始 --</div>
+            <div class="pos-text" id="showPos"></div>
+            <div class="phonetic-text hidden" id="showPhon"></div>
+            <div class="english-text hidden" id="showEn"></div>
+            <div class="btn-row">
+                <button class="btn-primary" onclick="prevWord()">上一个单词</button>
+                <button class="btn-orange" onclick="showAnswer()">显示英文答案</button>
+                <button class="btn-primary" onclick="nextWord()">下一个单词</button>
+                <button class="btn-red" onclick="deleteCurrentWord()">删除当前单词</button>
+            </div>
+        </div>
+    </div>
+    <!-- 列选择弹窗 -->
+    <div class="modal-bg" id="selectModal">
+        <div class="modal">
+            <h3>选择训练的单词列</h3>
+            <div class="col-item">
+                <div class="col-row">
+                    <input type="checkbox" id="col917">
+                    <span class="toggle-text" onclick="togglePanel('panel917')">Issue‑917 (点击查看单词列表)</span>
+                </div>
+                <div class="word-list-panel" id="panel917"></div>
+            </div>
+            <div class="col-item">
+                <div class="col-row">
+                    <input type="checkbox" id="col918">
+                    <span class="toggle-text" onclick="togglePanel('panel918')">Issue‑918 (点击查看单词列表)</span>
+                </div>
+                <div class="word-list-panel" id="panel918"></div>
+            </div>
+            <div class="col-item">
+                <div class="col-row">
+                    <input type="checkbox" id="col919">
+                    <span class="toggle-text" onclick="togglePanel('panel919')">Issue‑919 (点击查看单词列表)</span>
+                </div>
+                <div class="word-list-panel" id="panel919"></div>
+            </div>
+            <div class="col-item">
+                <div class="col-row">
+                    <input type="checkbox" id="col920">
+                    <span class="toggle-text" onclick="togglePanel('panel920')">Issue‑920 (点击查看单词列表)</span>
+                </div>
+                <div class="word-list-panel" id="panel920"></div>
+            </div>
+            <div class="col-item">
+                <div class="col-row">
+                    <input type="checkbox" id="col921">
+                    <span class="toggle-text" onclick="togglePanel('panel921')">Issue‑921 (点击查看单词列表)</span>
+                </div>
+                <div class="word-list-panel" id="panel921"></div>
+            </div>
+            <div class="col-item">
+                <div class="col-row">
+                    <input type="checkbox" id="col922">
+                    <span class="toggle-text" onclick="togglePanel('panel922')">Issue‑922 (点击查看单词列表)</span>
+                </div>
+                <div class="word-list-panel" id="panel922"></div>
+            </div>
+            <div class="col-item">
+                <div class="col-row">
+                    <input type="checkbox" id="col923">
+                    <span class="toggle-text" onclick="togglePanel('panel923')">Issue‑923 (点击查看单词列表)</span>
+                </div>
+                <div class="word-list-panel" id="panel923"></div>
+            </div>
+            <div class="col-item">
+                <div class="col-row">
+                    <input type="checkbox" id="col925">
+                    <span class="toggle-text" onclick="togglePanel('panel925')">Issue‑925 (点击查看单词列表)</span>
+                </div>
+                <div class="word-list-panel" id="panel925"></div>
+            </div>
+            <div class="col-item">
+                <div class="col-row">
+                    <input type="checkbox" id="col928">
+                    <span class="toggle-text" onclick="togglePanel('panel928')">Issue‑928 (点击查看单词列表)</span>
+                </div>
+                <div class="word-list-panel" id="panel928"></div>
+            </div>
+            <div class="modal-buttons">
+                <button class="btn-red" onclick="closeSelectColumnModal()">取消</button>
+                <button class="btn-green" onclick="confirmSelectColumns()">确定选择</button>
+            </div>
+        </div>
+    </div>
+<script>
+const STORAGE_KEY = "wordFlashCardList";
+let wordList = [];
+let currentIndex = 0;
+// 违禁词（仅校验英文输入框，大小写不敏感）
+const forbiddenWords = ["fuck", "gay"];
+
+// 洗牌函数，返回打乱后的副本，不修改原数组
+function shuffle(arr) {
+    const copy = [...arr];
+    for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
+    }
+    return copy;
+}
+
+// ===========9套词库===========
+const Issue917 = [
+{"english":"impressionist","phonetic":"[ɪmˈpreʃənɪst]","pos":"n.","chinese":"印象派画家"},
+{"english":"anniversary","phonetic":"[ˌænɪˈvɜːsəri]","pos":"n.","chinese":"周年纪念（日）"},
+{"english":"amaze","phonetic":"[əˈmeɪz]","pos":"v.","chinese":"惊奇；惊愕"},
+{"english":"impression","phonetic":"[ɪmˈpreʃn]","pos":"n.","chinese":"印象"},
+{"english":"port","phonetic":"[pɔːt]","pos":"n.","chinese":"港口"},
+{"english":"critic","phonetic":"[ˈkrɪtɪk]","pos":"n.","chinese":"批评家，反对者"},
+{"english":"scene","phonetic":"[siːn]","pos":"n.","chinese":"地点，场景，景色"},
+{"english":"bronze","phonetic":"[brɒnz]","pos":"n./adj.","chinese":"青铜(色)；青铜色的"},
+{"english":"richness","phonetic":"[ˈrɪtʃnəs]","pos":"n.","chinese":"丰富，富裕，富饶"},
+{"english":"achieve","phonetic":"[əˈtʃiːv]","pos":"v.","chinese":"实现，达到"},
+{"english":"source","phonetic":"[sɔːs]","pos":"n.","chinese":"根源，源头"},
+{"english":"inspiration","phonetic":"[ˌɪnspəˈreɪʃn]","pos":"n.","chinese":"灵感，鼓舞人心"},
+{"english":"gardener","phonetic":"[ˈɡɑːdnə(r)]","pos":"n.","chinese":"园艺工人"},
+{"english":"cataract","phonetic":"[ˈkætərækt]","pos":"n.","chinese":"(白)内障"},
+{"english":"apart","phonetic":"[əˈpɑːt]","pos":"adv.","chinese":"相隔，分开，分离"},
+{"english":"astronaut","phonetic":"[ˈæstrənɔːt]","pos":"n.","chinese":"宇航员"},
+{"english":"district","phonetic":"[ˈdɪstrɪkt]","pos":"n.","chinese":"地区，行政区"},
+{"english":"program","phonetic":"[ˈprəʊɡræm]","pos":"n.","chinese":"课程，程序，节目"},
+{"english":"scientific","phonetic":"[ˌsaɪənˈtɪfɪk]","pos":"adj.","chinese":"科学（上）的"},
+{"english":"passage","phonetic":"[ˈpæsɪdʒ]","pos":"n.","chinese":"通道"},
+{"english":"steep","phonetic":"[stiːp]","pos":"adj.","chinese":"陡峭的"},
+{"english":"mentally","phonetic":"[ˈmentəli]","pos":"adv.","chinese":"心理上，精神上，智力上"},
+{"english":"track","phonetic":"[træk]","pos":"n.","chinese":"轨道，跑道"},
+{"english":"fuzzy","phonetic":"[ˈfʌzi]","pos":"adj.","chinese":"模糊的，毛茸茸的"},
+{"english":"movement","phonetic":"[ˈmuːvmənt]","pos":"n.","chinese":"运动，活动"},
+{"english":"compare","phonetic":"[kəmˈpeə(r)]","pos":"v.","chinese":"比较"},
+{"english":"European","phonetic":"[ˌjʊərəˈpiːən]","pos":"adj./n.","chinese":"欧洲(人)的；欧洲人"},
+{"english":"battle","phonetic":"[ˈbætl]","pos":"n./v.","chinese":"战役，斗争；奋战"},
+{"english":"loyalty","phonetic":"[ˈlɔɪəlti]","pos":"n.","chinese":"忠诚，忠实"},
+{"english":"warlord","phonetic":"[ˈwɔːlɔːd]","pos":"n.","chinese":"统帅，军阀"},
+{"english":"period","phonetic":"[ˈpɪəriəd]","pos":"n.","chinese":"一段时间，阶段"},
+{"english":"warrior","phonetic":"[ˈwɒriə(r)]","pos":"n.","chinese":"勇士，武士"},
+{"english":"archery","phonetic":"[ˈɑːtʃəri]","pos":"n.","chinese":"射箭"},
+{"english":"jointly","phonetic":"[ˈdʒɔɪntli]","pos":"adv.","chinese":"共同地，联合地"},
+{"english":"establish","phonetic":"[ɪˈstæblɪʃ]","pos":"v.","chinese":"创建，建立"},
+{"english":"campus","phonetic":"[ˈkæmpəs]","pos":"n.","chinese":"校园，校区"},
+{"english":"tariff","phonetic":"[ˈtærɪf]","pos":"n.","chinese":"关税"},
+{"english":"economic","phonetic":"[ˌiːkəˈnɒmɪk]","pos":"adj.","chinese":"经济的"},
+{"english":"version","phonetic":"[ˈvɜːʃn]","pos":"n.","chinese":"版本"}
+];
+const Issue918 = [
+{"english":"criminal","phonetic":"[ˈkrɪmɪnl]","pos":"n./adj.","chinese":"罪犯；犯罪的"},
+{"english":"responsibility","phonetic":"[rɪˌspɒnsəˈbɪləti]","pos":"n.","chinese":"责任，职责"},
+{"english":"punishment","phonetic":"[ˈpʌnɪʃmənt]","pos":"n.","chinese":"惩罚，处罚"},
+{"english":"organization","phonetic":"[ˌɔːɡənaɪˈzeɪʃn]","pos":"n.","chinese":"组织，机构"},
+{"english":"offender","phonetic":"[əˈfendə(r)]","pos":"n.","chinese":"冒犯者；违法者"},
+{"english":"social consensus","phonetic":"[ˌsəʊʃl kənˈsensəs]","pos":"","chinese":"社会共识"},
+{"english":"elementary","phonetic":"[ˌelɪˈmentri]","pos":"adj.","chinese":"初级的；基础的"},
+{"english":"mindset","phonetic":"[ˈmaɪndset]","pos":"n.","chinese":"心态，思维模式"},
+{"english":"prevention measures","phonetic":"[prɪˈvenʃn ˈmeʒəz]","pos":"","chinese":"预防措施"},
+{"english":"protective","phonetic":"[prəˈtektɪv]","pos":"adj.","chinese":"保护的，防护的"},
+{"english":"welfare","phonetic":"[ˈwelfeə(r)]","pos":"n.","chinese":"福利；幸福"},
+{"english":"commit","phonetic":"[kəˈmɪt]","pos":"v.","chinese":"犯（罪/错）；承诺"},
+{"english":"cultivation","phonetic":"[ˌkʌltɪˈveɪʃn]","pos":"n.","chinese":"培养；种植"},
+{"english":"mist","phonetic":"[mɪst]","pos":"n./v.","chinese":"薄雾；下雾"},
+{"english":"lettuce","phonetic":"[ˈletɪs]","pos":"n.","chinese":"生菜，莴苣"},
+{"english":"substrate","phonetic":"[ˈsʌbstreɪt]","pos":"n.","chinese":"基质；底层"},
+{"english":"gravity","phonetic":"[ˈɡrævəti]","pos":"n.","chinese":"重力；严重"},
+{"english":"take a deep breath","phonetic":"","pos":"","chinese":"深呼吸"},
+{"english":"keychain","phonetic":"[ˈkiːtʃeɪn]","pos":"n.","chinese":"钥匙链"},
+{"english":"anxious","phonetic":"[ˈæŋkʃəs]","pos":"adj.","chinese":"焦虑的；渴望的"},
+{"english":"arrange","phonetic":"[əˈreɪndʒ]","pos":"v.","chinese":"安排；整理"},
+{"english":"melt away","phonetic":"","pos":"","chinese":"融化；消散"},
+{"english":"regret doing sth.","phonetic":"","pos":"","chinese":"后悔做过某事"},
+{"english":"gamble","phonetic":"[ˈɡæmbl]","pos":"v./n.","chinese":"赌博；冒险"},
+{"english":"compete","phonetic":"[kəmˈpiːt]","pos":"v.","chinese":"竞争，比赛"},
+{"english":"deputy","phonetic":"[ˈdepjuti]","pos":"n./adj.","chinese":"副手；代理；副的"},
+{"english":"session","phonetic":"[ˈseʃn]","pos":"n.","chinese":"会议；学期"},
+{"english":"economic growth","phonetic":"[ˌiːkəˈnɒmɪk ɡrəʊθ]","pos":"","chinese":"经济增长"},
+{"english":"draft","phonetic":"[drɑːft]","pos":"n./v.","chinese":"草稿；起草"},
+{"english":"deliver","phonetic":"[dɪˈlɪvə(r)]","pos":"v.","chinese":"递送；发表；兑现"},
+{"english":"conflict","phonetic":"[ˈkɒnflɪkt]","pos":"n.","chinese":"冲突，矛盾；冲突"},
+{"english":"weapon","phonetic":"[ˈwepən]","pos":"n.","chinese":"武器，兵器"},
+{"english":"condemn","phonetic":"[kənˈdem]","pos":"v.","chinese":"谴责；判刑"},
+{"english":"authority","phonetic":"[ɔːˈθɒrəti]","pos":"n.","chinese":"权威；权力"},
+{"english":"efficient","phonetic":"[ɪˈfɪʃnt]","pos":"adj.","chinese":"高效的，有能力的"}
+];
+const Issue919 = [
+{"english":"financial","phonetic":"[faɪˈnænʃl]","pos":"adj.","chinese":"财政的，财务的，金融的"},
+{"english":"reality","phonetic":"[riˈæləti]","pos":"n.","chinese":"现实，事实"},
+{"english":"rent","phonetic":"[rent]","pos":"v./n.","chinese":"出租；租金"},
+{"english":"installation","phonetic":"[ˌɪnstəˈleɪʃn]","pos":"n.","chinese":"安装，装置"},
+{"english":"brand","phonetic":"[brænd]","pos":"n.","chinese":"品牌"},
+{"english":"exhibition","phonetic":"[ˌeksɪˈbɪʃn]","pos":"n.","chinese":"展览会，展品"},
+{"english":"lotus","phonetic":"[ˈləʊtəs]","pos":"n.","chinese":"莲花"},
+{"english":"eco‑friendly","phonetic":"[ˌiːkəʊ ˈfrendli]","pos":"adj.","chinese":"环保的"},
+{"english":"anthropology","phonetic":"[ˌænθrəˈpɒlədʒi]","pos":"n.","chinese":"人类学"},
+{"english":"inspiration","phonetic":"[ˌɪnspəˈreɪʃn]","pos":"n.","chinese":"灵感"},
+{"english":"neural","phonetic":"[ˈnjʊərəl]","pos":"adj.","chinese":"神经的"},
+{"english":"influence","phonetic":"[ˈɪnfluəns]","pos":"n./v.","chinese":"影响"},
+{"english":"social media","phonetic":"","pos":"","chinese":"社交媒体"},
+{"english":"neuroscience","phonetic":"[ˈnjʊərəʊsaɪəns]","pos":"n.","chinese":"神经系统科学"},
+{"english":"nervous","phonetic":"[ˈnɜːvəs]","pos":"adj.","chinese":"神经的；紧张的"},
+{"english":"research","phonetic":"[rɪˈsɜːtʃ]","pos":"n./v.","chinese":"研究，调查"},
+{"english":"dopamine","phonetic":"[ˈdəʊpəmiːn]","pos":"n.","chinese":"多巴胺"},
+{"english":"reward","phonetic":"[rɪˈwɔːd]","pos":"n./v.","chinese":"报酬，奖励"},
+{"english":"scroll","phonetic":"[skrəʊl]","pos":"v.","chinese":"刷屏；浏览"},
+{"english":"edited","phonetic":"[ˈedɪtɪd]","pos":"adj.","chinese":"编辑的"},
+{"english":"repetition","phonetic":"[ˌrepəˈtɪʃn]","pos":"n.","chinese":"重复"},
+{"english":"normal","phonetic":"[ˈnɔːml]","pos":"adj.","chinese":"正常的"},
+{"english":"anxiety","phonetic":"[æŋˈzaɪəti]","pos":"n.","chinese":"忧虑，焦虑"},
+{"english":"responsible","phonetic":"[rɪˈspɒnsəbl]","pos":"adj.","chinese":"有责任的"},
+{"english":"anxious","phonetic":"[ˈæŋkʃəs]","pos":"adj.","chinese":"焦虑的，担心的"},
+{"english":"semester","phonetic":"[sɪˈmestə(r)]","pos":"n.","chinese":"学期，半学年"},
+{"english":"committee","phonetic":"[kəˈmɪti]","pos":"n.","chinese":"委员会"},
+{"english":"political","phonetic":"[pəˈlɪtɪkl]","pos":"adj.","chinese":"政治的"},
+{"english":"consultative","phonetic":"[kənˈsʌltətɪv]","pos":"adj.","chinese":"咨询的，顾问的"},
+{"english":"conference","phonetic":"[ˈkɒnfərəns]","pos":"n.","chinese":"专题讨论会"},
+{"english":"measure","phonetic":"[ˈmeʒə(r)]","pos":"n./v.","chinese":"措施；测量"},
+{"english":"region","phonetic":"[ˈriːdʒən]","pos":"n.","chinese":"地区"},
+{"english":"pilot","phonetic":"[ˈpaɪlət]","pos":"n./adj.","chinese":"试验性的方案，驾驶员"},
+{"english":"policy","phonetic":"[ˈpɒləsi]","pos":"n.","chinese":"政策"},
+{"english":"schedule","phonetic":"[ˈʃedjuːl]","pos":"n.","chinese":"工作计划，日程安排"}
+];
+const Issue920 = [
+{"english":"lobster","phonetic":"[ˈlɒbstə(r)]","pos":"n.","chinese":"龙虾"},
+{"english":"artificial intelligence","phonetic":"","pos":"","chinese":"人工智能"},
+{"english":"schedule","phonetic":"[ˈʃedjuːl]","pos":"n./v.","chinese":"日程表；安排"},
+{"english":"regularly","phonetic":"[ˈreɡjələli]","pos":"adv.","chinese":"定期地；经常地"},
+{"english":"hacker","phonetic":"[ˈhækə(r)]","pos":"n.","chinese":"黑客；电脑入侵爱好者"},
+{"english":"gender","phonetic":"[ˈdʒendə(r)]","pos":"n.","chinese":"性别"},
+{"english":"unsafe","phonetic":"[ʌnˈseɪf]","pos":"adj.","chinese":"不安全的；危险的"},
+{"english":"region","phonetic":"[ˈriːdʒən]","pos":"n.","chinese":"地区；区域；行政区"},
+{"english":"globally","phonetic":"[ˈɡləʊbəli]","pos":"adv.","chinese":"全球地"},
+{"english":"basic","phonetic":"[ˈbeɪsɪk]","pos":"adj.","chinese":"基本的；基础的"},
+{"english":"water‑related","phonetic":"[ˈwɔːtə rɪˈleɪtɪd]","pos":"adj.","chinese":"与水相关的"},
+{"english":"equal","phonetic":"[ˈiːkwəl]","pos":"adj.","chinese":"平等的；相等的"},
+{"english":"management","phonetic":"[ˈmænɪdʒmənt]","pos":"n.","chinese":"管理；经营"},
+{"english":"gender equality","phonetic":"","pos":"","chinese":"性别平等"},
+{"english":"bankruptcy","phonetic":"[ˈbæŋkrʌptsi]","pos":"n.","chinese":"破产；倒闭"},
+{"english":"annual","phonetic":"[ˈænjuəl]","pos":"adj.","chinese":"年度的；每年的"},
+{"english":"cancel","phonetic":"[ˈkænsl]","pos":"v.","chinese":"取消；撤销"},
+{"english":"shorten","phonetic":"[ˈʃɔːtn]","pos":"v.","chinese":"缩短，缩减"},
+{"english":"mental and physical health","phonetic":"","pos":"","chinese":"身心健康"},
+{"english":"complicated","phonetic":"[ˈkɒmplɪkeɪtɪd]","pos":"adj.","chinese":"复杂的"},
+{"english":"skip","phonetic":"[skɪp]","pos":"v.","chinese":"跳过；略过；溜走"},
+{"english":"department","phonetic":"[dɪˈpɑːtmənt]","pos":"n.","chinese":"部门；系"},
+{"english":"private","phonetic":"[ˈpraɪvət]","pos":"adj.","chinese":"私人的；私下的"},
+{"english":"process","phonetic":"[ˈprəʊses]","pos":"n.","chinese":"进程；流程；处理"},
+{"english":"hallucination","phonetic":"[həˌluːsɪˈneɪʃn]","pos":"n.","chinese":"幻觉；错觉"},
+{"english":"in addition","phonetic":"","pos":"","chinese":"此外；另外"},
+{"english":"deputy","phonetic":"[ˈdepjuti]","pos":"n./adj.","chinese":"代理人；副职；副的"},
+{"english":"congress","phonetic":"[ˈkɒŋɡres]","pos":"n.","chinese":"国会；代表大会"},
+{"english":"intangible","phonetic":"[ɪnˈtændʒəbl]","pos":"adj.","chinese":"无形的"},
+{"english":"heritage","phonetic":"[ˈherɪtɪdʒ]","pos":"n.","chinese":"遗产；传统"},
+{"english":"criticize","phonetic":"[ˈkrɪtɪsaɪz]","pos":"v.","chinese":"批评；批判；评论"},
+{"english":"idiom","phonetic":"[ˈɪdiəm]","pos":"n.","chinese":"成语；习语"}
+];
+const Issue921 = [
+{"english":"conflict","phonetic":"[ˈkɒnflɪkt]","pos":"n.","chinese":"争执，矛盾心理，冲突"},
+{"english":"strait","phonetic":"[streɪt]","pos":"n.","chinese":"海峡"},
+{"english":"attack","phonetic":"[əˈtæk]","pos":"v.","chinese":"攻击"},
+{"english":"source","phonetic":"[sɔːs]","pos":"n.","chinese":"根源，本源，源头"},
+{"english":"route","phonetic":"[ruːt]","pos":"n.","chinese":"路，航线"},
+{"english":"supply","phonetic":"[səˈplaɪ]","pos":"v.","chinese":"提供；供应"},
+{"english":"crisis","phonetic":"[ˈkraɪsɪs]","pos":"n.","chinese":"危机"},
+{"english":"barrel","phonetic":"[ˈbærəl]","pos":"n.","chinese":"桶"},
+{"english":"agency","phonetic":"[ˈeɪdʒənsi]","pos":"n.","chinese":"服务/代理/经销机构"},
+{"english":"reserve","phonetic":"[rɪˈzɜːv]","pos":"v./n.","chinese":"保留，预订；储备"},
+{"english":"gulf","phonetic":"[ɡʌlf]","pos":"n.","chinese":"海湾"},
+{"english":"fuel","phonetic":"[ˈfjuːəl]","pos":"n.","chinese":"燃料"},
+{"english":"civil","phonetic":"[ˈsɪvl]","pos":"adj.","chinese":"国民的，民用的"},
+{"english":"servant","phonetic":"[ˈsɜːvənt]","pos":"n.","chinese":"仆人，公务员"},
+{"english":"peatland","phonetic":"[ˈpiːtlənd]","pos":"n.","chinese":"泥炭地"},
+{"english":"tropical","phonetic":"[ˈtrɒpɪkl]","pos":"adj.","chinese":"热带的"},
+{"english":"charcoal","phonetic":"[ˈtʃɑːkəʊl]","pos":"n.","chinese":"木炭"},
+{"english":"worsen","phonetic":"[ˈwɜːsn]","pos":"v.","chinese":"(使)变得更坏"},
+{"english":"due to","phonetic":"","pos":"","chinese":"由于；因为"},
+{"english":"drain","phonetic":"[dreɪn]","pos":"v./n.","chinese":"排出；下水道"},
+{"english":"particle","phonetic":"[ˈpɑːtɪkl]","pos":"n.","chinese":"微粒，颗粒"},
+{"english":"greenhouse gases","phonetic":"","pos":"","chinese":"二氧化碳、甲烷等温室气体"},
+{"english":"global warming","phonetic":"","pos":"","chinese":"全球变暖"},
+{"english":"give off","phonetic":"","pos":"","chinese":"散发出，放射出"},
+{"english":"trend","phonetic":"[trend]","pos":"n.","chinese":"趋势"},
+{"english":"sip","phonetic":"[sɪp]","pos":"v./n.","chinese":"呷，一口之量；小口喝"},
+{"english":"uncertainty","phonetic":"[ʌnˈsɜːtnti]","pos":"n.","chinese":"无把握，不确定"},
+{"english":"favorable","phonetic":"[ˈfeɪvərəbl]","pos":"adj.","chinese":"赞成的，给人好印象的，有利的，优惠的"},
+{"english":"netizen","phonetic":"[ˈnetɪzn]","pos":"n.","chinese":"网民"},
+{"english":"decade","phonetic":"[ˈdekeɪd]","pos":"n.","chinese":"十年"},
+{"english":"martial arts","phonetic":"","pos":"","chinese":"武术"},
+{"english":"fossil","phonetic":"[ˈfɒsl]","pos":"n.","chinese":"化石"},
+{"english":"commercial","phonetic":"[kəˈmɜːʃl]","pos":"adj.","chinese":"商业（化）的"},
+{"english":"native","phonetic":"[ˈneɪtɪv]","pos":"adj.","chinese":"出生地的，本地的"}
+];
+const Issue922 = [
+{"english":"boost","phonetic":"[buːst]","pos":"v.","chinese":"推动；促进"},
+{"english":"Canadian","phonetic":"[kəˈneɪdiən]","pos":"adj./n.","chinese":"加拿大；加拿大人"},
+{"english":"structure","phonetic":"[ˈstrʌktʃə(r)]","pos":"n.","chinese":"结构"},
+{"english":"be responsible for","phonetic":"","pos":"","chinese":"对……负责"},
+{"english":"scan","phonetic":"[skæn]","pos":"v./n.","chinese":"浏览；扫描"},
+{"english":"compact","phonetic":"[kəmˈpækt]","pos":"adj.","chinese":"紧密的"},
+{"english":"actual","phonetic":"[ˈæktʃuəl]","pos":"adj.","chinese":"实际的；真实的"},
+{"english":"creativity","phonetic":"[ˌkriːeɪˈtɪvəti]","pos":"n.","chinese":"创造力；创造性"},
+{"english":"frequency","phonetic":"[ˈfriːkwənsi]","pos":"n.","chinese":"频率；频繁"},
+{"english":"signal","phonetic":"[ˈsɪɡnəl]","pos":"n./v.","chinese":"信号；暗号；发信"},
+{"english":"respond to","phonetic":"","pos":"","chinese":"对……作出反应"},
+{"english":"graffiti","phonetic":"[ɡrəˈfiːti]","pos":"n.","chinese":"涂鸦；街头乱画"},
+{"english":"unexpectedly","phonetic":"[ˌʌnɪkˈspektɪdli]","pos":"adv.","chinese":"出乎意料地"},
+{"english":"mystery","phonetic":"[ˈmɪstəri]","pos":"n.","chinese":"神秘；悬疑故事"},
+{"english":"profile","phonetic":"[ˈprəʊfaɪl]","pos":"n.","chinese":"简介；概述"},
+{"english":"discovery","phonetic":"[dɪˈskʌvəri]","pos":"n.","chinese":"发现；发觉"},
+{"english":"identity","phonetic":"[aɪˈdentəti]","pos":"n.","chinese":"身份；认同；特征"},
+{"english":"privacy","phonetic":"[ˈprɪvəsi]","pos":"n.","chinese":"隐私；私密；独处"},
+{"english":"wig","phonetic":"[wɪɡ]","pos":"n.","chinese":"假发"},
+{"english":"private","phonetic":"[ˈpraɪvət]","pos":"adj.","chinese":"私人的；私立的"},
+{"english":"judge","phonetic":"[dʒʌdʒ]","pos":"n.","chinese":"审判；法官"},
+{"english":"tender","phonetic":"[ˈtendə(r)]","pos":"adj.","chinese":"嫩的；脆弱的"},
+{"english":"mission","phonetic":"[ˈmɪʃn]","pos":"n.","chinese":"使命；任务"},
+{"english":"alien","phonetic":"[ˈeɪliən]","pos":"n.","chinese":"外星人；外国人"},
+{"english":"container","phonetic":"[kənˈteɪnə(r)]","pos":"n.","chinese":"容器；集装箱"},
+{"english":"society","phonetic":"[səˈsaɪəti]","pos":"n.","chinese":"社会；社团；协会"},
+{"english":"vaccine","phonetic":"[ˈvæksiːn]","pos":"n.","chinese":"疫苗"},
+{"english":"emergency","phonetic":"[ɪˈmɜːdʒənsi]","pos":"n.","chinese":"紧急情况"},
+{"english":"treatment channels","phonetic":"","pos":"","chinese":"救治渠道；处理途径"},
+{"english":"transportation","phonetic":"[ˌtrænspɔːˈteɪʃn]","pos":"n.","chinese":"交通；交通工具"},
+{"english":"caregiver","phonetic":"[ˈkeəɡɪvə(r)]","pos":"n.","chinese":"看护者；照料者"},
+{"english":"strategic","phonetic":"[strəˈtiːdʒɪk]","pos":"adj.","chinese":"战略的；关键的"},
+{"english":"seeker","phonetic":"[ˈsiːkə(r)]","pos":"n.","chinese":"追求者；探索者"},
+{"english":"description","phonetic":"[dɪˈskrɪpʃn]","pos":"n.","chinese":"描述；形容；说明"}
+];
+const Issue923 = [
+{"english":"endangered","phonetic":"[ɪnˈdeɪndʒəd]","pos":"adj.","chinese":"濒危的，濒于灭绝的"},
+{"english":"illegal","phonetic":"[ɪˈliːɡl]","pos":"adj.","chinese":"不合法的"},
+{"english":"pangolin","phonetic":"[ˈpæŋɡəlɪn]","pos":"n.","chinese":"穿山甲"},
+{"english":"disappointed","phonetic":"[ˌdɪsəˈpɔɪntɪd]","pos":"adj.","chinese":"失望的，灰心的"},
+{"english":"trade","phonetic":"[treɪd]","pos":"n./v.","chinese":"贸易，交易；做生意"},
+{"english":"official","phonetic":"[əˈfɪʃl]","pos":"adj./n.","chinese":"官方的，公务的；官员"},
+{"english":"pressure","phonetic":"[ˈpreʃə(r)]","pos":"n./v.","chinese":"压力，气压；强迫"},
+{"english":"professional","phonetic":"[prəˈfeʃənl]","pos":"adj./n.","chinese":"专业的；专业人士"},
+{"english":"critically","phonetic":"[ˈkrɪtɪkli]","pos":"adv.","chinese":"批判地，极度地"},
+{"english":"give birth","phonetic":"","pos":"","chinese":"使诞生，生（孩子）"},
+{"english":"proof","phonetic":"[pruːf]","pos":"n.","chinese":"证明，检验，证据"},
+{"english":"non‑primate","phonetic":"","pos":"n.","chinese":"非灵长类动物"},
+{"english":"drone","phonetic":"[drəʊn]","pos":"n.","chinese":"无人机"},
+{"english":"behavior","phonetic":"[bɪˈheɪvjə(r)]","pos":"n.","chinese":"行为"},
+{"english":"female","phonetic":"[ˈfiːmeɪl]","pos":"adj./n.","chinese":"女性的，雌性的；女性"},
+{"english":"male","phonetic":"[meɪl]","pos":"adj./n.","chinese":"男性的，雄性的；雄性动物"},
+{"english":"ban","phonetic":"[bæn]","pos":"v./n.","chinese":"禁止，取缔；禁令"},
+{"english":"obesity","phonetic":"[əʊˈbiːsəti]","pos":"n.","chinese":"肥胖"},
+{"english":"simply","phonetic":"[ˈsɪmpli]","pos":"adv.","chinese":"仅仅，简直是"},
+{"english":"shift","phonetic":"[ʃɪft]","pos":"v./n.","chinese":"变换，转移；轮班"},
+{"english":"promote","phonetic":"[prəˈməʊt]","pos":"v.","chinese":"促进，促销"},
+{"english":"brand","phonetic":"[brænd]","pos":"n.","chinese":"品牌"},
+{"english":"logo","phonetic":"[ˈləʊɡəʊ]","pos":"n.","chinese":"（某公司或机构的）标识"},
+{"english":"nanny","phonetic":"[ˈnæni]","pos":"n.","chinese":"（儿童的）保姆"},
+{"english":"policy","phonetic":"[ˈpɒləsi]","pos":"n.","chinese":"政策，策略"},
+{"english":"chief","phonetic":"[tʃiːf]","pos":"n./adj.","chinese":"负责人；主要的，首席的"},
+{"english":"value","phonetic":"[ˈvæljuː]","pos":"n./v.","chinese":"价值；重视"},
+{"english":"attractive","phonetic":"[əˈtræktɪv]","pos":"adj.","chinese":"有魅力的，吸引人的"},
+{"english":"unify","phonetic":"[ˈjuːnɪfaɪ]","pos":"v.","chinese":"使联合，使相同"},
+{"english":"region","phonetic":"[ˈriːdʒən]","pos":"n.","chinese":"地区，行政区域"},
+{"english":"rank","phonetic":"[ræŋk]","pos":"n./v.","chinese":"地位，级别；分等级，排列"},
+{"english":"evaluate","phonetic":"[ɪˈvæljueɪt]","pos":"v.","chinese":"估计"},
+{"english":"in favor of","phonetic":"","pos":"","chinese":"赞成/支持（某人或某事物）"},
+{"english":"authority","phonetic":"[ɔːˈθɒrəti]","pos":"n.","chinese":"当局，当权者；权力，权限"},
+{"english":"performance","phonetic":"[pəˈfɔːməns]","pos":"n.","chinese":"表演，表现"},
+{"english":"overall","phonetic":"[ˌəʊvərˈɔːl]","pos":"adj./adv.","chinese":"全面的，总体的；全部，总体上"}
+];
+const Issue925 = [
+{"english":"dusty","phonetic":"[ˈdʌsti]","pos":"adj.","chinese":"布满灰尘的"},
+{"english":"particle","phonetic":"[ˈpɑːtɪkl]","pos":"n.","chinese":"微粒，颗粒"},
+{"english":"continent","phonetic":"[ˈkɒntɪnənt]","pos":"n.","chinese":"大陆，欧洲大陆"},
+{"english":"asthma","phonetic":"[ˈæsmə]","pos":"n.","chinese":"气喘，哮喘"},
+{"english":"responsible","phonetic":"[rɪˈspɒnsəbl]","pos":"adj.","chinese":"有责任的"},
+{"english":"reflect","phonetic":"[rɪˈflekt]","pos":"v.","chinese":"照出（影像），反映"},
+{"english":"melt","phonetic":"[melt]","pos":"v.","chinese":"（使）熔化，融化"},
+{"english":"item","phonetic":"[ˈaɪtəm]","pos":"n.","chinese":"条款，项目，一件商品（物品）"},
+{"english":"bill","phonetic":"[bɪl]","pos":"n.","chinese":"账单，议案"},
+{"english":"vote","phonetic":"[vəʊt]","pos":"v./n.","chinese":"（选）票"},
+{"english":"relic","phonetic":"[ˈrelɪk]","pos":"n.","chinese":"遗产，遗物"},
+{"english":"private","phonetic":"[ˈpraɪvət]","pos":"adj.","chinese":"私用的，私营的，个人的"},
+{"english":"entire","phonetic":"[ɪnˈtaɪə(r)]","pos":"adj.","chinese":"全部的，整个的"},
+{"english":"folk","phonetic":"[fəʊk]","pos":"n./adj.","chinese":"人们，民间音乐；民俗的，大众的"},
+{"english":"canal","phonetic":"[kəˈnæl]","pos":"n.","chinese":"运河"},
+{"english":"capture","phonetic":"[ˈkæptʃə(r)]","pos":"v.","chinese":"捕捉"},
+{"english":"inheritor","phonetic":"[ɪnˈherɪtə(r)]","pos":"n.","chinese":"继承人，后继者"},
+{"english":"intangible cultural heritage","phonetic":"","pos":"","chinese":"非物质文化遗产"},
+{"english":"smooth","phonetic":"[smuːð]","pos":"v./adj.","chinese":"使光滑，均匀涂抹，安抚"},
+{"english":"magnet","phonetic":"[ˈmæɡnət]","pos":"n.","chinese":"磁铁，磁石"},
+{"english":"animation","phonetic":"[ˌænɪˈmeɪʃn]","pos":"n.","chinese":"动画片，活力"},
+{"english":"hit","phonetic":"[hɪt]","pos":"v./n.","chinese":"打击，击中，成功而轰动一时的事/人"},
+{"english":"prize","phonetic":"[praɪz]","pos":"n.","chinese":"奖品"},
+{"english":"philosopher","phonetic":"[fəˈlɒsəfə(r)]","pos":"n.","chinese":"哲学家，思想家"},
+{"english":"unique","phonetic":"[juˈniːk]","pos":"adj.","chinese":"唯一的，独特的，特有的"},
+{"english":"original","phonetic":"[əˈrɪdʒənl]","pos":"n./adj.","chinese":"原件，原稿"},
+{"english":"imagination","phonetic":"[ɪˌmædʒɪˈneɪʃn]","pos":"n.","chinese":"想象（力）"},
+{"english":"protein","phonetic":"[ˈprəʊtiːn]","pos":"n.","chinese":"蛋白（质）"},
+{"english":"slang","phonetic":"[slæŋ]","pos":"n.","chinese":"俚语"},
+{"english":"bitter‑sweetness","phonetic":"","pos":"n.","chinese":"苦中带甜"},
+{"english":"conference","phonetic":"[ˈkɒnfərəns]","pos":"n.","chinese":"专题讨论会，正式商谈"},
+{"english":"exact","phonetic":"[ɪɡˈzækt]","pos":"adj.","chinese":"精确的，确切的，严谨的"},
+{"english":"poison","phonetic":"[ˈpɔɪzn]","pos":"n./v.","chinese":"毒物，毒药；毒害"},
+{"english":"best‑selling","phonetic":"","pos":"adj.","chinese":"最畅销的"},
+{"english":"archaeologist","phonetic":"[ˌɑːkiˈɒlədʒɪst]","pos":"n.","chinese":"考古学家"},
+{"english":"era","phonetic":"[ˈɪərə]","pos":"n.","chinese":"时代，年代，时期"},
+{"english":"literary","phonetic":"[ˈlɪtərəri]","pos":"adj.","chinese":"文学的"},
+{"english":"instinct","phonetic":"[ˈɪnstɪŋkt]","pos":"n.","chinese":"本能，天性"},
+{"english":"fortune","phonetic":"[ˈfɔːtʃuːn]","pos":"n.","chinese":"财富，时运"},
+{"english":"witness","phonetic":"[ˈwɪtnəs]","pos":"n./v.","chinese":"目击者；见证"}
+];
+const Issue928 = [
+{"english":"salty","phonetic":"[ˈsɔːlti]","pos":"adj.","chinese":"咸的，含盐的"},
+{"english":"advantage","phonetic":"[ədˈvɑːntɪdʒ]","pos":"n./v.","chinese":"优势；有利于"},
+{"english":"crab","phonetic":"[kræb]","pos":"n.","chinese":"螃蟹"},
+{"english":"cancer","phonetic":"[ˈkænsə(r)]","pos":"n.","chinese":"癌症"},
+{"english":"evaporate","phonetic":"[ɪˈvæpəreɪt]","pos":"v.","chinese":"(使)蒸发"},
+{"english":"crust","phonetic":"[krʌst]","pos":"n.","chinese":"硬外壳"},
+{"english":"harden","phonetic":"[ˈhɑːdn]","pos":"v.","chinese":"(使)变硬"},
+{"english":"agriculture","phonetic":"[ˈæɡrɪkʌltʃə(r)]","pos":"n.","chinese":"农业"},
+{"english":"be sensitive to...","phonetic":"","pos":"","chinese":"对……敏感"},
+{"english":"keep an eye on ...","phonetic":"","pos":"","chinese":"密切关注……"},
+{"english":"temperature","phonetic":"[ˈtemprətʃə(r)]","pos":"n.","chinese":"温度，气温"},
+{"english":"facility","phonetic":"[fəˈsɪləti]","pos":"n.","chinese":"设施，设备"},
+{"english":"leash","phonetic":"[liːʃ]","pos":"n./v.","chinese":"拴狗链；拴住"},
+{"english":"sharply","phonetic":"[ˈʃɑːpli]","pos":"adv.","chinese":"急剧地；严厉地"},
+{"english":"pet‑related","phonetic":"","pos":"adj.","chinese":"与宠物相关的"},
+{"english":"ignore","phonetic":"[ɪɡˈnɔː(r)]","pos":"v.","chinese":"忽视"},
+{"english":"allergic","phonetic":"[əˈlɜːdʒɪk]","pos":"adj.","chinese":"对……过敏的"},
+{"english":"requirement","phonetic":"[rɪˈkwaɪəmənt]","pos":"n.","chinese":"要求，必要条件"},
+{"english":"improvement","phonetic":"[ɪmˈpruːvmənt]","pos":"n.","chinese":"改善"},
+{"english":"license","phonetic":"[ˈlaɪsns]","pos":"n.","chinese":"执照，许可证"},
+{"english":"Toronto","phonetic":"[təˈrɒntəʊ]","pos":"n.","chinese":"多伦多"},
+{"english":"residential","phonetic":"[ˌrezɪˈdenʃl]","pos":"adj.","chinese":"居民区的"},
+{"english":"Greece","phonetic":"[ɡriːs]","pos":"n.","chinese":"希腊"},
+{"english":"historic","phonetic":"[hɪˈstɒrɪk]","pos":"adj.","chinese":"历史的"},
+{"english":"site","phonetic":"[saɪt]","pos":"n.","chinese":"遗址，场所"},
+{"english":"backpack","phonetic":"[ˈbækpæk]","pos":"n.","chinese":"背包"},
+{"english":"furniture","phonetic":"[ˈfɜːnɪtʃə(r)]","pos":"n.","chinese":"家具"},
+{"english":"steadily","phonetic":"[ˈstedɪli]","pos":"adv.","chinese":"逐渐地，稳定地"},
+{"english":"breakthrough","phonetic":"[ˈbreɪkθruː]","pos":"n.","chinese":"突破，重大进展"},
+{"english":"bend","phonetic":"[bend]","pos":"v./n.","chinese":"弯曲；拐弯"},
+{"english":"boo","phonetic":"[buː]","pos":"v.","chinese":"发嘘声，喝倒彩"},
+{"english":"unwilling","phonetic":"[ʌnˈwɪlɪŋ]","pos":"adj.","chinese":"不情愿的"}
+];
+//映射表
+const poolMap = {
+    panel917:Issue917,
+    panel918:Issue918,
+    panel919:Issue919,
+    panel920:Issue920,
+    panel921:Issue921,
+    panel922:Issue922,
+    panel923:Issue923,
+    panel925:Issue925,
+    panel928:Issue928
+};
+// 渲染折叠面板单词预览
+function renderPanelWords(panelId, wordArray){
+    const panel = document.getElementById(panelId);
+    if(panel.innerHTML !== "") return;
+    let html = "";
+    wordArray.forEach(w=>{
+        html += `<div class="word-item">${w.english} — ${w.chinese}</div>`;
+    });
+    panel.innerHTML = html;
+}
+// 展开收起切换
+function togglePanel(panelId){
+    const panel = document.getElementById(panelId);
+    if(panel.style.display === "block"){
+        panel.style.display = "none";
+    }else{
+        panel.style.display = "block";
+        renderPanelWords(panelId, poolMap[panelId]);
+    }
+}
+//弹窗
+function openSelectColumnModal(){
+    document.getElementById('selectModal').style.display='flex';
+    renderPanelWords('panel917',Issue917);
+    renderPanelWords('panel918',Issue918);
+    renderPanelWords('panel919',Issue919);
+    renderPanelWords('panel920',Issue920);
+    renderPanelWords('panel921',Issue921);
+    renderPanelWords('panel922',Issue922);
+    renderPanelWords('panel923',Issue923);
+    renderPanelWords('panel925',Issue925);
+    renderPanelWords('panel928',Issue928);
+}
+function closeSelectColumnModal(){
+    document.getElementById('selectModal').style.display='none';
+}
+// 去重函数：四项全部相同才算重复
+function deduplicate(arr){
+    const seen = new Set();
+    const res = [];
+    arr.forEach(item=>{
+        const key = `${item.english}||${item.phonetic}||${item.pos}||${item.chinese}`;
+        if(!seen.has(key)){
+            seen.add(key);
+            res.push(item);
+        }
+    });
+    return res;
+}
+function confirmSelectColumns(){
+    let pool=[];
+    if(document.getElementById('col917').checked) pool=pool.concat(Issue917);
+    if(document.getElementById('col918').checked) pool=pool.concat(Issue918);
+    if(document.getElementById('col919').checked) pool=pool.concat(Issue919);
+    if(document.getElementById('col920').checked) pool=pool.concat(Issue920);
+    if(document.getElementById('col921').checked) pool=pool.concat(Issue921);
+    if(document.getElementById('col922').checked) pool=pool.concat(Issue922);
+    if(document.getElementById('col923').checked) pool=pool.concat(Issue923);
+    if(document.getElementById('col925').checked) pool=pool.concat(Issue925);
+    if(document.getElementById('col928').checked) pool=pool.concat(Issue928);
+    if(pool.length===0){
+        alert("请至少勾选一列");
+        return;
+    }
+    pool = deduplicate(pool);
+    pool = shuffle(pool);
+    wordList=pool;
+    currentIndex=0;
+    saveWords();
+    renderCard();
+    closeSelectColumnModal();
+}
+//存储
+function loadWords(){
+    const raw=localStorage.getItem(STORAGE_KEY);
+    if(raw) wordList=JSON.parse(raw);
+    else wordList=[];
+    currentIndex=0;
+}
+function saveWords(){
+    localStorage.setItem(STORAGE_KEY,JSON.stringify(wordList));
+}
+//卡片
+function renderCard(){
+    if(wordList.length===0){
+        document.getElementById('showCn').innerText="词库为空";
+        document.getElementById('showPos').innerText="";
+        document.getElementById('showPhon').className="phonetic-text hidden";
+        document.getElementById('showEn').className="english-text hidden";
+        document.getElementById('debugPanel').innerText="";
+        return;
+    }
+    const w=wordList[currentIndex];
+    document.getElementById('showCn').innerText=w.chinese;
+    document.getElementById('showPos').innerText=w.pos;
+    document.getElementById('showPhon').innerText=w.phonetic;
+    document.getElementById('showPhon').className="phonetic-text hidden";
+    document.getElementById('showEn').innerText=w.english;
+    document.getElementById('showEn').className="english-text hidden";
+    document.getElementById('debugPanel').innerText=`第 ${currentIndex+1}/${wordList.length} 个单词`;
+}
+function showAnswer(){
+    document.getElementById('showPhon').classList.remove('hidden');
+    document.getElementById('showEn').classList.remove('hidden');
+}
+function nextWord(){
+    if(wordList.length===0) return;
+    // 已经是最后一个单词，点击下一个 → 重新洗牌，开启新一轮
+    if(currentIndex >= wordList.length - 1){
+        wordList = shuffle(wordList);
+        currentIndex = 0;
+        saveWords();
+        renderCard();
+        return;
+    }
+    currentIndex = currentIndex + 1;
+    renderCard();
+}
+function prevWord(){
+    if(wordList.length===0) return;
+    if(currentIndex > 0){
+        currentIndex--;
+    }else{
+        currentIndex = wordList.length - 1;
+    }
+    renderCard();
+}
+function deleteCurrentWord(){
+    if(wordList.length===0) return;
+    wordList.splice(currentIndex,1);
+    if(currentIndex>=wordList.length) currentIndex=Math.max(0,wordList.length-1);
+    saveWords();
+    renderCard();
+}
+//添加单词（增加违禁词校验）
+function addWord(){
+    const enRaw = document.getElementById('enInput').value.trim();
+    const en = enRaw.toLowerCase();
+    const ph=document.getElementById('phonInput').value.trim();
+    const pos=document.getElementById('posInput').value.trim();
+    const cn=document.getElementById('cnInput').value.trim();
+    // 违禁词校验英文输入，大小写不敏感
+    for(let bad of forbiddenWords){
+        if(en.includes(bad)){
+            alert("无效操作");
+            return;
+        }
+    }
+    if(!enRaw||!cn){
+        alert("英文和中文释义不能为空");
+        return;
+    }
+    wordList.push({english:enRaw,phonetic:ph,pos:pos,chinese:cn});
+    saveWords();
+    document.getElementById('enInput').value='';
+    document.getElementById('phonInput').value='';
+    document.getElementById('posInput').value='';
+    document.getElementById('cnInput').value='';
+    renderCard();
+}
+//导出txt
+function downloadTxt(){
+    let text="";
+    wordList.forEach(w=>{
+        text+=`${w.english},${w.phonetic},${w.pos},${w.chinese}\n`;
+    });
+    const blob=new Blob([text],{type:'text/plain'});
+    const a=document.createElement('a');
+    a.href=URL.createObjectURL(blob);
+    a.download="wordlist.txt";
+    a.click();
+}
+//导入txt
+function importTxt(evt){
+    const file=evt.target.files[0];
+    if(!file) return;
+    const reader=new FileReader();
+    reader.onload=e=>{
+        const lines=e.target.result.split('\n');
+        lines.forEach(line=>{
+            const arr=line.split(',');
+            if(arr.length>=4){
+                wordList.push({
+                    english:arr[0].trim(),
+                    phonetic:arr[1].trim(),
+                    pos:arr[2].trim(),
+                    chinese:arr[3].trim()
+                });
+            }
+        });
+        saveWords();
+        renderCard();
+        alert("导入完成");
+    };
+    reader.readAsText(file);
+    evt.target.value='';
+}
+window.onload=()=>{
+    loadWords();
+    renderCard();
+};
+</script>
+</body>
+</html>
+

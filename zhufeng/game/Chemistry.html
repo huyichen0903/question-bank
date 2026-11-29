@@ -1,0 +1,825 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>元素闪卡记忆器 · 前20号元素</title>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Microsoft Yahei", "PingFang SC", sans-serif;
+    }
+    body {
+        background-color: #f0f4f8;
+        padding: 20px;
+        max-width: 900px;
+        margin: 0 auto;
+    }
+    h1 {
+        text-align: center;
+        color: #2c3e50;
+        margin-bottom: 6px;
+        font-size: 24px;
+    }
+    .subtitle {
+        text-align: center;
+        color: #7f8c9a;
+        font-size: 13px;
+        margin-bottom: 24px;
+    }
+    .container {
+        display: grid;
+        gap: 20px;
+    }
+    .box {
+        background: white;
+        border-radius: 14px;
+        padding: 20px;
+        box-shadow: 0 2px 12px rgba(15, 23, 42, 0.07);
+    }
+    .box h2 {
+        font-size: 17px;
+        margin-bottom: 16px;
+        color: #34495e;
+    }
+    .form-row {
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+        margin-bottom: 12px;
+    }
+    input {
+        flex: 1;
+        min-width: 120px;
+        padding: 10px 12px;
+        border: 1px solid #cbd5e1;
+        border-radius: 6px;
+        font-size: 15px;
+        outline: none;
+        transition: border-color .15s, box-shadow .15s;
+    }
+    input:focus {
+        border-color: #3498db;
+        box-shadow: 0 0 0 3px rgba(52, 152, 219, .13);
+    }
+    button {
+        padding: 10px 18px;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        font-size: 15px;
+        transition: 0.2s;
+        font-family: inherit;
+    }
+    button:active { transform: scale(.97); }
+    .btn-primary { background-color: #3498db; color: white; }
+    .btn-primary:hover { background-color: #2b86c5; }
+    .btn-green { background-color: #27ae60; color: white; }
+    .btn-green:hover { background-color: #219a52; }
+    .btn-orange { background-color: #e67e22; color: white; }
+    .btn-orange:hover { background-color: #cf6d17; }
+    .btn-red { background-color: #e74c3c; color: white; }
+    .btn-red:hover { background-color: #cc3b2c; }
+
+    /* ===== 闪卡区 ===== */
+    .flash-card-area {
+        text-align: center;
+        padding: 22px 20px;
+    }
+    .debug-info {
+        display: inline-block;
+        background: #eef2ff;
+        color: #4338ca;
+        font-size: 13px;
+        padding: 5px 14px;
+        border-radius: 99px;
+        margin-bottom: 12px;
+    }
+    .progress-bar {
+        height: 6px;
+        background: #e8eef8;
+        border-radius: 99px;
+        margin: 0 auto 20px;
+        max-width: 380px;
+        overflow: hidden;
+    }
+    .progress-fill {
+        height: 100%;
+        width: 0;
+        background: linear-gradient(90deg, #60a5fa, #4f46e5);
+        border-radius: 99px;
+        transition: width .25s;
+    }
+
+    /* 提示模式切换 */
+    .mode-switch {
+        display: flex;
+        justify-content: center;
+        gap: 8px;
+        margin-bottom: 20px;
+        flex-wrap: wrap;
+    }
+    .mode-btn {
+        padding: 7px 16px;
+        border: 1.5px solid #dbe3ef;
+        background: #fff;
+        color: #475569;
+        border-radius: 99px;
+        font-size: 13px;
+        cursor: pointer;
+        transition: all .18s;
+        font-family: inherit;
+    }
+    .mode-btn:hover { border-color: #a5b4fc; color: #4338ca; }
+    .mode-btn.active {
+        background: #4f46e5;
+        border-color: #4f46e5;
+        color: #fff;
+        box-shadow: 0 3px 10px rgba(79, 70, 229, .25);
+    }
+    .mode-btn.mixed.active {
+        background: linear-gradient(135deg, #f59e0b, #ec4899);
+        border-color: transparent;
+        box-shadow: 0 3px 12px rgba(236, 72, 153, .3);
+    }
+
+    /* 提示区 */
+    .prompt-label {
+        font-size: 12px;
+        color: #94a3b8;
+        letter-spacing: 2px;
+        margin-bottom: 6px;
+    }
+    .prompt-value {
+        font-size: 56px;
+        font-weight: 700;
+        line-height: 1.15;
+        min-height: 78px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 22px;
+        letter-spacing: 2px;
+        word-break: break-all;
+        color: #1e293b;
+    }
+    .prompt-value.cn     { color: #1e293b; }
+    .prompt-value.symbol {
+        font-family: Georgia, "Times New Roman", serif;
+        color: #2980b9;
+    }
+    .prompt-value.number { color: #8e44ad; }
+
+    /* 答案区 */
+    .answer-area {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        align-items: center;
+        min-height: 118px;
+    }
+    .answer-line {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: opacity .2s;
+    }
+    .answer-big {
+        font-size: 44px;
+        font-weight: 700;
+        line-height: 1.15;
+        letter-spacing: 1px;
+    }
+    .answer-big.symbol {
+        font-family: Georgia, "Times New Roman", serif;
+        color: #2980b9;
+    }
+    .answer-big.cn { color: #1e293b; }
+    .answer-mid {
+        font-size: 22px;
+        color: #475569;
+    }
+    .answer-mid.symbol {
+        font-family: Georgia, "Times New Roman", serif;
+        color: #2980b9;
+    }
+    .answer-small {
+        font-size: 17px;
+        color: #64748b;
+    }
+    .hidden { visibility: hidden; }
+
+    .btn-row {
+        display: flex;
+        gap: 12px;
+        justify-content: center;
+        flex-wrap: wrap;
+        margin-top: 14px;
+    }
+
+    /* ===== 文件上传 ===== */
+    .file-input { display: none; }
+    .file-label {
+        display: inline-block;
+        background: #9b59b6;
+        color: white;
+        padding: 10px 18px;
+        border-radius: 6px;
+        cursor: pointer;
+        font-size: 15px;
+        transition: .2s;
+    }
+    .file-label:hover { background: #8a4ba6; }
+    .tip {
+        margin-top: 10px;
+        font-size: 13px;
+        color: #888;
+        line-height: 1.6;
+    }
+
+    /* ===== 弹窗 ===== */
+    .modal-bg {
+        position: fixed;
+        top: 0; left: 0;
+        width: 100%; height: 100%;
+        background: rgba(0, 0, 0, 0.5);
+        display: none;
+        align-items: center;
+        justify-content: center;
+        z-index: 999;
+        padding: 16px;
+    }
+    .modal {
+        background: white;
+        padding: 25px;
+        border-radius: 12px;
+        width: 540px;
+        max-width: 100%;
+        max-height: 85vh;
+        overflow-y: auto;
+    }
+    .modal h3 { margin-bottom: 6px; color: #2c3e50; }
+    .modal .modal-sub { font-size: 13px; color: #94a3b8; margin-bottom: 18px; }
+    .col-item {
+        font-size: 16px;
+        margin: 12px 0;
+        display: flex;
+        flex-direction: column;
+    }
+    .col-row {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+    .col-row input[type="checkbox"] {
+        flex: none;
+        width: 17px;
+        height: 17px;
+        accent-color: #3498db;
+        cursor: pointer;
+    }
+    .toggle-text { cursor: pointer; user-select: none; }
+    .toggle-text:hover { color: #3498db; }
+    .word-list-panel {
+        padding-left: 28px;
+        margin-top: 8px;
+        font-size: 14px;
+        color: #555;
+        display: none;
+    }
+    .word-item { margin: 4px 0; }
+    .word-item b { color: #2980b9; font-family: Georgia, serif; }
+    .modal-buttons {
+        margin-top: 25px;
+        display: flex;
+        gap: 10px;
+        justify-content: flex-end;
+    }
+</style>
+</head>
+<body>
+
+<h1>元素闪卡记忆器</h1>
+<p class="subtitle">前 20 号元素 · 中文名 / 符号 / 原子序数 / 常见化合价</p>
+
+<div class="container">
+
+    <!-- 1. 添加元素 -->
+    <div class="box">
+        <h2>添加新元素</h2>
+        <div class="form-row">
+            <input id="cnInput"  placeholder="中文名（如：氢）" />
+            <input id="symInput" placeholder="英文符号（如：H）" />
+            <input id="zInput"   placeholder="原子序数（如：1）" type="number" min="1" max="118" />
+            <input id="valInput" placeholder="常见化合价（如：+1、-1）" />
+        </div>
+        <button class="btn-primary" onclick="addElement()">添加元素</button>
+        <div class="tip">添加后自动保存，刷新页面不会丢失</div>
+    </div>
+
+    <!-- 2. 备份 / 恢复 -->
+    <div class="box">
+        <h2>备份 / 恢复词库（txt）</h2>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;">
+            <button class="btn-green" onclick="downloadTxt()">下载词库（txt备份）</button>
+            <label class="file-label">
+                上传txt文件导入
+                <input id="fileInput" class="file-input" type="file" accept=".txt" onchange="importTxt(event)" />
+            </label>
+            <button class="btn-orange" onclick="openSelectModal()">在词库中选择元素</button>
+        </div>
+        <div class="tip">txt格式：一行一个元素 —— 中文名,英文符号,原子序数,常见化合价</div>
+    </div>
+
+    <!-- 3. 闪卡练习 -->
+    <div class="box flash-card-area">
+        <h2>随机抽卡练习</h2>
+        <div class="debug-info" id="debugPanel"></div>
+        <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+
+        <!-- 提示模式切换 -->
+        <div class="mode-switch" id="modeSwitch">
+            <button class="mode-btn active" data-mode="cn">提示：中文名</button>
+            <button class="mode-btn" data-mode="z">提示：原子序数</button>
+            <button class="mode-btn" data-mode="sym">提示：英文符号</button>
+            <button class="mode-btn mixed" data-mode="mixed">🎲 混合模式</button>
+        </div>
+
+        <div class="prompt-label" id="promptLabel">提示 · 中文名</div>
+        <div class="prompt-value cn" id="promptValue">-- 点击「下一个元素」开始 --</div>
+
+        <div class="answer-area" id="answerArea">
+            <div class="answer-line answer-big symbol hidden" id="ans1"></div>
+            <div class="answer-line answer-mid hidden"          id="ans2"></div>
+            <div class="answer-line answer-small hidden"        id="ans3"></div>
+        </div>
+
+        <div class="btn-row">
+            <button class="btn-primary" onclick="prevWord()">上一个元素</button>
+            <button class="btn-orange"  onclick="showAnswer()">显示答案</button>
+            <button class="btn-primary" onclick="nextWord()">下一个元素</button>
+            <button class="btn-red"     onclick="deleteCurrentWord()">删除当前元素</button>
+        </div>
+        <div class="tip">快捷键：空格 = 显示答案 ／ → = 下一个 ／ ← = 上一个</div>
+    </div>
+
+</div>
+
+<!-- ===== 选择词库弹窗 ===== -->
+<div class="modal-bg" id="selectModal">
+    <div class="modal">
+        <h3>选择要训练的元素分组</h3>
+        <p class="modal-sub">可多选；点击文字可展开查看该组元素列表</p>
+        <div id="modalBody"></div>
+        <div class="modal-buttons">
+            <button class="btn-red"   onclick="closeSelectModal()">取消</button>
+            <button class="btn-green" onclick="confirmSelect()">确定选择</button>
+        </div>
+    </div>
+</div>
+
+<script>
+/* =========================================================
+   1. 数据
+   ========================================================= */
+const STORAGE_KEY = 'elementFlashCardList';
+const MODE_KEY    = 'elementPromptMode';
+
+const ALL_ELEMENTS = [
+    { cn:'氢', sym:'H',  z:1,  val:'+1、-1' },
+    { cn:'氦', sym:'He', z:2,  val:'0' },
+    { cn:'锂', sym:'Li', z:3,  val:'+1' },
+    { cn:'铍', sym:'Be', z:4,  val:'+2' },
+    { cn:'硼', sym:'B',  z:5,  val:'+3' },
+    { cn:'碳', sym:'C',  z:6,  val:'+4、+2、-4' },
+    { cn:'氮', sym:'N',  z:7,  val:'+5、+4、+3、+2、+1、-3' },
+    { cn:'氧', sym:'O',  z:8,  val:'-2' },
+    { cn:'氟', sym:'F',  z:9,  val:'-1' },
+    { cn:'氖', sym:'Ne', z:10, val:'0' },
+    { cn:'钠', sym:'Na', z:11, val:'+1' },
+    { cn:'镁', sym:'Mg', z:12, val:'+2' },
+    { cn:'铝', sym:'Al', z:13, val:'+3' },
+    { cn:'硅', sym:'Si', z:14, val:'+4、-4' },
+    { cn:'磷', sym:'P',  z:15, val:'+5、+3、-3' },
+    { cn:'硫', sym:'S',  z:16, val:'+6、+4、-2' },
+    { cn:'氯', sym:'Cl', z:17, val:'+7、+5、+3、+1、-1' },
+    { cn:'氩', sym:'Ar', z:18, val:'0' },
+    { cn:'钾', sym:'K',  z:19, val:'+1' },
+    { cn:'钙', sym:'Ca', z:20, val:'+2' }
+];
+
+const GROUPS = [
+    { id:'p1',       name:'第 1 周期',      list: ALL_ELEMENTS.filter(e => e.z <= 2) },
+    { id:'p2',       name:'第 2 周期',      list: ALL_ELEMENTS.filter(e => e.z >= 3  && e.z <= 10) },
+    { id:'p3',       name:'第 3 周期',      list: ALL_ELEMENTS.filter(e => e.z >= 11 && e.z <= 18) },
+    { id:'p4',       name:'第 4 周期开头',  list: ALL_ELEMENTS.filter(e => e.z >= 19 && e.z <= 20) },
+    { id:'metal',    name:'金属元素',       list: ALL_ELEMENTS.filter(e => [3,4,11,12,13,19,20].includes(e.z)) },
+    { id:'nonmetal', name:'非金属元素',     list: ALL_ELEMENTS.filter(e => [1,5,6,7,8,9,14,15,16,17].includes(e.z)) },
+    { id:'noble',    name:'稀有气体',       list: ALL_ELEMENTS.filter(e => [2,10,18].includes(e.z)) }
+];
+
+/* =========================================================
+   2. 状态
+   ========================================================= */
+let wordList     = [];
+let currentIndex = 0;
+let promptMode   = 'cn';          // 用户选择的模式：'cn' | 'z' | 'sym' | 'mixed'
+
+/* 混合模式下，每个元素绑定的提示模式： z -> 'cn' | 'z' | 'sym'
+   —— 用元素 z 作为键，这样洗牌、来回翻卡都不会改变提示
+   —— 切换模式或更换词库时清空，重新随机分配 */
+let modeMap = new Map();
+
+/* =========================================================
+   3. 工具函数
+   ========================================================= */
+function shuffle(arr) {
+    const copy = [...arr];
+    for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
+    }
+    return copy;
+}
+
+function dedupe(arr) {
+    const seen = new Set();
+    const out = [];
+    arr.forEach(e => {
+        if (!seen.has(e.z)) { seen.add(e.z); out.push(e); }
+    });
+    return out;
+}
+
+/* 获取某个元素当前应使用的提示模式
+   —— 非混合模式：直接返回 promptMode
+   —— 混合模式：查表；不存在则随机生成并记录，保证同一元素始终一致 */
+function getModeFor(z) {
+    if (promptMode !== 'mixed') return promptMode;
+    if (!modeMap.has(z)) {
+        const opts = ['cn', 'z', 'sym'];
+        modeMap.set(z, opts[Math.floor(Math.random() * opts.length)]);
+    }
+    return modeMap.get(z);
+}
+
+/* =========================================================
+   4. 存储
+   ========================================================= */
+function loadWords() {
+    const raw = localStorage.getItem(STORAGE_KEY);
+    if (raw === null) {
+        wordList = shuffle(ALL_ELEMENTS.slice());
+    } else {
+        try { wordList = JSON.parse(raw) || []; }
+        catch (err) { wordList = []; }
+    }
+    currentIndex = 0;
+}
+
+function saveWords() {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(wordList));
+}
+
+function loadMode() {
+    const m = localStorage.getItem(MODE_KEY);
+    if (['cn', 'z', 'sym', 'mixed'].includes(m)) promptMode = m;
+}
+
+function saveMode() {
+    localStorage.setItem(MODE_KEY, promptMode);
+}
+
+/* =========================================================
+   5. 卡片渲染
+   ========================================================= */
+const promptLabel = document.getElementById('promptLabel');
+const promptValue = document.getElementById('promptValue');
+const ans1        = document.getElementById('ans1');
+const ans2        = document.getElementById('ans2');
+const ans3        = document.getElementById('ans3');
+const debugEl     = document.getElementById('debugPanel');
+const fillEl      = document.getElementById('progressFill');
+
+function buildCardData(e, mode) {
+    const zText   = '原子序数：' + e.z;
+    const valText = '常见化合价：' + (e.val || '—');
+
+    if (mode === 'cn') {
+        return {
+            label: '提示 · 中文名',
+            promptText: e.cn,
+            promptCls: 'cn',
+            answers: [
+                { text: e.sym,   size: 'big',   cls: 'symbol' },
+                { text: zText,   size: 'mid',   cls: '' },
+                { text: valText, size: 'small', cls: '' }
+            ]
+        };
+    }
+    if (mode === 'z') {
+        return {
+            label: '提示 · 原子序数',
+            promptText: '第 ' + e.z + ' 号',
+            promptCls: 'number',
+            answers: [
+                { text: e.cn,    size: 'big',   cls: 'cn' },
+                { text: e.sym,   size: 'mid',   cls: 'symbol' },
+                { text: valText, size: 'small', cls: '' }
+            ]
+        };
+    }
+    // mode === 'sym'
+    return {
+        label: '提示 · 英文符号',
+        promptText: e.sym,
+        promptCls: 'symbol',
+        answers: [
+            { text: e.cn,    size: 'big',   cls: 'cn' },
+            { text: zText,   size: 'mid',   cls: '' },
+            { text: valText, size: 'small', cls: '' }
+        ]
+    };
+}
+
+function renderCard() {
+    if (wordList.length === 0) {
+        promptLabel.textContent = '提示';
+        promptValue.textContent = '词库为空';
+        promptValue.className   = 'prompt-value cn';
+        [ans1, ans2, ans3].forEach(el => {
+            el.textContent = '';
+            el.className = 'answer-line hidden';
+        });
+        debugEl.textContent = '请先添加元素或在词库中选择';
+        fillEl.style.width = '0%';
+        return;
+    }
+
+    const e = wordList[currentIndex];
+    // ★ 关键修复：根据元素本身取提示模式，来回翻卡保持一致
+    const activeMode = getModeFor(e.z);
+    const data = buildCardData(e, activeMode);
+
+    /* 提示区 */
+    promptLabel.textContent = data.label;
+    promptValue.textContent = data.promptText;
+    promptValue.className   = 'prompt-value ' + data.promptCls;
+
+    /* 答案区（默认全部隐藏） */
+    const slots = [ans1, ans2, ans3];
+    data.answers.forEach((a, i) => {
+        const el = slots[i];
+        el.textContent = a.text;
+        el.className   = 'answer-line hidden answer-' + a.size + (a.cls ? ' ' + a.cls : '');
+    });
+
+    /* 进度信息 */
+    let extra = '';
+    if (promptMode === 'mixed') {
+        const tagMap = { cn: '中文名', z: '原子序数', sym: '英文符号' };
+        extra = ' · 本次提示：' + tagMap[activeMode];
+    }
+    debugEl.textContent = '第 ' + (currentIndex + 1) + ' / ' + wordList.length + ' 个元素' + extra;
+    fillEl.style.width  = ((currentIndex + 1) / wordList.length * 100) + '%';
+}
+
+function showAnswer() {
+    if (wordList.length === 0) return;
+    [ans1, ans2, ans3].forEach(el => {
+        if (el.textContent) el.classList.remove('hidden');
+    });
+}
+
+/* =========================================================
+   6. 翻卡控制
+   （不再重置提示模式，改为按元素查表）
+   ========================================================= */
+function nextWord() {
+    if (wordList.length === 0) return;
+    if (currentIndex >= wordList.length - 1) {
+        // 已是最后一个 → 重新洗牌，开启新一轮（元素提示模式保持不变）
+        wordList = shuffle(wordList);
+        currentIndex = 0;
+        saveWords();
+        renderCard();
+        return;
+    }
+    currentIndex++;
+    renderCard();
+}
+
+function prevWord() {
+    if (wordList.length === 0) return;
+    currentIndex = currentIndex > 0 ? currentIndex - 1 : wordList.length - 1;
+    renderCard();
+}
+
+function deleteCurrentWord() {
+    if (wordList.length === 0) return;
+    const z = wordList[currentIndex].z;
+    if (!confirm('确定从词库中删除「' + wordList[currentIndex].cn + '」吗？')) return;
+    wordList.splice(currentIndex, 1);
+    modeMap.delete(z);   // 顺手清理该元素的提示记录
+    if (currentIndex >= wordList.length) currentIndex = Math.max(0, wordList.length - 1);
+    saveWords();
+    renderCard();
+}
+
+/* =========================================================
+   7. 提示模式切换
+   ========================================================= */
+function initModeSwitch() {
+    const btns = document.querySelectorAll('#modeSwitch .mode-btn');
+    btns.forEach(b => {
+        b.classList.toggle('active', b.dataset.mode === promptMode);
+        b.addEventListener('click', () => {
+            btns.forEach(x => x.classList.remove('active'));
+            b.classList.add('active');
+            promptMode = b.dataset.mode;
+            saveMode();
+            modeMap.clear();   // ★ 用户主动切换模式 → 重新分配
+            renderCard();
+        });
+    });
+}
+
+/* =========================================================
+   8. 添加元素
+   ========================================================= */
+function addElement() {
+    const cn  = document.getElementById('cnInput').value.trim();
+    const sym = document.getElementById('symInput').value.trim();
+    const zRaw = document.getElementById('zInput').value.trim();
+    const val = document.getElementById('valInput').value.trim();
+
+    if (!cn || !sym || !zRaw) {
+        alert('中文名、英文符号、原子序数都不能为空');
+        return;
+    }
+    const z = parseInt(zRaw, 10);
+    if (!Number.isInteger(z) || z < 1 || z > 118) {
+        alert('原子序数请填写 1 ~ 118 之间的整数');
+        return;
+    }
+    if (wordList.some(e => e.z === z)) {
+        alert('原子序数 ' + z + ' 已存在于当前词库中');
+        return;
+    }
+
+    wordList.push({ cn, sym, z, val });
+    saveWords();
+
+    document.getElementById('cnInput').value  = '';
+    document.getElementById('symInput').value = '';
+    document.getElementById('zInput').value   = '';
+    document.getElementById('valInput').value = '';
+
+    if (wordList.length === 1) currentIndex = 0;
+    renderCard();
+    alert('已添加：' + cn + '（' + sym + '）');
+}
+
+/* =========================================================
+   9. 导出 / 导入 txt
+   ========================================================= */
+function downloadTxt() {
+    if (wordList.length === 0) { alert('词库为空，没有可导出的内容'); return; }
+    let text = '';
+    wordList.forEach(e => {
+        text += e.cn + ',' + e.sym + ',' + e.z + ',' + (e.val || '') + '\n';
+    });
+    const blob = new Blob([text], { type: 'text/plain;charset=utf-8' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'element-list.txt';
+    a.click();
+    URL.revokeObjectURL(a.href);
+}
+
+function importTxt(evt) {
+    const file = evt.target.files[0];
+    if (!file) return;
+
+    const reader = new FileReader();
+    reader.onload = e => {
+        const lines = e.target.result.split(/\r?\n/);
+        let added = 0, skipped = 0;
+
+        lines.forEach(line => {
+            const t = line.trim();
+            if (!t) return;
+            const arr = t.split(',');
+            if (arr.length < 3) { skipped++; return; }
+
+            const cn  = arr[0].trim();
+            const sym = arr[1].trim();
+            const z   = parseInt(arr[2].trim(), 10);
+            const val = (arr[3] || '').trim();
+
+            if (!cn || !sym || !Number.isInteger(z)) { skipped++; return; }
+            if (wordList.some(el => el.z === z)) { skipped++; return; }
+
+            wordList.push({ cn, sym, z, val });
+            added++;
+        });
+
+        saveWords();
+        if (currentIndex >= wordList.length) currentIndex = Math.max(0, wordList.length - 1);
+        renderCard();
+        alert('导入完成：新增 ' + added + ' 个，跳过 ' + skipped + ' 个（重复或格式不符）');
+    };
+    reader.readAsText(file, 'utf-8');
+    evt.target.value = '';
+}
+
+/* =========================================================
+   10. 词库选择弹窗
+   ========================================================= */
+function buildModal() {
+    const body = document.getElementById('modalBody');
+    body.innerHTML = GROUPS.map(g => `
+        <div class="col-item">
+            <div class="col-row">
+                <input type="checkbox" id="grp-${g.id}">
+                <span class="toggle-text" onclick="togglePanel('panel-${g.id}')">
+                    ${g.name}（共 ${g.list.length} 个，点击展开列表）
+                </span>
+            </div>
+            <div class="word-list-panel" id="panel-${g.id}">
+                ${g.list.map(e =>
+                    `<div class="word-item">${e.z}. <b>${e.sym}</b> — ${e.cn}　<i>${e.val || '—'}</i></div>`
+                ).join('')}
+            </div>
+        </div>
+    `).join('');
+}
+
+function togglePanel(panelId) {
+    const panel = document.getElementById(panelId);
+    if (!panel) return;
+    panel.style.display = (panel.style.display === 'block') ? 'none' : 'block';
+}
+
+function openSelectModal() {
+    document.getElementById('selectModal').style.display = 'flex';
+}
+
+function closeSelectModal() {
+    document.getElementById('selectModal').style.display = 'none';
+}
+
+function confirmSelect() {
+    let pool = [];
+    GROUPS.forEach(g => {
+        const cb = document.getElementById('grp-' + g.id);
+        if (cb && cb.checked) pool = pool.concat(g.list);
+    });
+
+    if (pool.length === 0) {
+        alert('请至少勾选一个分组');
+        return;
+    }
+
+    wordList = dedupe(shuffle(pool));
+    currentIndex = 0;
+    modeMap.clear();   // ★ 更换词库 → 重新分配提示模式
+    saveWords();
+    renderCard();
+    closeSelectModal();
+}
+
+/* =========================================================
+   11. 键盘快捷键
+   ========================================================= */
+document.addEventListener('keydown', e => {
+    const tag = (e.target.tagName || '').toLowerCase();
+    if (tag === 'input' || tag === 'textarea') return;
+
+    if (e.code === 'Space') {
+        e.preventDefault();
+        showAnswer();
+    } else if (e.key === 'ArrowRight') {
+        e.preventDefault();
+        nextWord();
+    } else if (e.key === 'ArrowLeft') {
+        e.preventDefault();
+        prevWord();
+    }
+});
+
+/* =========================================================
+   12. 初始化
+   ========================================================= */
+window.onload = () => {
+    loadMode();
+    buildModal();
+    initModeSwitch();
+    loadWords();
+    renderCard();
+};
+</script>
+</body>
+</html>
