@@ -2,8 +2,8 @@
 /* 九创数学九上二次函数作业题库，题号规范见 README.txt */
 (function () {
   window.QUESTION_BANK = {
-  "version": 2,
-  "exportedAt": "2026-11-29T13:42:37.109Z",
+  "version": 3,
+  "exportedAt": "2026-11-29T14:32:36.711Z",
   "questions": [
     {
       "id": "MAT_09A_U35_001",
@@ -23,7 +23,11 @@
       ],
       "images": [],
       "createdAt": "2026-11-29T13:35:52.922Z",
-      "updatedAt": "2026-11-29T13:35:52.922Z"
+      "updatedAt": "2026-11-29T13:35:52.922Z",
+      "qtype": "choice",
+      "answer": [
+        "A"
+      ]
     },
     {
       "id": "MAT_09A_U35_002",
@@ -43,7 +47,11 @@
       ],
       "images": [],
       "createdAt": "2026-11-29T13:35:52.922Z",
-      "updatedAt": "2026-11-29T13:35:52.922Z"
+      "updatedAt": "2026-11-29T13:35:52.922Z",
+      "qtype": "choice",
+      "answer": [
+        "B"
+      ]
     },
     {
       "id": "MAT_09A_U35_003",
@@ -63,7 +71,11 @@
       ],
       "images": [],
       "createdAt": "2026-11-29T13:35:52.922Z",
-      "updatedAt": "2026-11-29T13:35:52.922Z"
+      "updatedAt": "2026-11-29T13:35:52.922Z",
+      "qtype": "choice",
+      "answer": [
+        "C"
+      ]
     },
     {
       "id": "MAT_09A_U35_004",
@@ -83,7 +95,11 @@
       ],
       "images": [],
       "createdAt": "2026-11-29T13:35:52.922Z",
-      "updatedAt": "2026-11-29T13:35:52.922Z"
+      "updatedAt": "2026-11-29T13:35:52.922Z",
+      "qtype": "choice",
+      "answer": [
+        "C"
+      ]
     },
     {
       "id": "MAT_09A_U35_005",
@@ -103,7 +119,11 @@
       ],
       "images": [],
       "createdAt": "2026-11-29T13:35:52.922Z",
-      "updatedAt": "2026-11-29T13:35:52.922Z"
+      "updatedAt": "2026-11-29T13:35:52.922Z",
+      "qtype": "choice",
+      "answer": [
+        "C"
+      ]
     },
     {
       "id": "MAT_09A_U35_006",
@@ -123,7 +143,11 @@
       ],
       "images": [],
       "createdAt": "2026-11-29T13:35:52.922Z",
-      "updatedAt": "2026-11-29T13:35:52.922Z"
+      "updatedAt": "2026-11-29T13:35:52.922Z",
+      "qtype": "fill",
+      "answer": [
+        "$S=\\pi x^2+6\\pi x$"
+      ]
     },
     {
       "id": "MAT_09A_U35_007",
@@ -144,7 +168,12 @@
       ],
       "images": [],
       "createdAt": "2026-11-29T13:35:52.922Z",
-      "updatedAt": "2026-11-29T13:35:52.922Z"
+      "updatedAt": "2026-11-29T13:35:52.922Z",
+      "qtype": "fill",
+      "answer": [
+        "一次函数",
+        "二次函数"
+      ]
     },
     {
       "id": "MAT_09A_U35_008",
@@ -164,7 +193,11 @@
       ],
       "images": [],
       "createdAt": "2026-11-29T13:35:52.922Z",
-      "updatedAt": "2026-11-29T13:35:52.922Z"
+      "updatedAt": "2026-11-29T13:35:52.922Z",
+      "qtype": "fill",
+      "answer": [
+        "②④"
+      ]
     },
     {
       "id": "MAT_09A_U35_009",
@@ -184,7 +217,11 @@
       ],
       "images": [],
       "createdAt": "2026-11-29T13:35:52.922Z",
-      "updatedAt": "2026-11-29T13:35:52.922Z"
+      "updatedAt": "2026-11-29T13:35:52.922Z",
+      "qtype": "fill",
+      "answer": [
+        "$-4$"
+      ]
     },
     {
       "id": "MAT_09A_U35_010",
@@ -204,7 +241,11 @@
       ],
       "images": [],
       "createdAt": "2026-11-29T13:35:52.922Z",
-      "updatedAt": "2026-11-29T13:35:52.922Z"
+      "updatedAt": "2026-11-29T13:35:52.922Z",
+      "qtype": "fill",
+      "answer": [
+        "$y=\\frac{2}{5}x^2$"
+      ]
     },
     {
       "id": "MAT_09A_U35_011",
@@ -224,7 +265,12 @@
       ],
       "images": [],
       "createdAt": "2026-11-29T13:35:52.922Z",
-      "updatedAt": "2026-11-29T13:35:52.922Z"
+      "updatedAt": "2026-11-29T13:35:52.922Z",
+      "qtype": "fill",
+      "answer": [
+        "$S=-\\frac{1}{2}x^2+18x$",
+        "$0<x<36$"
+      ]
     },
     {
       "id": "MAT_09A_U35_012",
@@ -244,7 +290,11 @@
       ],
       "images": [],
       "createdAt": "2026-11-29T13:35:52.922Z",
-      "updatedAt": "2026-11-29T13:35:52.922Z"
+      "updatedAt": "2026-11-29T13:35:52.922Z",
+      "qtype": "fill",
+      "answer": [
+        "$y=6x-x^2$"
+      ]
     },
     {
       "id": "MAT_09A_U35_013",
@@ -345,7 +395,11 @@
       ],
       "images": [],
       "createdAt": "2026-11-29T13:35:52.924Z",
-      "updatedAt": "2026-11-29T13:35:52.924Z"
+      "updatedAt": "2026-11-29T13:35:52.924Z",
+      "qtype": "choice",
+      "answer": [
+        "B"
+      ]
     },
     {
       "id": "MAT_09A_U36CL_002",
@@ -366,7 +420,11 @@
       ],
       "images": [],
       "createdAt": "2026-11-29T13:35:52.924Z",
-      "updatedAt": "2026-11-29T13:35:52.924Z"
+      "updatedAt": "2026-11-29T13:35:52.924Z",
+      "qtype": "choice",
+      "answer": [
+        "A"
+      ]
     },
     {
       "id": "MAT_09A_U36CL_003",
@@ -388,7 +446,11 @@
       ],
       "images": [],
       "createdAt": "2026-11-29T13:35:52.924Z",
-      "updatedAt": "2026-11-29T13:35:52.924Z"
+      "updatedAt": "2026-11-29T13:35:52.924Z",
+      "qtype": "choice",
+      "answer": [
+        "B"
+      ]
     },
     {
       "id": "MAT_09A_U36CL_004",
@@ -410,7 +472,11 @@
       ],
       "images": [],
       "createdAt": "2026-11-29T13:35:52.924Z",
-      "updatedAt": "2026-11-29T13:35:52.924Z"
+      "updatedAt": "2026-11-29T13:35:52.924Z",
+      "qtype": "choice",
+      "answer": [
+        "B"
+      ]
     },
     {
       "id": "MAT_09A_U36CL_005",
@@ -431,7 +497,11 @@
       ],
       "images": [],
       "createdAt": "2026-11-29T13:35:52.924Z",
-      "updatedAt": "2026-11-29T13:35:52.924Z"
+      "updatedAt": "2026-11-29T13:35:52.924Z",
+      "qtype": "choice",
+      "answer": [
+        "D"
+      ]
     },
     {
       "id": "MAT_09A_U36CL_006",
@@ -452,7 +522,11 @@
       ],
       "images": [],
       "createdAt": "2026-11-29T13:35:52.924Z",
-      "updatedAt": "2026-11-29T13:35:52.924Z"
+      "updatedAt": "2026-11-29T13:35:52.924Z",
+      "qtype": "choice",
+      "answer": [
+        "B"
+      ]
     },
     {
       "id": "MAT_09A_U36CL_007",
@@ -473,7 +547,11 @@
       ],
       "images": [],
       "createdAt": "2026-11-29T13:35:52.924Z",
-      "updatedAt": "2026-11-29T13:35:52.924Z"
+      "updatedAt": "2026-11-29T13:35:52.924Z",
+      "qtype": "choice",
+      "answer": [
+        "D"
+      ]
     },
     {
       "id": "MAT_09A_U36CL_008",
@@ -494,7 +572,12 @@
       ],
       "images": [],
       "createdAt": "2026-11-29T13:35:52.924Z",
-      "updatedAt": "2026-11-29T13:35:52.924Z"
+      "updatedAt": "2026-11-29T13:35:52.924Z",
+      "qtype": "fill",
+      "answer": [
+        "$2$",
+        "向上"
+      ]
     },
     {
       "id": "MAT_09A_U36CL_009",
@@ -515,7 +598,13 @@
       ],
       "images": [],
       "createdAt": "2026-11-29T13:35:52.924Z",
-      "updatedAt": "2026-11-29T13:35:52.924Z"
+      "updatedAt": "2026-11-29T13:35:52.924Z",
+      "qtype": "fill",
+      "answer": [
+        "$2$",
+        "$0$",
+        "$-3$"
+      ]
     },
     {
       "id": "MAT_09A_U36CL_010",
@@ -536,7 +625,12 @@
       ],
       "images": [],
       "createdAt": "2026-11-29T13:35:52.924Z",
-      "updatedAt": "2026-11-29T13:35:52.924Z"
+      "updatedAt": "2026-11-29T13:35:52.924Z",
+      "qtype": "fill",
+      "answer": [
+        "$(-3",
+        "9)$"
+      ]
     },
     {
       "id": "MAT_09A_U36CL_011",
@@ -556,7 +650,11 @@
       ],
       "images": [],
       "createdAt": "2026-11-29T13:35:52.924Z",
-      "updatedAt": "2026-11-29T13:35:52.924Z"
+      "updatedAt": "2026-11-29T13:35:52.924Z",
+      "qtype": "fill",
+      "answer": [
+        "$1$（$0\\leq m\\leq 1$）"
+      ]
     },
     {
       "id": "MAT_09A_U36CL_012",
@@ -577,7 +675,11 @@
       ],
       "images": [],
       "createdAt": "2026-11-29T13:35:52.924Z",
-      "updatedAt": "2026-11-29T13:35:52.924Z"
+      "updatedAt": "2026-11-29T13:35:52.924Z",
+      "qtype": "fill",
+      "answer": [
+        "$\\frac{1}{6}$"
+      ]
     },
     {
       "id": "MAT_09A_U36CL_013",
@@ -598,7 +700,11 @@
       ],
       "images": [],
       "createdAt": "2026-11-29T13:35:52.924Z",
-      "updatedAt": "2026-11-29T13:35:52.924Z"
+      "updatedAt": "2026-11-29T13:35:52.924Z",
+      "qtype": "fill",
+      "answer": [
+        "$\\frac{1}{9}\\leq a\\leq 3$"
+      ]
     },
     {
       "id": "MAT_09A_U36CL_014",
@@ -618,7 +724,11 @@
       ],
       "images": [],
       "createdAt": "2026-11-29T13:35:52.924Z",
-      "updatedAt": "2026-11-29T13:35:52.924Z"
+      "updatedAt": "2026-11-29T13:35:52.924Z",
+      "qtype": "fill",
+      "answer": [
+        "$2019\\sqrt{2}$"
+      ]
     },
     {
       "id": "MAT_09A_U36CL_015",
@@ -721,7 +831,11 @@
       ],
       "images": [],
       "createdAt": "2026-11-29T13:35:52.926Z",
-      "updatedAt": "2026-11-29T13:35:52.926Z"
+      "updatedAt": "2026-11-29T13:35:52.926Z",
+      "qtype": "choice",
+      "answer": [
+        "B"
+      ]
     },
     {
       "id": "MAT_09A_U37CL_002",
@@ -742,7 +856,11 @@
       ],
       "images": [],
       "createdAt": "2026-11-29T13:35:52.926Z",
-      "updatedAt": "2026-11-29T13:35:52.926Z"
+      "updatedAt": "2026-11-29T13:35:52.926Z",
+      "qtype": "choice",
+      "answer": [
+        "B"
+      ]
     },
     {
       "id": "MAT_09A_U37CL_003",
@@ -763,7 +881,11 @@
       ],
       "images": [],
       "createdAt": "2026-11-29T13:35:52.926Z",
-      "updatedAt": "2026-11-29T13:35:52.926Z"
+      "updatedAt": "2026-11-29T13:35:52.926Z",
+      "qtype": "choice",
+      "answer": [
+        "D"
+      ]
     },
     {
       "id": "MAT_09A_U37CL_004",
@@ -784,7 +906,11 @@
       ],
       "images": [],
       "createdAt": "2026-11-29T13:35:52.926Z",
-      "updatedAt": "2026-11-29T13:35:52.926Z"
+      "updatedAt": "2026-11-29T13:35:52.926Z",
+      "qtype": "choice",
+      "answer": [
+        "A"
+      ]
     },
     {
       "id": "MAT_09A_U37CL_005",
@@ -805,7 +931,11 @@
       ],
       "images": [],
       "createdAt": "2026-11-29T13:35:52.926Z",
-      "updatedAt": "2026-11-29T13:35:52.926Z"
+      "updatedAt": "2026-11-29T13:35:52.926Z",
+      "qtype": "fill",
+      "answer": [
+        "$0<m<2$．"
+      ]
     },
     {
       "id": "MAT_09A_U37CL_006",
@@ -826,7 +956,11 @@
       ],
       "images": [],
       "createdAt": "2026-11-29T13:35:52.926Z",
-      "updatedAt": "2026-11-29T13:35:52.926Z"
+      "updatedAt": "2026-11-29T13:35:52.926Z",
+      "qtype": "fill",
+      "answer": [
+        "$-1<x<0$．"
+      ]
     },
     {
       "id": "MAT_09A_U37CL_007",
@@ -847,7 +981,11 @@
       ],
       "images": [],
       "createdAt": "2026-11-29T13:35:52.926Z",
-      "updatedAt": "2026-11-29T13:35:52.926Z"
+      "updatedAt": "2026-11-29T13:35:52.926Z",
+      "qtype": "fill",
+      "answer": [
+        "$4$．"
+      ]
     },
     {
       "id": "MAT_09A_U37CL_008",
@@ -952,7 +1090,11 @@
       ],
       "images": [],
       "createdAt": "2026-11-29T13:42:37.104Z",
-      "updatedAt": "2026-11-29T13:42:37.104Z"
+      "updatedAt": "2026-11-29T13:42:37.104Z",
+      "qtype": "choice",
+      "answer": [
+        "C"
+      ]
     },
     {
       "id": "MAT_09A_U36HW_002",
@@ -973,7 +1115,11 @@
       ],
       "images": [],
       "createdAt": "2026-11-29T13:42:37.104Z",
-      "updatedAt": "2026-11-29T13:42:37.104Z"
+      "updatedAt": "2026-11-29T13:42:37.104Z",
+      "qtype": "choice",
+      "answer": [
+        "B"
+      ]
     },
     {
       "id": "MAT_09A_U36HW_003",
@@ -994,7 +1140,12 @@
       ],
       "images": [],
       "createdAt": "2026-11-29T13:42:37.104Z",
-      "updatedAt": "2026-11-29T13:42:37.104Z"
+      "updatedAt": "2026-11-29T13:42:37.104Z",
+      "qtype": "fill",
+      "answer": [
+        "$0$",
+        "$-9$"
+      ]
     },
     {
       "id": "MAT_09A_U36HW_004",
@@ -1015,7 +1166,11 @@
       ],
       "images": [],
       "createdAt": "2026-11-29T13:42:37.104Z",
-      "updatedAt": "2026-11-29T13:42:37.104Z"
+      "updatedAt": "2026-11-29T13:42:37.104Z",
+      "qtype": "fill",
+      "answer": [
+        "$3$"
+      ]
     },
     {
       "id": "MAT_09A_U36HW_005",
@@ -1036,7 +1191,11 @@
       ],
       "images": [],
       "createdAt": "2026-11-29T13:42:37.104Z",
-      "updatedAt": "2026-11-29T13:42:37.104Z"
+      "updatedAt": "2026-11-29T13:42:37.104Z",
+      "qtype": "choice",
+      "answer": [
+        "D"
+      ]
     },
     {
       "id": "MAT_09A_U36HW_006",
@@ -1078,7 +1237,11 @@
       ],
       "images": [],
       "createdAt": "2026-11-29T13:42:37.104Z",
-      "updatedAt": "2026-11-29T13:42:37.104Z"
+      "updatedAt": "2026-11-29T13:42:37.104Z",
+      "qtype": "choice",
+      "answer": [
+        "C"
+      ]
     },
     {
       "id": "MAT_09A_U36HW_008",
@@ -1099,7 +1262,11 @@
       ],
       "images": [],
       "createdAt": "2026-11-29T13:42:37.104Z",
-      "updatedAt": "2026-11-29T13:42:37.104Z"
+      "updatedAt": "2026-11-29T13:42:37.104Z",
+      "qtype": "fill",
+      "answer": [
+        "$a>-1$"
+      ]
     },
     {
       "id": "MAT_09A_U36HW_009",
@@ -1120,7 +1287,11 @@
       ],
       "images": [],
       "createdAt": "2026-11-29T13:42:37.104Z",
-      "updatedAt": "2026-11-29T13:42:37.104Z"
+      "updatedAt": "2026-11-29T13:42:37.104Z",
+      "qtype": "choice",
+      "answer": [
+        "D"
+      ]
     },
     {
       "id": "MAT_09A_U36HW_010",
@@ -1141,7 +1312,11 @@
       ],
       "images": [],
       "createdAt": "2026-11-29T13:42:37.104Z",
-      "updatedAt": "2026-11-29T13:42:37.104Z"
+      "updatedAt": "2026-11-29T13:42:37.104Z",
+      "qtype": "fill",
+      "answer": [
+        "$y_3<y_2<y_1$"
+      ]
     },
     {
       "id": "MAT_09A_U36HW_011",
@@ -1162,7 +1337,11 @@
       ],
       "images": [],
       "createdAt": "2026-11-29T13:42:37.104Z",
-      "updatedAt": "2026-11-29T13:42:37.105Z"
+      "updatedAt": "2026-11-29T13:42:37.105Z",
+      "qtype": "fill",
+      "answer": [
+        "$y_1>y_2$"
+      ]
     },
     {
       "id": "MAT_09A_U36HW_012",
@@ -1183,7 +1362,11 @@
       ],
       "images": [],
       "createdAt": "2026-11-29T13:42:37.105Z",
-      "updatedAt": "2026-11-29T13:42:37.105Z"
+      "updatedAt": "2026-11-29T13:42:37.105Z",
+      "qtype": "fill",
+      "answer": [
+        "$0$"
+      ]
     },
     {
       "id": "MAT_09A_U36HW_013",

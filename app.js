@@ -144,15 +144,16 @@
   function loadPersonal() {
     try {
       var raw = JSON.parse(localStorage.getItem(PERSONAL_KEY) || '{}');
-      var p = { marks: {}, listFavs: {}, contestReg: {}, contestResults: {} };
+      var p = { marks: {}, listFavs: {}, contestReg: {}, contestResults: {}, answers: {} };
       if (raw && typeof raw === 'object') {
         if (raw.marks && typeof raw.marks === 'object') p.marks = raw.marks;
         if (raw.listFavs && typeof raw.listFavs === 'object') p.listFavs = raw.listFavs;
         if (raw.contestReg && typeof raw.contestReg === 'object') p.contestReg = raw.contestReg;
         if (raw.contestResults && typeof raw.contestResults === 'object') p.contestResults = raw.contestResults;
+        if (raw.answers && typeof raw.answers === 'object') p.answers = raw.answers;
       }
       return p;
-    } catch (e) { return { marks: {}, listFavs: {}, contestReg: {}, contestResults: {} }; }
+    } catch (e) { return { marks: {}, listFavs: {}, contestReg: {}, contestResults: {}, answers: {} }; }
   }
   function savePersonal() {
     try { localStorage.setItem(PERSONAL_KEY, JSON.stringify(personal)); }
@@ -178,6 +179,8 @@
     q.favorite = !!m.favorite;
     q.status = ['passed', 'failed', 'none'].indexOf(m.status) >= 0 ? m.status : 'none';
     q.myTags = Array.isArray(m.myTags) ? m.myTags.slice() : [];
+    q.myAnswer = personal.answers && personal.answers[q.id]
+      ? JSON.parse(JSON.stringify(personal.answers[q.id])) : null;
     return q;
   }
   function persistPersonal(q) {
@@ -231,6 +234,8 @@
       difficulty: DIFFICULTIES.indexOf(raw.difficulty) >= 0 ? raw.difficulty : '未评级',
       content: String(raw.content || ''),
       solution: String(raw.solution || ''),
+      qtype: ['choice', 'fill'].indexOf(raw.qtype) >= 0 ? raw.qtype : '',
+      answer: Array.isArray(raw.answer) ? raw.answer.map(String) : [],
       images: Array.isArray(raw.images) ? raw.images.filter(function (x) { return x && x.id && x.data; }) : [],
       tags: Array.isArray(raw.tags) ? raw.tags.map(String) : [],
       myTags: [],
@@ -370,6 +375,51 @@
     ];
     localStorage.setItem('qb_seeded_extra', '1');
     return { lists: lists, contests: contests };
+  }
+
+  /* ---------------- 选择/填空判题 ---------------- */
+  /* 规范化答案用于比对：去 $、去空格、全角转半角、统一符号、去尾句号 */
+  function normalizeAnswer(s) {
+    return String(s == null ? '' : s)
+      .replace(/[\uFF01-\uFF5E]/g, function (c) { return String.fromCharCode(c.charCodeAt(0) - 0xFEE0); }) // 全角转半角
+      .replace(/[﹤﹥]/g, function (c) { return c === '﹤' ? '<' : '>'; })
+      .replace(/\$/g, '')                       // 去 LaTeX 美元符
+      .replace(/\\(left|right|qquad|quad|,|;| )/g, '') // 去 LaTeX 间距命令
+      .replace(/\\times/g, '*').replace(/\\cdot/g, '*')
+      .replace(/\\le/g, '<=').replace(/\\ge/g, '>=')
+      .replace(/\\leq/g, '<=').replace(/\\geq/g, '>=')
+      .replace(/\\neq/g, '!=').replace(/\\ne/g, '!=')
+      .replace(/[。．\.\s]/g, '')               // 去句号与空白
+      .toLowerCase();
+  }
+  /* 判定单个空：用户答案 vs 标准答案。相等或标准答案含多个可接受写法(用 | 分隔) */
+  function matchOne(user, standard) {
+    var u = normalizeAnswer(user);
+    if (!u) return false;
+    var options = String(standard).split('|');
+    for (var i = 0; i < options.length; i++) {
+      var s = normalizeAnswer(options[i]);
+      if (s && u === s) return true;
+      // 数值比较：如 9/2 与 4.5
+      var un = Number(u), sn = Number(s);
+      if (!isNaN(un) && !isNaN(sn) && un === sn) return true;
+    }
+    return false;
+  }
+  /* 判定整题：所有空都匹配才算对 */
+  function judgeAnswer(q, userAnswers) {
+    if (q.qtype === 'choice') {
+      return userAnswers.length === 1 && matchOne(userAnswers[0], q.answer[0] || '');
+    }
+    if (q.qtype === 'fill') {
+      var std = q.answer || [];
+      if (!std.length || userAnswers.length !== std.length) return false;
+      for (var i = 0; i < std.length; i++) {
+        if (!matchOne(userAnswers[i] || '', std[i])) return false;
+      }
+      return true;
+    }
+    return false;
   }
 
   /* ---------------- markdown rendering ---------------- */
@@ -1216,6 +1266,48 @@
         : '<div class="problem-crumb"><button class="crumb-link" id="btnBackBank">题库</button>' +
           '<span class="crumb-sep">/</span><span class="crumb-code">' + esc(q.code) + '</span>' +
           '<span class="flex-spacer"></span><button class="modal-x" id="btnCloseDetail" title="关闭">×</button></div>';
+    /* 选择/填空作答区：仅非比赛模式、且有标准答案的题显示 */
+    var canAnswer = !contest && (q.qtype === 'choice' || q.qtype === 'fill') && (q.answer || []).length;
+    var answerCardHtml = '';
+    if (canAnswer) {
+      var saved = q.myAnswer && Array.isArray(q.myAnswer.values) ? q.myAnswer.values : [];
+      var inputsHtml = '';
+      if (q.qtype === 'choice') {
+        // 依据题面里实际出现的选项字母决定显示数量
+        var letters = ['A', 'B', 'C', 'D', 'E', 'F'].filter(function (L) {
+          return new RegExp('(^|[\\s　])' + L + '[．.、:：]').test(q.content || '');
+        });
+        if (!letters.length) letters = ['A', 'B', 'C', 'D'];
+        inputsHtml = '<div class="answer-choices">' + letters.map(function (L, i) {
+          var sel = (saved[0] === L) ? ' selected' : '';
+          return '<button type="button" class="answer-choice' + sel + '" data-choice="' + L + '">' + L + '</button>';
+        }).join('') + '</div>';
+      } else {
+        inputsHtml = (q.answer || []).map(function (_, i) {
+          return '<div class="answer-fill-row"><span class="answer-fill-no">空 ' + (i + 1) + '</span>' +
+            '<input class="answer-fill" data-fill="' + i + '" value="' + esc(saved[i] || '') +
+            '" placeholder="输入第 ' + (i + 1) + ' 空答案，支持 LaTeX"></div>';
+        }).join('');
+      }
+      var judged = q.myAnswer && q.myAnswer.judged;
+      var verdictHtml = judged
+        ? '<div class="answer-verdict ' + (q.myAnswer.correct ? 'ok' : 'bad') + '">' +
+          (q.myAnswer.correct ? '✓ 回答正确' : '✗ 回答错误，再想想') +
+          '<button type="button" class="btn ghost small" id="btnResetAnswer">重新作答</button></div>'
+        : '';
+      answerCardHtml =
+        '<div class="problem-section-card answer-card" id="answerCard">' +
+        '<div class="problem-section-head"><h3>作答区</h3>' +
+        '<span class="flex-spacer"></span><span class="section-note">' +
+        (q.qtype === 'choice' ? '单选题' : '填空题 · 共 ' + q.answer.length + ' 空') + '</span></div>' +
+        '<div class="problem-section-body">' +
+        '<input type="hidden" id="answerQtype" value="' + q.qtype + '">' +
+        inputsHtml +
+        '<div class="answer-actions"><button type="button" class="btn primary" id="btnSubmitAnswer">提交答案</button>' +
+        '<span class="answer-hint">提交后自动判分，结果仅保存在本机</span></div>' +
+        '<div id="answerVerdict">' + verdictHtml + '</div>' +
+        '</div></div>';
+    }
     var contestBarHtml = contest
       ? '<div class="contest-problem-bar"><div class="contest-problem-title">' + esc(contest.title) + '</div>' +
         '<div class="contest-letters">' + contest.problems.map(function (p) {
@@ -1248,7 +1340,7 @@
       '<span class="flex-spacer"></span><span class="section-note">Markdown · LaTeX</span></div>' +
       '<div class="problem-section-body">' + linkHtml +
       (q.content.trim() ? '<div id="detailContent"></div>' : '<div class="solution-placeholder">（题面为空' + (contest ? '' : '，点「编辑」补充题目内容') + '）</div>') +
-      '</div></div></div>' +
+      '</div></div>' + answerCardHtml + '</div>' +
       (contest ? '' : '<div class="problem-panel' + (state.detailTab === 'solution' ? '' : ' hidden') + '" id="panel-solution">' +
         '<div class="problem-section-card"><div class="problem-section-head"><h3>题解</h3>' +
         '<span class="flex-spacer"></span><span class="section-note">Markdown · LaTeX</span></div>' +
@@ -1297,6 +1389,47 @@
     if ($('#btnDelete')) $('#btnDelete').addEventListener('click', function () { deleteQuestionById(q.id); });
     if ($('#btnDetailRandom')) $('#btnDetailRandom').addEventListener('click', randomJump);
     if ($('#btnCopyProblem')) $('#btnCopyProblem').addEventListener('click', function () { copyProblemMarkdown(q); });
+
+    /* 作答区事件 */
+    if (canAnswer) {
+      $$('[data-choice]', $('#answerCard')).forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          $$('[data-choice]', $('#answerCard')).forEach(function (b) { b.classList.remove('selected'); });
+          btn.classList.add('selected');
+        });
+      });
+      if ($('#btnSubmitAnswer')) $('#btnSubmitAnswer').addEventListener('click', async function () {
+        var vals = [];
+        if (q.qtype === 'choice') {
+          var sel = $('#answerCard .answer-choice.selected');
+          vals = sel ? [sel.dataset.choice] : [];
+          if (!vals.length) { toast('请先选择一个选项'); return; }
+        } else {
+          $$('[data-fill]', $('#answerCard')).forEach(function (inp) { vals.push(inp.value.trim()); });
+          if (vals.some(function (v) { return !v; })) { toast('请填完所有空'); return; }
+        }
+        var correct = judgeAnswer(q, vals);
+        personal.answers[q.id] = { values: vals, judged: true, correct: correct, at: new Date().toISOString() };
+        q.myAnswer = JSON.parse(JSON.stringify(personal.answers[q.id]));
+        q.status = correct ? 'passed' : 'failed';
+        logActivity(q.status, q.code);
+        persistPersonal(q);
+        renderAll();
+        // 刷新详情页的状态徽章与判定区（renderDetail 会读回 personal.answers）
+        renderDetail();
+        toast(correct ? '回答正确！' : '回答错误，看看题解找找原因');
+      });
+      if ($('#btnResetAnswer')) $('#btnResetAnswer').addEventListener('click', resetAnswerHandler);
+      function resetAnswerHandler() {
+        delete personal.answers[q.id];
+        q.myAnswer = null;
+        q.status = 'none';
+        persistPersonal(q);
+        renderAll();
+        renderDetail();
+        toast('已清除作答记录');
+      }
+    }
     if ($('#btnFav')) $('#btnFav').addEventListener('click', async function () {
       q.favorite = !q.favorite;
       await putQuestion(q);
