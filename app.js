@@ -378,31 +378,340 @@
   }
 
   /* ---------------- 选择/填空判题 ---------------- */
-  /* 规范化答案用于比对：去 $、去空格、全角转半角、统一符号、去尾句号 */
-  function normalizeAnswer(s) {
-    return String(s == null ? '' : s)
-      .replace(/[\uFF01-\uFF5E]/g, function (c) { return String.fromCharCode(c.charCodeAt(0) - 0xFEE0); }) // 全角转半角
-      .replace(/[﹤﹥]/g, function (c) { return c === '﹤' ? '<' : '>'; })
-      .replace(/\$/g, '')                       // 去 LaTeX 美元符
-      .replace(/\\(left|right|qquad|quad|,|;| )/g, '') // 去 LaTeX 间距命令
-      .replace(/\\times/g, '*').replace(/\\cdot/g, '*')
-      .replace(/\\le/g, '<=').replace(/\\ge/g, '>=')
-      .replace(/\\leq/g, '<=').replace(/\\geq/g, '>=')
-      .replace(/\\neq/g, '!=').replace(/\\ne/g, '!=')
-      .replace(/[。．\.\s]/g, '')               // 去句号与空白
+  /* 判题目标：学生不懂 LaTeX 也要判得对。
+     做法是把标准答案（LaTeX）和手写答案都抹平成同一套纯文本数学表达，
+     再做三级比对：① 字面相等 ② 表达式采样等价（y=2/5x^2 ≡ y=0.4x^2）③ 文本宽容等价。
+     这样 x²、x^2、π、\pi、根号2、2019√2 都能互相认出来。 */
+
+  var MATH_FN = { sqrt: 1, cbrt: 1, abs: 1, sin: 1, cos: 1, tan: 1, log: 1, ln: 1, exp: 1 };
+
+  /* 读一个 {...} 分组（支持嵌套），返回 {body, end} */
+  function readBraceGroup(str, i) {
+    if (str[i] !== '{') return null;
+    var depth = 0;
+    for (var j = i; j < str.length; j++) {
+      if (str[j] === '{') depth++;
+      else if (str[j] === '}') { depth--; if (depth === 0) return { body: str.slice(i + 1, j), end: j + 1 }; }
+    }
+    return null;
+  }
+
+  /* LaTeX 命令 → 纯文本数学 */
+  function flattenLatex(src) {
+    var s = String(src);
+    // \frac{a}{b} → ((a)/(b))，循环处理以兼容嵌套
+    for (var guard = 0; guard < 40; guard++) {
+      var m = /\\[dt]?frac\s*\{/.exec(s);
+      if (!m) break;
+      var g1 = readBraceGroup(s, m.index + m[0].length - 1);
+      if (!g1) break;
+      var rest = s.slice(g1.end);
+      var m2 = /^\s*\{/.exec(rest);
+      if (!m2) break;
+      var g2 = readBraceGroup(rest, m2[0].length - 1);
+      if (!g2) break;
+      s = s.slice(0, m.index) + '((' + g1.body + ')/(' + g2.body + '))' + rest.slice(g2.end);
+    }
+    s = s
+      .replace(/\\sqrt\s*\[([^\]]*)\]\s*\{([^{}]*)\}/g, '($2)^(1/($1))')
+      .replace(/\\sqrt\s*\{([^{}]*)\}/g, 'sqrt($1)')
+      .replace(/\\sqrt\s*([0-9a-zA-Z])/g, 'sqrt($1)')
+      .replace(/\\[dt]?frac\s*([0-9a-zA-Z])\s*([0-9a-zA-Z])/g, '(($1)/($2))')
+      .replace(/\\text\s*\{([^{}]*)\}/g, '$1')
+      .replace(/\\mathrm\s*\{([^{}]*)\}/g, '$1')
+      .replace(/\\pi\b/g, 'pi')
+      .replace(/\\left|\\right/g, '')
+      .replace(/\\(le|leq)\b/g, '<=').replace(/\\(ge|geq)\b/g, '>=')
+      .replace(/\\(ne|neq)\b/g, '!=')
+      .replace(/\\(times|cdot|ast)\b/g, '*')
+      .replace(/\\div\b/g, '/')
+      .replace(/\\pm\b/g, '+-')
+      .replace(/\\infty\b/g, 'Infinity')
+      .replace(/\\[,;:! ]/g, '')
+      .replace(/\\q?quad\b/g, '')
+      .replace(/\\[a-zA-Z]+\s*\{([^{}]*)\}/g, '$1')   // 未知命令（\mathrm 等）保留内容
+      .replace(/\\[a-zA-Z]+/g, '')                     // 其余未知命令直接丢弃
+      .replace(/[{}]/g, '')
+      .replace(/\$/g, '')
+      .replace(/\^\{([^{}]*)\}/g, '^($1)')
+      .replace(/_\{([^{}]*)\}/g, '$1')
+      .replace(/_/g, '');
+    return s;
+  }
+
+  /* Unicode / 中文数学写法 → 纯文本数学 */
+  function flattenUnicode(src) {
+    return String(src)
+      // 全角 ASCII → 半角
+      .replace(/[\uFF01-\uFF5E]/g, function (c) { return String.fromCharCode(c.charCodeAt(0) - 0xFEE0); })
+      .replace(/[\u3000]/g, ' ')
+      .replace(/[（]/g, '(').replace(/[）]/g, ')')
+      .replace(/[【\[]/g, '(').replace(/[】\]]/g, ')')
+      .replace(/[−–—―]/g, '-')
+      .replace(/[×✕✖·⋅∗]/g, '*')
+      .replace(/÷/g, '/')
+      .replace(/≤/g, '<=').replace(/≥/g, '>=').replace(/≠/g, '!=')
+      .replace(/[＜﹤]/g, '<').replace(/[＞﹥]/g, '>')
+      .replace(/[＝]/g, '=')
+      .replace(/[＋]/g, '+')
+      .replace(/[πΠ]/g, 'pi')
+      .replace(/[√]/g, 'sqrt')
+      .replace(/三次根号|立方根/g, 'cbrt').replace(/根号/g, 'sqrt')
+      .replace(/[²]/g, '^2').replace(/[³]/g, '^3')
+      .replace(/[⁰¹²³⁴⁵⁶⁷⁸⁹]/g, function (c) { return '^' + String.fromCharCode(c.charCodeAt(0) - 0x2070 + 48); })
+      .replace(/[₀-₉]/g, function (c) { return String.fromCharCode(c.charCodeAt(0) - 0x2080 + 48); })
+      .replace(/[①②③④⑤⑥⑦⑧⑨⑩]/g, function (c) { return String(c.charCodeAt(0) - 0x2460 + 1); })
+      .replace(/[⑴⑵⑶⑷⑸⑹⑺⑻⑼⑽]/g, function (c) { return String(c.charCodeAt(0) - 0x2473 + 1); })
+      .replace(/[。．]/g, '.')
+      .replace(/[，、]/g, ',');
+  }
+
+  /* 补齐隐性乘号：6pi x → 6*pi*x，2x → 2*x，(x+1)(x-1) → (x+1)*(x-1)。
+     函数名（sqrt 等）后面不能插乘号。 */
+  function insertImplicitMul(src) {
+    var s = String(src), prev;
+    for (var guard = 0; guard < 6; guard++) {
+      prev = s;
+      s = s
+        .replace(/(\d)\s*(?=[a-zA-Z])/g, '$1*')
+        .replace(/(\d|\))\s*(?=\()/g, '$1*')
+        .replace(/\)\s*(?=[a-zA-Z0-9])/g, ')*')
+        .replace(/([a-zA-Z0-9_])\s+(?=[a-zA-Z0-9_])/g, '$1*')
+        .replace(/\bpi\s*(?=[a-zA-Z])/g, 'pi*')
+        .replace(/([a-z])\1(?![a-z0-9])/gi, '$1*$1');   // 手写 xx 当 x²
+      // 字母后接左括号：函数名保留，其余插乘号
+      s = s.replace(/([a-zA-Z_][a-zA-Z0-9_]*)\s*\(/g, function (all, name) {
+        var low = name.toLowerCase();
+        if (MATH_FN[low] || /(sqrt|abs|sin|cos|tan|log|ln|exp|cbrt)$/.test(low)) return all;
+        return name + '*(';
+      });
+      if (s === prev) break;
+    }
+    return s;
+  }
+
+  /* 抹平成可比对的数学文本（用于字面比对和表达式求值） */
+  function flattenMath(src) {
+    return insertImplicitMul(flattenUnicode(flattenLatex(src)))
+      .replace(/\s+/g, ' ')
+      .replace(/^\s+|\s+$/g, '');
+  }
+
+  /* 递归下降求值器：只认 + - * / ^ 括号、pi、函数，绝不 eval，异常一律返回 NaN */
+  function evalMathExpr(src, vars) {
+    try { return evalMathExprInner(src, vars); } catch (e) { return NaN; }
+  }
+
+  function evalMathExprInner(src, vars) {
+    var s = String(src), i = 0, env = vars || {};
+    function fail() { throw new Error('bad'); }
+    function ws() { while (i < s.length && /\s/.test(s[i])) i++; }
+    function expr() {
+      var v = term(); ws();
+      for (;;) {
+        if (s[i] === '+') { i++; v += term(); }
+        else if (s[i] === '-') { i++; v -= term(); }
+        else break;
+        ws();
+      }
+      return v;
+    }
+    function term() {
+      var v = unary(); ws();
+      for (;;) {
+        if (s[i] === '*') { i++; v *= unary(); }
+        else if (s[i] === '/') { i++; v /= unary(); }
+        else break;
+        ws();
+      }
+      return v;
+    }
+    function unary() {
+      ws();
+      if (s[i] === '-') { i++; return -unary(); }
+      if (s[i] === '+') { i++; return unary(); }
+      return power();
+    }
+    function power() {
+      var base = primary(); ws();
+      if (s[i] === '^') { i++; return Math.pow(base, unary()); }
+      return base;
+    }
+    function applyFn(name, v) {
+      switch (name) {
+        case 'sqrt': return Math.sqrt(v);
+        case 'cbrt': return Math.cbrt ? Math.cbrt(v) : Math.sign(v) * Math.pow(Math.abs(v), 1 / 3);
+        case 'abs': return Math.abs(v);
+        case 'sin': return Math.sin(v); case 'cos': return Math.cos(v); case 'tan': return Math.tan(v);
+        case 'log': return Math.log(v); case 'ln': return Math.log(v); case 'exp': return Math.exp(v);
+        default: return NaN;
+      }
+    }
+    function primary() {
+      ws();
+      var c = s[i];
+      if (c === '(') { i++; var v = expr(); ws(); if (s[i] === ')') i++; return v; }
+      if (c >= '0' && c <= '9' || c === '.') {
+        var st = i;
+        while (i < s.length && (s[i] >= '0' && s[i] <= '9' || s[i] === '.')) i++;
+        return parseFloat(s.slice(st, i));
+      }
+      if (c && /[a-zA-Z_]/.test(c)) {
+        var st2 = i;
+        while (i < s.length && /[a-zA-Z_0-9]/.test(s[i])) i++;
+        var name = s.slice(st2, i), low = name.toLowerCase();
+        if (MATH_FN[low]) {
+          ws();
+          var arg;
+          if (s[i] === '(') { i++; arg = expr(); ws(); if (s[i] === ')') i++; }
+          else arg = power();
+          return applyFn(low, arg);
+        }
+        if (name === 'pi' || low === 'pi') return Math.PI;
+        if (name === 'Infinity') return Infinity;
+        if (Object.prototype.hasOwnProperty.call(env, name)) return env[name];
+        fail();
+      }
+      fail();
+    }
+    var out = expr();
+    ws();
+    if (i !== s.length) return NaN;   // 有残留字符 = 不是纯表达式
+    return out;
+  }
+  /* 收集表达式里的变量名（排除 pi 和函数名） */
+  function collectVars(src) {
+    var names = {}, re = /[a-zA-Z_][a-zA-Z0-9_]*/g, m;
+    while ((m = re.exec(src))) {
+      var n = m[0], low = n.toLowerCase();
+      if (low === 'pi' || MATH_FN[low] || low === 'infinity') continue;
+      names[n] = 1;
+    }
+    return Object.keys(names);
+  }
+
+  /* 采样点：故意用非整数，避免 x=1 这类巧合让错答案蒙对 */
+  var SAMPLE_BASE = [1.7, 2.3, 0.37, 3.1, 4.6, 0.83];
+
+  function sampleEnv(vars, round) {
+    var env = {};
+    for (var i = 0; i < vars.length; i++) env[vars[i]] = SAMPLE_BASE[(round + i) % SAMPLE_BASE.length];
+    return env;
+  }
+
+  /* 两表达式是否恒等（在采样点上处处相等） */
+  function exprEqual(a, b) {
+    var src = a + ' ' + b;
+    if (!/[0-9a-zA-Z(]/.test(src)) return false;
+    var vars = collectVars(src), ok = 0, bad = 0;
+    for (var r = 0; r < SAMPLE_BASE.length; r++) {
+      var env = sampleEnv(vars, r);
+      var va = evalMathExpr(a, env), vb = evalMathExpr(b, env);
+      if (!isFinite(va) || !isFinite(vb)) continue;
+      if (Math.abs(va - vb) <= 1e-9 * Math.max(1, Math.abs(va), Math.abs(vb))) ok++;
+      else bad++;
+    }
+    if (bad > 0) return false;
+    return ok >= 2;
+  }
+
+  /* 两表达式是否只差一个常数倍（方程两边同乘不影响等价，如 2(x+1)=(y) ） */
+  function exprProportional(a, b) {
+    var vars = collectVars(a + ' ' + b), ratio = null, ok = 0, bad = 0;
+    for (var r = 0; r < SAMPLE_BASE.length; r++) {
+      var env = sampleEnv(vars, r);
+      var va = evalMathExpr(a, env), vb = evalMathExpr(b, env);
+      if (!isFinite(va) || !isFinite(vb)) continue;
+      if (Math.abs(vb) < 1e-12 && Math.abs(va) < 1e-12) { ok++; continue; }
+      if (Math.abs(vb) < 1e-12) { bad++; continue; }
+      var k = va / vb;
+      if (ratio === null) ratio = k;
+      else if (Math.abs(k - ratio) > 1e-7 * Math.max(1, Math.abs(k))) bad++;
+      else ok++;
+    }
+    return bad === 0 && ok >= 2 && ratio !== null;
+  }
+
+  /* 拆等号（避开 <= >= != ），返回各边 */
+  function splitEquation(src) {
+    var parts = [], cur = '', depth = 0;
+    for (var i = 0; i < src.length; i++) {
+      var c = src[i], prev = src[i - 1];
+      if (c === '(') depth++;
+      if (c === ')') depth--;
+      if (c === '=' && depth === 0 && '<>!'.indexOf(prev) < 0 && src[i + 1] !== '=') {
+        parts.push(cur); cur = ''; continue;
+      }
+      cur += c;
+    }
+    parts.push(cur);
+    return parts;
+  }
+
+  /* 表达式级等价：支持方程 y=6x-x^2 与 6x-x^2 / y=-x^2+6x 互相认定 */
+  function mathEquivalent(u, s) {
+    var us = splitEquation(u), ss = splitEquation(s);
+    function wrapEq(sides) {
+      if (sides.length < 2) return null;
+      var acc = '(' + sides[0] + ')';
+      for (var i = 1; i < sides.length; i++) acc += '-(' + sides[i] + ')';
+      return acc;
+    }
+    if (us.length === 1 && ss.length === 1) return exprEqual(u, s);
+    if (us.length === 1) {
+      // 学生只写了右边 / 左边 / 移项式
+      for (var i = 0; i < ss.length; i++) if (exprEqual(u, ss[i])) return true;
+      var d = wrapEq(ss);
+      return d ? exprEqual(u, d) || exprProportional(u, d) : false;
+    }
+    if (ss.length === 1) return mathEquivalent(s, u);   // 反过来也认
+    var du = wrapEq(us), ds = wrapEq(ss);
+    if (!du || !ds) return false;
+    return exprProportional(du, ds) || exprEqual(du, '-(' + ds + ')');
+  }
+
+  /* 文本宽容比对：去标点、去上标符、认中文包含关系（"开口向上" 认 "向上"） */
+  function textForm(src) {
+    return flattenMath(src)
+      .replace(/\^/g, '')
+      .replace(/[\s,;:。．.、'"“”‘’]/g, '')
+      .replace(/[()]/g, '')
       .toLowerCase();
   }
-  /* 判定单个空：用户答案 vs 标准答案。相等或标准答案含多个可接受写法(用 | 分隔) */
+
+  function textEquivalent(u, s) {
+    var tu = textForm(u), ts = textForm(s);
+    if (!tu || !ts) return false;
+    if (tu === ts) return true;
+    // 中文答案：学生多写几个字也算对（开口向上 ⊃ 向上）
+    if (/[\u4e00-\u9fa5]/.test(ts) && ts.length >= 2 && tu.indexOf(ts) >= 0) return true;
+    return false;
+  }
+
+  /* 区间型答案：range(0,1) 表示 0≤x≤1 内任意值都算对 */
+  var RANGE_RE = /^range\(\s*(-?[0-9.]+)\s*,\s*(-?[0-9.]+)\s*\)$/i;
+
   function matchOne(user, standard) {
-    var u = normalizeAnswer(user);
-    if (!u) return false;
+    var raw = String(user == null ? '' : user);
+    if (!raw.replace(/\s/g, '')) return false;
+    var u = flattenMath(raw);
     var options = String(standard).split('|');
     for (var i = 0; i < options.length; i++) {
-      var s = normalizeAnswer(options[i]);
-      if (s && u === s) return true;
-      // 数值比较：如 9/2 与 4.5
-      var un = Number(u), sn = Number(s);
-      if (!isNaN(un) && !isNaN(sn) && un === sn) return true;
+      var opt = String(options[i]).replace(/[。．]\s*$/, '');
+      var rg = RANGE_RE.exec(opt);
+      if (rg) {
+        var v = evalMathExpr(u, {});
+        if (isFinite(v) && v >= parseFloat(rg[1]) && v <= parseFloat(rg[2])) return true;
+        continue;
+      }
+      if (!opt.replace(/\s/g, '')) continue;
+      var s = flattenMath(opt);
+      if (u === s) return true;                    // ① 抹平后字面相同
+      if (mathEquivalent(u, s)) return true;       // ② 表达式等价
+      // ③ 带括注的答案去掉括注再判一次：1（0≤m≤1） ≡ 1
+      var bare = s.replace(/\*?\([^()]*[<>=][^()]*\)\s*$/, '').replace(/^\([^()]*[<>=][^()]*\)\*?/, '');
+      if (bare && bare !== s && (u === bare || mathEquivalent(u, bare))) return true;
+      if (textEquivalent(raw, opt)) return true;   // ④ 文本宽容
     }
     return false;
   }
@@ -1286,7 +1595,7 @@
         inputsHtml = (q.answer || []).map(function (_, i) {
           return '<div class="answer-fill-row"><span class="answer-fill-no">空 ' + (i + 1) + '</span>' +
             '<input class="answer-fill" data-fill="' + i + '" value="' + esc(saved[i] || '') +
-            '" placeholder="输入第 ' + (i + 1) + ' 空答案，支持 LaTeX"></div>';
+            '" placeholder="第 ' + (i + 1) + ' 空，直接输入答案"></div>';
         }).join('');
       }
       var judged = q.myAnswer && q.myAnswer.judged;
@@ -1303,6 +1612,11 @@
         '<div class="problem-section-body">' +
         '<input type="hidden" id="answerQtype" value="' + q.qtype + '">' +
         inputsHtml +
+        (q.qtype === 'fill'
+          ? '<div class="answer-type-hint">不用写 LaTeX 也能判：<code>x^2</code> 或 <code>x²</code> 或 <code>xx</code> 都认；' +
+            '<code>1/6</code> 与 <code>0.1667</code> 等价；<code>π</code> 可写 <code>pi</code>；<code>√2</code> 可写 <code>根号2</code>；' +
+            '方程可以省略左边的 <code>y=</code>，项的顺序随意。</div>'
+          : '') +
         '<div class="answer-actions"><button type="button" class="btn primary" id="btnSubmitAnswer">提交答案</button>' +
         '<span class="answer-hint">提交后自动判分，结果仅保存在本机</span></div>' +
         '<div id="answerVerdict">' + verdictHtml + '</div>' +
