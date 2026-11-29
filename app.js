@@ -451,7 +451,13 @@
       .replace(/[×✕✖·⋅∗]/g, '*')
       .replace(/÷/g, '/')
       .replace(/≤/g, '<=').replace(/≥/g, '>=').replace(/≠/g, '!=')
+      .replace(/[≦]/g, '<=').replace(/[≧]/g, '>=')
+      .replace(/[⩽]/g, '<=').replace(/[⩾]/g, '>=')
       .replace(/[＜﹤]/g, '<').replace(/[＞﹥]/g, '>')
+      .replace(/大于等于|大于或等于|不小于/g, '>=')
+      .replace(/小于等于|小于或等于|不大于/g, '<=')
+      .replace(/不等于/g, '!=')
+      .replace(/大于/g, '>').replace(/小于/g, '<')
       .replace(/[＝]/g, '=')
       .replace(/[＋]/g, '+')
       .replace(/[πΠ]/g, 'pi')
@@ -648,6 +654,98 @@
     return parts;
   }
 
+  /* 不等式链：y1>y2 与 y2<y1 是同一个事实，2>m>0 与 0<m<2 也是。
+     做法是把链拆成 项 + 运算符，再和"镜像版"（项倒序、符号反向）比一次。 */
+  var INEQ_FLIP = { '<': '>', '>': '<', '<=': '>=', '>=': '<=', '!=': '!=' };
+
+  function parseIneqChain(src) {
+    // 含真等号就交给方程分支处理（先剔掉 <= >= != 里的等号再检查）
+    if (String(src).replace(/<=|>=|!=/g, '').indexOf('=') >= 0) return null;
+    var tokens = String(src).split(/(<=|>=|!=|<|>)/);
+    if (tokens.length < 3 || tokens.length % 2 === 0) return null;
+    var terms = [], ops = [];
+    for (var i = 0; i < tokens.length; i++) {
+      if (i % 2 === 1) { if (tokens[i] === '!=') return null; ops.push(tokens[i]); }
+      else {
+        var t = flattenMath(tokens[i]).replace(/\s/g, '');
+        if (!t) return null;
+        terms.push(t);
+      }
+    }
+    return terms.length === ops.length + 1 ? { terms: terms, ops: ops } : null;
+  }
+
+  function chainKey(chain, mirrored) {
+    var terms = chain.terms.slice(), ops = chain.ops.slice();
+    if (mirrored) {
+      terms.reverse();
+      ops = ops.reverse().map(function (o) { return INEQ_FLIP[o] || o; });
+    }
+    return terms.join('|') + '#' + ops.join(',');
+  }
+
+  function ineqEquivalent(u, s) {
+    var a = parseIneqChain(u), b = parseIneqChain(s);
+    if (!a || !b) return false;
+    var ka = chainKey(a, false);
+    return ka === chainKey(b, false) || ka === chainKey(b, true);
+  }
+
+  /* 把"单变量不等式链"折算成上下界：0<m<2 → (0,2)；m>0且m<2 也能折成同一个区间 */
+  function reduceBounds(chain) {
+    var seen = {};
+    for (var i = 0; i < chain.terms.length; i++) {
+      var vs = collectVars(flattenMath(chain.terms[i]));
+      for (var k = 0; k < vs.length; k++) seen[vs[k]] = 1;
+    }
+    var names = Object.keys(seen);
+    if (names.length !== 1) return null;              // 多变量无法当区间处理
+    var v = names[0];
+    var b = { lo: -Infinity, loInc: true, hi: Infinity, hiInc: true };
+    for (var j = 0; j < chain.ops.length; j++) {
+      var left = flattenMath(chain.terms[j]).replace(/\s/g, '');
+      var right = flattenMath(chain.terms[j + 1]).replace(/\s/g, '');
+      var op = chain.ops[j], other, varOnLeft;
+      if (left === v && right !== v) { other = right; varOnLeft = true; }
+      else if (right === v && left !== v) { other = left; varOnLeft = false; }
+      else return null;
+      var num = evalMathExpr(other, {});
+      if (!isFinite(num)) return null;
+      if (!varOnLeft) op = INEQ_FLIP[op];             // v 在右边时方向要反过来
+      if (op === '<' || op === '<=') {
+        if (num < b.hi || (num === b.hi && op === '<')) { b.hi = num; b.hiInc = (op === '<='); }
+      } else if (op === '>' || op === '>=') {
+        if (num > b.lo || (num === b.lo && op === '>')) { b.lo = num; b.loInc = (op === '>='); }
+      } else return null;
+    }
+    return b;
+  }
+
+  function parseBounds(src) {
+    var parts = String(src).split(/且|，|,|;|；/).filter(function (x) { return x.trim(); });
+    if (!parts.length) return null;
+    var acc = { lo: -Infinity, loInc: true, hi: Infinity, hiInc: true }, any = false;
+    for (var i = 0; i < parts.length; i++) {
+      var ch = parseIneqChain(parts[i]);
+      if (!ch) return null;
+      var b = reduceBounds(ch);
+      if (!b) return null;
+      if (b.lo > acc.lo) { acc.lo = b.lo; acc.loInc = b.loInc; }
+      else if (b.lo === acc.lo) acc.loInc = acc.loInc && b.loInc;
+      if (b.hi < acc.hi) { acc.hi = b.hi; acc.hiInc = b.hiInc; }
+      else if (b.hi === acc.hi) acc.hiInc = acc.hiInc && b.hiInc;
+      any = true;
+    }
+    return any ? acc : null;
+  }
+
+  function boundsEquivalent(u, s) {
+    var a = parseBounds(u), b = parseBounds(s);
+    if (!a || !b) return false;
+    function near(x, y) { return x === y || Math.abs(x - y) <= 1e-9 * Math.max(1, Math.abs(x), Math.abs(y)); }
+    return near(a.lo, b.lo) && near(a.hi, b.hi) && a.loInc === b.loInc && a.hiInc === b.hiInc;
+  }
+
   /* 表达式级等价：支持方程 y=6x-x^2 与 6x-x^2 / y=-x^2+6x 互相认定 */
   function mathEquivalent(u, s) {
     var us = splitEquation(u), ss = splitEquation(s);
@@ -708,10 +806,12 @@
       var s = flattenMath(opt);
       if (u === s) return true;                    // ① 抹平后字面相同
       if (mathEquivalent(u, s)) return true;       // ② 表达式等价
-      // ③ 带括注的答案去掉括注再判一次：1（0≤m≤1） ≡ 1
+      if (ineqEquivalent(u, s)) return true;       // ③ 不等式反向/链倒序等价
+      if (boundsEquivalent(u, s)) return true;     // ③b m>0且m<2 ≡ 0<m<2
+      // ④ 带括注的答案去掉括注再判一次：1（0≤m≤1） ≡ 1
       var bare = s.replace(/\*?\([^()]*[<>=][^()]*\)\s*$/, '').replace(/^\([^()]*[<>=][^()]*\)\*?/, '');
       if (bare && bare !== s && (u === bare || mathEquivalent(u, bare))) return true;
-      if (textEquivalent(raw, opt)) return true;   // ④ 文本宽容
+      if (textEquivalent(raw, opt)) return true;   // ⑤ 文本宽容
     }
     return false;
   }
