@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>题目库</title>
+<link rel="stylesheet" href="vendor/katex/katex.min.css">
+<link rel="stylesheet" href="vendor/highlight-github.min.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar">
+    <button class="side-brand" id="btnHome" title="返回主页">
+      <span class="brand-mark">题</span>
+      <span>题目库</span>
+    </button>
+    <nav class="side-nav">
+      <button class="nav-item active" data-view="bank">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 5h16v14H4zM8 5v14M12 9h5M12 13h5"/></svg>题库
+      </button>
+      <button class="nav-item" data-view="lists">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h11l3 3v13H5zM8 10h8M8 14h8M8 18h6"/></svg>题单
+      </button>
+      <button class="nav-item" data-view="contests">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>比赛
+      </button>
+    </nav>
+    <div class="side-foot" id="sideFoot">题库只读 · 标注存本机</div>
+  </aside>
+
+  <div class="main-area">
+    <header class="topbar">
+      <div class="top-title" id="topTitle">主页</div>
+      <div class="top-actions">
+        <label class="inline-check" title="随机跳题时跳过已通过的题目">
+          <input type="checkbox" id="skipPassed"> 跳过已通过
+        </label>
+        <button class="btn ghost" id="btnRandom" title="快捷键 R">随机跳题 <kbd>R</kbd></button>
+        <button class="btn ghost admin-only" id="btnPublish" title="导出 data.js 覆盖到网站目录即可发布新题库">发布题库</button>
+        <button class="btn ghost" id="btnExport">导出备份</button>
+        <button class="btn ghost admin-only" id="btnImport">导入</button>
+        <button class="btn primary admin-only" id="btnNew">＋ 新建题目</button>
+      </div>
+    </header>
+
+    <main id="homeView" class="view">
+      <div class="home-grid home-top">
+        <section class="card banner-card">
+          <div class="banner-slide active" data-slide="0">
+            <div class="banner-tag">题目库</div>
+            <div class="banner-title">秋日刷题计划</div>
+            <div class="banner-sub">语数英政史物化 · 三大竞赛 · 题号结构化整理</div>
+          </div>
+          <div class="banner-slide" data-slide="1">
+            <div class="banner-tag">每日打卡</div>
+            <div class="banner-title">今天也要进步</div>
+            <div class="banner-sub">打卡不断，刷题不慌 · 连续天数自动记录</div>
+          </div>
+          <div class="banner-slide" data-slide="2">
+            <div class="banner-tag">题号规则</div>
+            <div class="banner-title">一眼看懂出处</div>
+            <div class="banner-sub">ENG_09A_U5_Reading2_1_4 = 英语九上 U5 Reading2 作业第1题第4小题</div>
+          </div>
+          <div class="banner-dots" id="bannerDots"></div>
+        </section>
+
+        <section class="card fortune-card" id="checkinCard">
+          <div class="fortune-head"><span>我的运势</span><span class="fortune-tag">万事皆宜</span></div>
+          <div class="fortune-big" id="fortuneBig">大吉</div>
+          <div class="fortune-row">宜：刷题、整理错题</div>
+          <div class="fortune-row">宜：写题解、背知识点</div>
+          <div class="fortune-streak">已连续打卡 <b id="streakDays">0</b> 天 · 累计 <b id="totalDays">0</b> 天</div>
+          <button class="btn primary small" id="btnCheckin">今日打卡</button>
+        </section>
+      </div>
+
+      <div class="home-grid home-mid">
+        <section class="card jump-card">
+          <h3 class="card-title">题目跳转</h3>
+          <p class="card-hint">输入完整题号，直接定位到那道题</p>
+          <div class="jump-row">
+            <input id="jumpCode" placeholder="例：ENG_09A_U5_Reading2_1_4">
+            <button class="btn danger small" id="btnJump">跳转</button>
+            <button class="btn ghost small" id="btnHomeRandom">随机刷题</button>
+          </div>
+          <div id="jumpHint" class="jump-hint"></div>
+        </section>
+
+        <section class="card stats-card" id="statsCard">
+          <h3 class="card-title">刷题统计 <span class="card-sub">最近 14 天</span></h3>
+          <div id="statsChart" class="stats-chart"></div>
+          <div class="stats-legend"><span class="legend-bar"></span>每日标记题数 <span class="legend-line"></span>累计题数</div>
+        </section>
+      </div>
+
+      <div class="home-grid home-bottom">
+        <section class="card">
+          <h3 class="card-title">错题回顾 <span class="card-sub">尝试但未通过</span></h3>
+          <div id="failedList" class="mini-list"></div>
+        </section>
+        <section class="card">
+          <h3 class="card-title">我的收藏 <span class="card-sub">最近更新</span></h3>
+          <div id="favList" class="mini-list"></div>
+        </section>
+        <section class="card notice-card">
+          <h3 class="card-title">本站公告</h3>
+          <div id="noticeList" class="notice-list"></div>
+        </section>
+      </div>
+    </main>
+
+    <main id="bankView" class="view hidden">
+      <section class="filter-panel">
+        <div class="filter-line">
+          <span class="filter-label">所属题库</span>
+          <div class="chip-row" id="libraryChips"></div>
+        </div>
+        <div class="filter-line">
+          <span class="filter-label">筛选条件</span>
+          <select id="statusFilter" class="control select-control">
+            <option value="全部">全部状态</option>
+            <option value="passed">已通过</option>
+            <option value="failed">尝试但未通过</option>
+            <option value="none">未标记</option>
+            <option value="favorite">只看收藏</option>
+          </select>
+          <input id="tagFilter" class="control text-control" placeholder="知识点 / 来源（如：动态规划）" list="tagSuggestions">
+          <div class="search-wrap">
+            <input id="keyword" class="control text-control" placeholder="搜索标题、正文、题解或题号">
+            <span class="search-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg>
+            </span>
+          </div>
+        </div>
+        <div class="filter-line selected-line">
+          <span class="filter-label">已选择</span>
+          <div id="selectedChips" class="selected-chips"></div>
+        </div>
+        <div class="filter-line result-line">
+          <span class="result-text">共计 <b id="resultCount">0</b> 条结果</span>
+          <span class="flex-spacer"></span>
+          <button id="btnClear" class="link-btn">清除筛选</button>
+          <button id="btnSearch" class="btn primary small">搜索</button>
+        </div>
+      </section>
+
+      <section class="list-card">
+        <table class="problem-table">
+          <thead>
+            <tr>
+              <th class="col-status" title="通过 / 尝试未通过 / 收藏">状态</th>
+              <th class="col-number sortable" data-sort="code">题号 <span class="sort-mark">↕</span></th>
+              <th class="col-title sortable" data-sort="title">题目名称 <span class="sort-mark">↕</span></th>
+              <th class="col-tags">知识点标签</th>
+              <th class="col-subject">学科</th>
+              <th class="col-solution">题解</th>
+              <th class="col-updated sortable" data-sort="updatedAt">最近更新 <span class="sort-mark">↕</span></th>
+            </tr>
+          </thead>
+          <tbody id="problemRows"></tbody>
+        </table>
+        <div class="list-footer">
+          <span id="pageInfo" class="page-info"></span>
+          <div id="pagination" class="pagination"></div>
+        </div>
+      </section>
+    </main>
+
+    <main id="listView" class="view hidden">
+      <section class="filter-panel">
+        <div class="plaza-cards" id="listCategoryCards"></div>
+      </section>
+      <section class="card list-plaza-body">
+        <div class="list-tabs" id="listTabs"></div>
+        <div class="list-card-grid" id="listCards"></div>
+      </section>
+    </main>
+
+    <main id="listDetailView" class="view hidden"><div id="listDetailRoot"></div></main>
+
+    <main id="contestView" class="view hidden">
+      <section class="filter-panel">
+        <div class="filter-line"><span class="filter-label">比赛分类</span><div class="chip-row" id="contestCategoryChips"></div></div>
+        <div class="filter-line">
+          <span class="filter-label">比赛系列</span><div class="chip-row" id="contestSeriesChips"></div>
+          <div class="search-wrap"><input id="contestKeyword" class="control text-control" placeholder="搜索比赛名称"></div>
+          <button class="btn primary small" id="btnContestSearch">查找</button>
+        </div>
+        <div class="filter-line result-line">
+          <span class="result-text">共 <b id="contestCount">0</b> 条结果</span>
+          <span class="flex-spacer"></span>
+          <button class="btn ghost small" id="btnClearContest">清除筛选</button>
+          <button class="btn primary small" id="btnNewContest">＋ 新建比赛</button>
+        </div>
+      </section>
+      <section class="list-card"><div id="contestRows"></div></section>
+    </main>
+
+    <main id="contestDetailView" class="view hidden"><div id="contestDetailRoot"></div></main>
+
+    <main id="problemView" class="view hidden"><div id="problemRoot"></div></main>
+
+    <footer class="page-foot">题库由管理员发布 · 你的收藏 / 状态 / 标注只保存在本机浏览器 · 记得定期「导出备份」</footer>
+  </div>
+</div>
+
+<datalist id="tagSuggestions"></datalist>
+<input type="file" id="importFile" accept="application/json,.json" hidden>
+<div id="modalRoot"></div>
+
+<div id="lightbox" class="lightbox hidden">
+  <div class="lightbox-bar">
+    <button class="lb-btn" id="lbZoomOut" title="缩小">−</button>
+    <span id="lbScale" class="lb-scale">100%</span>
+    <button class="lb-btn" id="lbZoomIn" title="放大">＋</button>
+    <button class="lb-btn" id="lbReset" title="还原">还原</button>
+    <span class="flex-spacer"></span>
+    <button class="lb-btn close" id="lbClose" title="关闭">×</button>
+  </div>
+  <div class="lightbox-stage" id="lbStage"><img id="lbImage" alt=""></div>
+  <div id="lbCaption" class="lightbox-caption"></div>
+</div>
+
+<div id="toast" class="toast"></div>
+
+<script src="vendor/marked.min.js"></script>
+<script src="vendor/purify.min.js"></script>
+<script src="vendor/katex/katex.min.js"></script>
+<script src="vendor/katex/auto-render.min.js"></script>
+<script src="vendor/highlight.min.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
