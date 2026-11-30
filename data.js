@@ -2,8 +2,8 @@
 /* 九创数学九上二次函数作业题库，题号规范见 README.txt */
 (function () {
   window.QUESTION_BANK = {
-  "version": 4,
-  "exportedAt": "2026-11-30T10:55:15.375Z",
+  "version": 5,
+  "exportedAt": "2026-11-30T11:33:41.159Z",
   "questions": [
     {
       "id": "MAT_09A_U35_001",
@@ -9560,6 +9560,424 @@
       "images": [],
       "createdAt": "2026-11-30T10:55:15.375Z",
       "updatedAt": "2026-11-30T10:55:15.375Z"
+    },
+    {
+      "id": "MAT_09A_U15CL_001",
+      "code": "MAT_09A_U15CL_001",
+      "subject": "数学",
+      "kind": "text",
+      "title": "选择题第1题·弧长与扇形面积课堂",
+      "source": "九创数学第15课时 弧长与扇形面积课堂作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "如图1是一块弘扬“社会主义核心价值观”的扇面宣传展板，该展板的部分示意图如图2所示，它是以 $O$ 为圆心，$OA$，$OB$ 长分别为半径，圆心角 $\\angle O＝120^\\circ$ 形成的扇面，若 $OA＝3m$，$OB＝1.5m$，则阴影部分的面积为（　　）\n\nA．$4.25\\pi m^2$　　B．$3.25\\pi m^2$　　C．$3\\pi m^2$　　D．$2.25\\pi m^2$\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u15cl/p01.jpg)\n\n</details>",
+      "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
+      "tags": [
+        "弧长与扇形面积课堂"
+      ],
+      "images": [],
+      "createdAt": "2026-11-30T11:33:41.159Z",
+      "updatedAt": "2026-11-30T11:33:41.159Z"
+    },
+    {
+      "id": "MAT_09A_U15CL_002",
+      "code": "MAT_09A_U15CL_002",
+      "subject": "数学",
+      "kind": "text",
+      "title": "选择题第2题·弧长与扇形面积课堂",
+      "source": "九创数学第15课时 弧长与扇形面积课堂作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "如图，直径 $AB$ 为 6 的半圆，绕 $A$ 点逆时针旋转 $60^\\circ$，此时点 $B$ 到了点 $B'$，则图中阴影部分的面积是（　　）\n\nA．$3\\pi$　　B．$6\\pi$　　C．$5\\pi$　　D．$4\\pi$\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u15cl/p01.jpg)\n\n</details>",
+      "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
+      "tags": [
+        "弧长与扇形面积课堂"
+      ],
+      "images": [],
+      "createdAt": "2026-11-30T11:33:41.159Z",
+      "updatedAt": "2026-11-30T11:33:41.159Z",
+      "qtype": "choice",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "id": "MAT_09A_U15CL_003",
+      "code": "MAT_09A_U15CL_003",
+      "subject": "数学",
+      "kind": "text",
+      "title": "填空题第3题·弧长与扇形面积课堂",
+      "source": "九创数学第15课时 弧长与扇形面积课堂作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "如图，在正方形 $ABCD$ 中，边长 $AB＝1$，将正方形 $ABCD$ 绕点 $A$ 按逆时针方向旋转 $180^\\circ$ 至正方形 $AB_1C_1D_1$，则线段 $CD$ 扫过的面积为______．\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u15cl/p01.jpg)\n\n</details>",
+      "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
+      "tags": [
+        "弧长与扇形面积课堂"
+      ],
+      "images": [],
+      "createdAt": "2026-11-30T11:33:41.159Z",
+      "updatedAt": "2026-11-30T11:33:41.159Z",
+      "qtype": "choice",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "id": "MAT_09A_U15CL_004",
+      "code": "MAT_09A_U15CL_004",
+      "subject": "数学",
+      "kind": "text",
+      "title": "填空题第4题·弧长与扇形面积课堂",
+      "source": "九创数学第15课时 弧长与扇形面积课堂作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "某款“不倒翁”（图1）的主视图是图2，$PA$，$PB$ 分别与 $\\overset{\\frown}{AMB}$ 所在圆相切于点 $A$，$B$．若该圆半径是 $9cm$，$\\angle P＝40^\\circ$，则 $\\overset{\\frown}{AMB}$ 的长是______．\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u15cl/p01.jpg)\n\n</details>",
+      "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
+      "tags": [
+        "弧长与扇形面积课堂"
+      ],
+      "images": [],
+      "createdAt": "2026-11-30T11:33:41.159Z",
+      "updatedAt": "2026-11-30T11:33:41.159Z",
+      "qtype": "fill",
+      "answer": [
+        "11πcm"
+      ]
+    },
+    {
+      "id": "MAT_09A_U15CL_005",
+      "code": "MAT_09A_U15CL_005",
+      "subject": "数学",
+      "kind": "text",
+      "title": "填空题第5题·弧长与扇形面积课堂",
+      "source": "九创数学第15课时 弧长与扇形面积课堂作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "如图，已知正方形 $ABCD$ 的边长为 $12cm$，$E$ 为 $CD$ 边上一点，$DE＝5cm$．以点 $A$ 为中心，将 $\\triangle ADE$ 按顺时针方向旋转得 $\\triangle ABF$，则点 $E$ 所经过的路径长为______$cm$．\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u15cl/p01.jpg)\n\n</details>",
+      "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
+      "tags": [
+        "弧长与扇形面积课堂"
+      ],
+      "images": [],
+      "createdAt": "2026-11-30T11:33:41.159Z",
+      "updatedAt": "2026-11-30T11:33:41.159Z"
+    },
+    {
+      "id": "MAT_09A_U15CL_006",
+      "code": "MAT_09A_U15CL_006",
+      "subject": "数学",
+      "kind": "text",
+      "title": "填空题第6题·弧长与扇形面积课堂",
+      "source": "九创数学第15课时 弧长与扇形面积课堂作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "如图，将扇形 $AOB$ 沿 $OB$ 方向平移，使点 $O$ 移到 $OB$ 的中点 $O'$ 处，得到扇形 $A'O'B'$．若 $\\angle O＝90^\\circ$，$OA＝2$，则阴影部分的面积为______．\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u15cl/p01.jpg)\n\n</details>",
+      "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
+      "tags": [
+        "弧长与扇形面积课堂"
+      ],
+      "images": [],
+      "createdAt": "2026-11-30T11:33:41.159Z",
+      "updatedAt": "2026-11-30T11:33:41.159Z"
+    },
+    {
+      "id": "MAT_09A_U15CL_007",
+      "code": "MAT_09A_U15CL_007",
+      "subject": "数学",
+      "kind": "text",
+      "title": "填空题第7题·弧长与扇形面积课堂",
+      "source": "九创数学第15课时 弧长与扇形面积课堂作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "某仿古墙上原有一个矩形的门洞，现要将它改为一个圆弧形的门洞，圆弧所在的圆外接于矩形，如图，已知矩形的宽为 $2m$，高为 $2\\sqrt{3}m$，则改建后门洞的圆弧长是______$m$．\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u15cl/p01.jpg)\n\n</details>",
+      "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
+      "tags": [
+        "弧长与扇形面积课堂"
+      ],
+      "images": [],
+      "createdAt": "2026-11-30T11:33:41.159Z",
+      "updatedAt": "2026-11-30T11:33:41.159Z"
+    },
+    {
+      "id": "MAT_09A_U15HW_001",
+      "code": "MAT_09A_U15HW_001",
+      "subject": "数学",
+      "kind": "text",
+      "title": "选择题第1题·弧长与扇形面积家庭",
+      "source": "九创数学第15课时 弧长与扇形面积家庭作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "如图，一张半径为 1 的圆形纸片在边长为 $a$（$a\\geq 3$）的正方形内任意移动，则在该正方形内，这张圆形纸片“不能接触到的部分”的面积是（　　）\n\nA．$a^2-\\pi$　　B．$4-\\pi$　　C．$\\pi$　　D．$(4-\\pi)a^2$\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u15hw/p01.jpg)\n\n</details>",
+      "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
+      "tags": [
+        "弧长与扇形面积家庭"
+      ],
+      "images": [],
+      "createdAt": "2026-11-30T11:33:41.159Z",
+      "updatedAt": "2026-11-30T11:33:41.159Z",
+      "qtype": "choice",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "id": "MAT_09A_U15HW_002",
+      "code": "MAT_09A_U15HW_002",
+      "subject": "数学",
+      "kind": "text",
+      "title": "选择题第2题·弧长与扇形面积家庭",
+      "source": "九创数学第15课时 弧长与扇形面积家庭作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "如图，$AB$ 是 $\\odot O$ 的直径，$CD$ 是弦，点 $C$，$D$ 在直径 $AB$ 的两侧．若 $\\angle AOC:\\angle AOD:\\angle DOB＝2:7:11$，$CD＝4$，则 $\\overset{\\frown}{CD}$ 的长为（　　）\n\nA．$2\\pi$　　B．$4\\pi$　　C．$\\dfrac{\\sqrt{2}}{2}\\pi$　　D．$\\sqrt{2}\\pi$\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u15hw/p01.jpg)\n\n</details>",
+      "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
+      "tags": [
+        "弧长与扇形面积家庭"
+      ],
+      "images": [],
+      "createdAt": "2026-11-30T11:33:41.159Z",
+      "updatedAt": "2026-11-30T11:33:41.159Z",
+      "qtype": "choice",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "id": "MAT_09A_U15HW_003",
+      "code": "MAT_09A_U15HW_003",
+      "subject": "数学",
+      "kind": "text",
+      "title": "填空题第3题·弧长与扇形面积家庭",
+      "source": "九创数学第15课时 弧长与扇形面积家庭作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "如图，在 $Rt\\triangle ABC$ 中，$\\angle C＝90^\\circ$，$\\angle B＝30^\\circ$，$AB＝8$，以点 $C$ 为圆心，$CA$ 的长为半径画弧，交 $AB$ 于点 $D$，则 $\\overset{\\frown}{AD}$ 的长为______．\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u15hw/p01.jpg)\n\n</details>",
+      "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
+      "tags": [
+        "弧长与扇形面积家庭"
+      ],
+      "images": [],
+      "createdAt": "2026-11-30T11:33:41.159Z",
+      "updatedAt": "2026-11-30T11:33:41.159Z"
+    },
+    {
+      "id": "MAT_09A_U15HW_004",
+      "code": "MAT_09A_U15HW_004",
+      "subject": "数学",
+      "kind": "text",
+      "title": "填空题第4题·弧长与扇形面积家庭",
+      "source": "九创数学第15课时 弧长与扇形面积家庭作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "（1）已知圆弧的半径为 24，所对的圆心角为 $60^\\circ$，它的弧长为______．\n（2）已知一条弧的半径为 9，弧长为 $3\\pi$，那么这条弧所对的圆心角为______．\n（3）如图，已知 $\\overset{\\frown}{AB}$ 长为 $12\\pi cm$，$\\angle AOB＝160^\\circ$，则 $\\odot O$ 的半径______．\n（4）已知扇形的半径为 $3cm$，圆心角为 $120^\\circ$，则扇形的面积为______$cm^2$．\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u15hw/p01.jpg)\n\n</details>",
+      "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
+      "tags": [
+        "弧长与扇形面积家庭"
+      ],
+      "images": [],
+      "createdAt": "2026-11-30T11:33:41.159Z",
+      "updatedAt": "2026-11-30T11:33:41.159Z",
+      "qtype": "fill",
+      "answer": [
+        "60°"
+      ]
+    },
+    {
+      "id": "MAT_09A_U15HW_005",
+      "code": "MAT_09A_U15HW_005",
+      "subject": "数学",
+      "kind": "text",
+      "title": "填空题第5题·弧长与扇形面积家庭",
+      "source": "九创数学第15课时 弧长与扇形面积家庭作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "如图，菱形 $ABCD$ 中，分别以点 $A$，$C$ 为圆心，$AD$，$CB$ 长为半径画弧，分别交对角线 $AC$ 于点 $E$，$F$．若 $AB＝2$，$\\angle BAD＝60^\\circ$，则图中阴影部分的面积为______．（结果不取近似值）\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u15hw/p01.jpg)\n\n</details>",
+      "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
+      "tags": [
+        "弧长与扇形面积家庭"
+      ],
+      "images": [],
+      "createdAt": "2026-11-30T11:33:41.159Z",
+      "updatedAt": "2026-11-30T11:33:41.159Z"
+    },
+    {
+      "id": "MAT_09A_U15HW_006",
+      "code": "MAT_09A_U15HW_006",
+      "subject": "数学",
+      "kind": "text",
+      "title": "填空题第6题·弧长与扇形面积家庭",
+      "source": "九创数学第15课时 弧长与扇形面积家庭作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "已知：如图，半圆 $O$ 的直径 $AB＝12cm$，点 $C$，$D$ 是这个半圆的三等分点，则弦 $AC$，$AD$ 和弧 $CD$ 围成的图形（图中阴影部分）的面积 $S$ 是______．\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u15hw/p01.jpg)\n\n</details>",
+      "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
+      "tags": [
+        "弧长与扇形面积家庭"
+      ],
+      "images": [],
+      "createdAt": "2026-11-30T11:33:41.159Z",
+      "updatedAt": "2026-11-30T11:33:41.159Z",
+      "qtype": "fill",
+      "answer": [
+        "6πcm^2"
+      ]
+    },
+    {
+      "id": "MAT_09A_U15HW_007",
+      "code": "MAT_09A_U15HW_007",
+      "subject": "数学",
+      "kind": "text",
+      "title": "填空题第7题·弧长与扇形面积家庭",
+      "source": "九创数学第15课时 弧长与扇形面积家庭作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "如图，边长为 12 的正方形 $ABCD$ 的对角线交于点 $O$，以 $OC$ 为半径的扇形的圆心角 $\\angle FOH＝90^\\circ$，则图中阴影部分面积是______．\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u15hw/p01.jpg)\n\n</details>",
+      "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
+      "tags": [
+        "弧长与扇形面积家庭"
+      ],
+      "images": [],
+      "createdAt": "2026-11-30T11:33:41.159Z",
+      "updatedAt": "2026-11-30T11:33:41.159Z",
+      "qtype": "fill",
+      "answer": [
+        "18π-4"
+      ]
+    },
+    {
+      "id": "MAT_09A_U15HW_008",
+      "code": "MAT_09A_U15HW_008",
+      "subject": "数学",
+      "kind": "text",
+      "title": "填空题第8题·弧长与扇形面积家庭",
+      "source": "九创数学第15课时 弧长与扇形面积家庭作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "如图，半径为 1 的半圆形纸片，按如图方式折叠，使对折后半圆弧的中点 $M$ 与圆心 $O$ 重合，则图中阴影部分的面积是______．\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u15hw/p01.jpg)\n\n</details>",
+      "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
+      "tags": [
+        "弧长与扇形面积家庭"
+      ],
+      "images": [],
+      "createdAt": "2026-11-30T11:33:41.159Z",
+      "updatedAt": "2026-11-30T11:33:41.159Z"
+    },
+    {
+      "id": "MAT_09A_U15HW_009",
+      "code": "MAT_09A_U15HW_009",
+      "subject": "数学",
+      "kind": "text",
+      "title": "填空题第9题·弧长与扇形面积家庭",
+      "source": "九创数学第15课时 弧长与扇形面积家庭作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "如图，在正方形 $ABCD$ 中，$AC$ 和 $BD$ 交于点 $O$，过点 $O$ 的直线 $EF$ 交 $AB$ 于点 $E$（$E$ 不与 $A$，$B$ 重合），交 $CD$ 于点 $F$．以点 $O$ 为圆心，$OC$ 为半径的圆交直线 $EF$ 于点 $M$，$N$．若 $AB＝1$，则图中阴影部分的面积为______．\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u15hw/p01.jpg)\n\n</details>",
+      "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
+      "tags": [
+        "弧长与扇形面积家庭"
+      ],
+      "images": [],
+      "createdAt": "2026-11-30T11:33:41.159Z",
+      "updatedAt": "2026-11-30T11:33:41.159Z"
+    },
+    {
+      "id": "MAT_09A_U15HW_010",
+      "code": "MAT_09A_U15HW_010",
+      "subject": "数学",
+      "kind": "text",
+      "title": "填空题第10题·弧长与扇形面积家庭",
+      "source": "九创数学第15课时 弧长与扇形面积家庭作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "如图，在 $Rt\\triangle ABC$ 中，$\\angle ACB＝90^\\circ$，$AB＝\\sqrt{5}$，$BC＝2$，以点 $A$ 为圆心，$AC$ 长为半径画弧，交 $AB$ 于点 $D$，交 $AC$ 于点 $C$；以点 $B$ 为圆心，$AC$ 长为半径画弧，交 $AB$ 于点 $E$，交 $BC$ 于点 $F$，则图中阴影部分的面积为______．\n\n<details><summary>查看原题页（第 2 页）</summary>\n\n![原题第2页](math9a/mat_09a_u15hw/p02.jpg)\n\n</details>",
+      "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
+      "tags": [
+        "弧长与扇形面积家庭"
+      ],
+      "images": [],
+      "createdAt": "2026-11-30T11:33:41.159Z",
+      "updatedAt": "2026-11-30T11:33:41.159Z"
+    },
+    {
+      "id": "MAT_09A_U15HW_011",
+      "code": "MAT_09A_U15HW_011",
+      "subject": "数学",
+      "kind": "text",
+      "title": "填空题第11题·弧长与扇形面积家庭",
+      "source": "九创数学第15课时 弧长与扇形面积家庭作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "如图，在矩形 $ABCD$ 中，已知 $AB＝4$，$BC＝3$，矩形在直线 $l$ 上绕其右下角的顶点 $B$ 向右旋转 $90^\\circ$ 至图①位置，再绕右下角的顶点继续向右旋转 $90^\\circ$ 至图②位置，…，依次类推，这样连续旋转 2015 次后，顶点 $A$ 在整个旋转过程中所经过的路程之和是______．\n\n<details><summary>查看原题页（第 2 页）</summary>\n\n![原题第2页](math9a/mat_09a_u15hw/p02.jpg)\n\n</details>",
+      "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
+      "tags": [
+        "弧长与扇形面积家庭"
+      ],
+      "images": [],
+      "createdAt": "2026-11-30T11:33:41.159Z",
+      "updatedAt": "2026-11-30T11:33:41.159Z",
+      "qtype": "fill",
+      "answer": [
+        "3024π"
+      ]
+    },
+    {
+      "id": "MAT_09A_U15HW_012",
+      "code": "MAT_09A_U15HW_012",
+      "subject": "数学",
+      "kind": "text",
+      "title": "填空题第12题·弧长与扇形面积家庭",
+      "source": "九创数学第15课时 弧长与扇形面积家庭作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "如图，在 $\\triangle ABC$ 中，$\\angle ACB＝90^\\circ$，$AC＝BC＝2\\sqrt{2}$，将 $\\triangle ABC$ 绕 $AC$ 的中点 $D$ 逆时针旋转 $90^\\circ$ 得到 $\\triangle A'B'C'$，其中点 $B$ 的运动路径为弧 $BB'$，则图中阴影部分的面积为______．\n\n<details><summary>查看原题页（第 2 页）</summary>\n\n![原题第2页](math9a/mat_09a_u15hw/p02.jpg)\n\n</details>",
+      "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
+      "tags": [
+        "弧长与扇形面积家庭"
+      ],
+      "images": [],
+      "createdAt": "2026-11-30T11:33:41.159Z",
+      "updatedAt": "2026-11-30T11:33:41.159Z"
+    },
+    {
+      "id": "MAT_09A_U15HW_013",
+      "code": "MAT_09A_U15HW_013",
+      "subject": "数学",
+      "kind": "text",
+      "title": "解答题第13题·弧长与扇形面积家庭",
+      "source": "九创数学第15课时 弧长与扇形面积家庭作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "如图，已知四边形 $ABCD$ 内接于圆 $O$，连接 $BD$，$\\angle BAD＝105^\\circ$，$\\angle DBC＝75^\\circ$．\n（1）求证：$BD＝CD$；\n（2）若圆 $O$ 的半径为 3，求 $\\overset{\\frown}{BC}$ 的长．\n\n<details><summary>查看原题页（第 2 页）</summary>\n\n![原题第2页](math9a/mat_09a_u15hw/p02.jpg)\n\n</details>",
+      "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
+      "tags": [
+        "弧长与扇形面积家庭"
+      ],
+      "images": [],
+      "createdAt": "2026-11-30T11:33:41.159Z",
+      "updatedAt": "2026-11-30T11:33:41.159Z"
+    },
+    {
+      "id": "MAT_09A_U15HW_014",
+      "code": "MAT_09A_U15HW_014",
+      "subject": "数学",
+      "kind": "text",
+      "title": "解答题第14题·弧长与扇形面积家庭",
+      "source": "九创数学第15课时 弧长与扇形面积家庭作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "如图，在 $\\triangle BCE$ 中，点 $A$ 是边 $BE$ 上一点，以 $AB$ 为直径的 $\\odot O$ 与 $CE$ 相切于点 $D$，$AD\\parallel OC$，点 $F$ 为 $OC$ 与 $\\odot O$ 的交点．\n（1）求证：$CB$ 是 $\\odot O$ 的切线；\n（2）连接 $DB$ 与 $OC$ 交于点 $G$，$FG＝2$，$BD＝4\\sqrt{3}$，求阴影部分面积．\n\n<details><summary>查看原题页（第 2 页）</summary>\n\n![原题第2页](math9a/mat_09a_u15hw/p02.jpg)\n\n</details>",
+      "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
+      "tags": [
+        "弧长与扇形面积家庭"
+      ],
+      "images": [],
+      "createdAt": "2026-11-30T11:33:41.159Z",
+      "updatedAt": "2026-11-30T11:33:41.159Z",
+      "qtype": "choice",
+      "answer": [
+        "B"
+      ]
     }
   ],
   "lists": [
@@ -10378,6 +10796,53 @@
         "MAT_09A_UD922_019",
         "MAT_09A_UD922_020",
         "MAT_09A_UD922_021"
+      ]
+    },
+    {
+      "id": "list_MAT_09A_U15CL",
+      "code": "MAT_09A_U15CL",
+      "createdAt": "2026-11-30T11:33:41.159Z",
+      "title": "九上数学·第15课时 弧长与扇形面积课堂作业",
+      "category": "进阶",
+      "type": "我的题单",
+      "author": "题目库",
+      "favorites": 0,
+      "description": "九创数学第15课时 弧长与扇形面积课堂作业，共 7 题。圆与扇形专题（原 PDF 导入）。",
+      "codes": [
+        "MAT_09A_U15CL_001",
+        "MAT_09A_U15CL_002",
+        "MAT_09A_U15CL_003",
+        "MAT_09A_U15CL_004",
+        "MAT_09A_U15CL_005",
+        "MAT_09A_U15CL_006",
+        "MAT_09A_U15CL_007"
+      ]
+    },
+    {
+      "id": "list_MAT_09A_U15HW",
+      "code": "MAT_09A_U15HW",
+      "createdAt": "2026-11-30T11:33:41.159Z",
+      "title": "九上数学·第15课时 弧长与扇形面积家庭作业",
+      "category": "进阶",
+      "type": "我的题单",
+      "author": "题目库",
+      "favorites": 0,
+      "description": "九创数学第15课时 弧长与扇形面积家庭作业，共 14 题。圆与扇形专题（原 PDF 导入）。",
+      "codes": [
+        "MAT_09A_U15HW_001",
+        "MAT_09A_U15HW_002",
+        "MAT_09A_U15HW_003",
+        "MAT_09A_U15HW_004",
+        "MAT_09A_U15HW_005",
+        "MAT_09A_U15HW_006",
+        "MAT_09A_U15HW_007",
+        "MAT_09A_U15HW_008",
+        "MAT_09A_U15HW_009",
+        "MAT_09A_U15HW_010",
+        "MAT_09A_U15HW_011",
+        "MAT_09A_U15HW_012",
+        "MAT_09A_U15HW_013",
+        "MAT_09A_U15HW_014"
       ]
     }
   ],
