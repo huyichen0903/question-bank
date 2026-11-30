@@ -93,8 +93,8 @@ button { cursor: pointer; }
 }
 .zf-entry:hover { transform: translateY(-1px); box-shadow: 0 6px 18px rgba(90, 70, 150, .12); }
 .zf-entry-icon {
-  flex: none; width: 42px; height: 42px; border-radius: 11px; display: grid; place-items: center;
-  background: linear-gradient(135deg, #8b5cf6, #4f8ef7); color: #fff; font-size: 20px; font-weight: 700;
+  flex: none; width: 42px; height: 42px; border-radius: 50%; display: block;
+  object-fit: contain; background: #fff;
 }
 .zf-entry-body { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px; }
 .zf-entry-title { font-size: 15px; font-weight: 700; color: #4c3d7a; }
@@ -185,10 +185,9 @@ button { cursor: pointer; }
 }
 .brand { display: flex; align-items: center; gap: 10px; white-space: nowrap; }
 .brand-mark {
-  display: inline-flex; align-items: center; justify-content: center;
-  width: 28px; height: 28px; border-radius: 8px;
-  background: linear-gradient(135deg, #35b58a, #2387d1);
-  color: #fff; font-weight: 600; font-size: 15px;
+  display: block; flex: none;
+  width: 30px; height: 30px; border-radius: 50%;
+  object-fit: contain; background: #fff;
 }
 .brand-name { font-size: 17px; font-weight: 600; letter-spacing: 0.5px; }
 .brand-sub { color: #96a3ae; font-size: 12px; margin-left: 4px; }
