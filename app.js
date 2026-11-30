@@ -35,7 +35,7 @@
 
   var state = {
     all: [], filtered: [], page: 1, pageSize: 20,
-    view: 'home', library: '全部', status: '全部', tag: '', keyword: '',
+    view: 'home', library: '全部', status: '全部', tags: [], keyword: '',
     sort: 'updatedAt', sortDir: 'desc',
     selectedId: null, detailTab: 'statement', editor: null,
     lists: [], contests: [],
@@ -896,10 +896,12 @@
     if (state.status === 'favorite') list = list.filter(function (q) { return q.favorite; });
     else if (state.status !== '全部') list = list.filter(function (q) { return q.status === state.status; });
 
-    var tag = state.tag.trim().toLowerCase();
-    if (tag) {
+    /* 标签筛选：多个标签之间是「或」——任一标签命中即保留 */
+    if (state.tags.length) {
+      var want = state.tags.map(function (t) { return String(t).toLowerCase(); });
       list = list.filter(function (q) {
-        return (q.tags || []).some(function (t) { return t.toLowerCase().indexOf(tag) >= 0; });
+        var own = (q.tags || []).map(function (t) { return String(t).toLowerCase(); });
+        return want.some(function (w) { return own.indexOf(w) >= 0; });
       });
     }
     var kw = state.keyword.trim().toLowerCase();
@@ -934,16 +936,43 @@
 
   function renderSelected() {
     var items = [];
-    if (state.library !== '全部') items.push(['library', '题库', libraryLabel(state.library)]);
-    if (state.status !== '全部') items.push(['status', '状态', STATUS_TEXT[state.status] || state.status]);
-    if (state.tag.trim()) items.push(['tag', '知识点', state.tag.trim()]);
-    if (state.keyword.trim()) items.push(['keyword', '关键词', state.keyword.trim()]);
-    $('#selectedChips').innerHTML = items.length
-      ? items.map(function (it) {
-          return '<span class="selected-chip"><b>' + esc(it[1]) + '</b>：' + esc(it[2]) +
-            ' <span class="x" data-clear="' + it[0] + '" title="移除">×</span></span>';
-        }).join('')
+    if (state.library !== '全部') items.push({ key: 'library', label: '题库', value: libraryLabel(state.library) });
+    if (state.status !== '全部') items.push({ key: 'status', label: '状态', value: STATUS_TEXT[state.status] || state.status });
+    state.tags.forEach(function (t) {
+      items.push({ key: 'tag', label: '标签', value: t, tagValue: t });
+    });
+    if (state.keyword.trim()) items.push({ key: 'keyword', label: '关键词', value: state.keyword.trim() });
+    var html = items.map(function (it) {
+      var body = it.key === 'tag'
+        ? esc(it.value)
+        : '<b>' + esc(it.label) + '</b>：' + esc(it.value);
+      return '<span class="selected-chip' + (it.key === 'tag' ? ' selected-chip-tag' : '') + '">' +
+        body + ' <span class="x" data-clear="' + it.key + '"' +
+        (it.tagValue ? ' data-tag-value="' + esc(it.tagValue) + '"' : '') +
+        ' title="移除">×</span></span>';
+    }).join('');
+    if (state.tags.length > 1) {
+      html += '<span class="or-hint">多个标签之间为「或」关系</span>';
+    }
+    $('#selectedChips').innerHTML = items.length ? html
       : '<span class="empty-hint">暂无，可在上方进行多条件筛选</span>';
+    renderTagPickerTrigger();
+  }
+
+  /* 标签筛选按钮：显示已选数量 */
+  function renderTagPickerTrigger() {
+    var btn = $('#tagPickerBtn');
+    if (!btn) return;
+    var box = $('#tagPickerTags');
+    var n = state.tags.length;
+    btn.classList.toggle('has-tags', n > 0);
+    if (!n) {
+      box.innerHTML = '<span class="tag-picker-placeholder">选择标签</span>';
+    } else {
+      box.innerHTML = '<span class="tag-picker-count">已选 ' + n + ' 个标签</span>' +
+        '<span class="tag-picker-preview">' + esc(state.tags.slice(0, 2).join('、')) +
+        (n > 2 ? ' …' : '') + '</span>';
+    }
   }
 
   function statusMark(q) {
@@ -1017,6 +1046,162 @@
     $('#tagSuggestions').innerHTML = tags.map(function (t) { return '<option value="' + esc(t) + '"></option>'; }).join('');
   }
 
+  /* ---------------- 标签选择器（洛谷风格：分类标签 + 多选，关系为「或」） ---------------- */
+  var TAG_TABS = ['全部', '知识点', '来源'];
+  var tagPicker = { open: false, draft: [], tab: '全部', query: '' };
+
+  /* 标签归类：试卷/作业类归「来源」，其余按知识点 */
+  function tagCategory(t) {
+    var s = String(t);
+    if (/^\d{4}$/.test(s)) return '来源';
+    if (/(作业|课堂|家庭|复习|期中|期末|测试|考试|卷|周练|限时)/.test(s)) return '来源';
+    if (/(NOIP|CSP|NOI\b|IOI|APIO|CTSC|CTS|WC\b|集训|省选|联赛|初赛|复赛|决赛|洛谷|Codeforces|SPOJ|AtCoder|UVA)/i.test(s)) return '来源';
+    return '知识点';
+  }
+
+  /* 全库标签 + 题数，按题数降序 */
+  function tagStat() {
+    var m = {};
+    state.all.forEach(function (q) {
+      (q.tags || []).forEach(function (t) {
+        var k = String(t);
+        if (!m[k]) m[k] = { name: k, count: 0 };
+        m[k].count += 1;
+      });
+    });
+    state.tags.forEach(function (t) {
+      if (!m[t]) m[t] = { name: t, count: 0 };
+    });
+    return Object.keys(m).map(function (k) { return m[k]; }).sort(function (a, b) {
+      return b.count - a.count || a.name.localeCompare(b.name, 'zh-CN');
+    });
+  }
+
+  function toggleDraftTag(name) {
+    var i = tagPicker.draft.indexOf(name);
+    if (i >= 0) tagPicker.draft.splice(i, 1); else tagPicker.draft.push(name);
+    renderTagPicker();
+  }
+
+  function openTagPicker() {
+    tagPicker.open = true;
+    tagPicker.draft = state.tags.slice();
+    tagPicker.tab = '全部';
+    tagPicker.query = '';
+    renderTagPicker();
+    var input = $('#tagPickerSearch');
+    if (input) input.focus();
+  }
+
+  function closeTagPicker() {
+    tagPicker.open = false;
+    $('#tagPickerRoot').innerHTML = '';
+  }
+
+  function applyTagPicker() {
+    state.tags = tagPicker.draft.slice();
+    state.page = 1;
+    closeTagPicker();
+    renderAll();
+  }
+
+  function renderTagPicker() {
+    if (!tagPicker.open) return;
+    var oldBody = $('.tag-picker-body');
+    var keepScroll = oldBody ? oldBody.scrollTop : 0;
+    var all = tagStat();
+    var q = tagPicker.query.trim().toLowerCase();
+    var hit = all.filter(function (t) { return !q || t.name.toLowerCase().indexOf(q) >= 0; });
+
+    /* 顶部已选 */
+    var selectedHtml = tagPicker.draft.length
+      ? tagPicker.draft.map(function (t) {
+          return '<button type="button" class="tag-selected" data-tag-remove="' + esc(t) + '">' +
+            esc(t) + '<span class="tag-selected-x">×</span></button>';
+        }).join('')
+      : '<span class="tag-picker-empty">尚未选择标签，点击下方标签即可加入</span>';
+
+    /* 分组内容 */
+    var bodyHtml = '';
+    var cats = q ? ['知识点', '来源'] : (tagPicker.tab === '全部' ? ['知识点', '来源'] : [tagPicker.tab]);
+    cats.forEach(function (cat) {
+      var list = hit.filter(function (t) { return tagCategory(t.name) === cat; });
+      if (!list.length) return;
+      bodyHtml += '<div class="tag-group"><div class="tag-group-title">' + esc(cat) +
+        '<span class="tag-group-count">' + list.length + '</span></div><div class="tag-opt-wrap">' +
+        list.map(function (t) {
+          var on = tagPicker.draft.indexOf(t.name) >= 0;
+          return '<button type="button" class="tag-opt' + (on ? ' active' : '') +
+            '" data-tag-opt="' + esc(t.name) + '" title="共 ' + t.count + ' 道题">' +
+            esc(t.name) + '<span class="tag-opt-count">' + t.count + '</span></button>';
+        }).join('') + '</div></div>';
+    });
+    if (!bodyHtml) {
+      bodyHtml = '<div class="tag-picker-none">没有匹配「' + esc(tagPicker.query.trim()) + '」的标签</div>';
+    }
+
+    $('#tagPickerRoot').innerHTML =
+      '<div class="tag-picker-mask" data-tag-picker-close="1"></div>' +
+      '<div class="tag-picker-card" role="dialog" aria-label="选择标签">' +
+        '<div class="tag-picker-head"><h3>选择标签</h3>' +
+          '<button type="button" class="tag-picker-x" data-tag-picker-close="1" title="关闭">×</button></div>' +
+        '<div class="tag-picker-toolbar">' +
+          '<div class="tag-picker-tabs">' + TAG_TABS.map(function (tab) {
+            return '<button type="button" class="tag-picker-tab' + (tagPicker.tab === tab ? ' active' : '') +
+              '" data-tag-tab="' + tab + '">' + tab + '</button>';
+          }).join('') + '</div>' +
+          '<div class="tag-picker-search">' +
+            '<input id="tagPickerSearch" type="search" value="' + esc(tagPicker.query) +
+              '" placeholder="搜索全部标签" autocomplete="off">' +
+          '</div>' +
+        '</div>' +
+        '<div class="tag-picker-selected"><span class="tag-picker-selected-label">已选标签（' +
+          tagPicker.draft.length + '）</span><div class="tag-picker-selected-box">' + selectedHtml + '</div></div>' +
+        '<div class="tag-picker-body">' + bodyHtml + '</div>' +
+        '<div class="tag-picker-foot">' +
+          '<span class="tag-picker-tip">多选时为「或」关系：命中任一标签即显示</span>' +
+          '<span class="flex-spacer"></span>' +
+          '<button type="button" class="link-btn" id="tagPickerClear">清空</button>' +
+          '<button type="button" class="btn primary small" id="tagPickerOk">确认</button>' +
+        '</div>' +
+      '</div>';
+    var newBody = $('.tag-picker-body');
+    if (newBody && keepScroll) newBody.scrollTop = keepScroll;
+  }
+
+  function bindTagPickerEvents() {
+    $('#tagPickerRoot').addEventListener('click', function (ev) {
+      if (ev.target.closest('[data-tag-picker-close]')) { closeTagPicker(); return; }
+      var rm = ev.target.closest('[data-tag-remove]');
+      if (rm) { toggleDraftTag(rm.dataset.tagRemove); return; }
+      var opt = ev.target.closest('[data-tag-opt]');
+      if (opt) { toggleDraftTag(opt.dataset.tagOpt); return; }
+      var tab = ev.target.closest('[data-tag-tab]');
+      if (tab) { tagPicker.tab = tab.dataset.tagTab; tagPicker.query = ''; renderTagPicker(); return; }
+      if (ev.target.closest('#tagPickerClear')) { tagPicker.draft = []; renderTagPicker(); return; }
+      if (ev.target.closest('#tagPickerOk')) { applyTagPicker(); }
+    });
+    $('#tagPickerRoot').addEventListener('input', function (ev) {
+      if (ev.target.id !== 'tagPickerSearch') return;
+      tagPicker.query = ev.target.value;
+      var pos = ev.target.selectionStart;
+      renderTagPicker();
+      var input = $('#tagPickerSearch');
+      if (input) { input.focus(); try { input.setSelectionRange(pos, pos); } catch (e) { /* ignore */ } }
+    });
+    $('#tagPickerRoot').addEventListener('keydown', function (ev) {
+      if (ev.key === 'Escape') { closeTagPicker(); return; }
+      if (ev.target.id !== 'tagPickerSearch' || ev.key !== 'Enter') return;
+      ev.preventDefault();
+      var q = tagPicker.query.trim().toLowerCase();
+      if (!q) return;
+      var hit = tagStat().filter(function (t) { return t.name.toLowerCase().indexOf(q) >= 0; });
+      var exact = hit.filter(function (t) { return t.name.toLowerCase() === q; })[0];
+      if (exact) { toggleDraftTag(exact.name); }
+      else if (hit.length === 1) { toggleDraftTag(hit[0].name); }
+    });
+  }
+
   function renderAll() {
     applyFilters();
     renderLibraryChips();
@@ -1024,6 +1209,7 @@
     renderList();
     renderTagSuggestions();
   }
+
 
   /* ---------------- view switching ---------------- */
   var VIEW_TITLES = {
@@ -1909,9 +2095,8 @@
     });
     $$('.detail-tag', $('#detailModal')).forEach(function (btn) {
       btn.addEventListener('click', function () {
-        state.tag = btn.dataset.tag;
-        $('#tagFilter').value = state.tag;
-        state.page = 1;
+        var name = btn.dataset.tag;
+        toggleTagFilter(name);
         closeProblem('bank');
       });
     });
@@ -2410,18 +2595,30 @@
 
   /* ---------------- actions ---------------- */
   function doSearch() {
-    state.tag = $('#tagFilter').value.trim();
     state.keyword = $('#keyword').value.trim();
     state.page = 1;
     renderAll();
   }
   function clearFilters() {
-    state.library = '全部'; state.status = '全部'; state.tag = ''; state.keyword = ''; state.page = 1;
+    state.library = '全部'; state.status = '全部'; state.tags = []; state.keyword = ''; state.page = 1;
     $('#statusFilter').value = '全部';
-    $('#tagFilter').value = '';
     $('#keyword').value = '';
     renderAll();
   }
+  /* 点题目标签 = 加入/移出标签筛选（多标签之间取「或」） */
+  function toggleTagFilter(name) {
+    name = String(name || '').trim();
+    if (!name) return;
+    var i = state.tags.indexOf(name);
+    if (i >= 0) state.tags.splice(i, 1); else state.tags.push(name);
+    state.page = 1;
+    renderAll();
+    if (!state.tags.length) { toast('已清除标签筛选'); return; }
+    toast('标签筛选：' + (state.tags.length <= 3
+      ? state.tags.join(' 或 ')
+      : state.tags.slice(0, 3).join(' 或 ') + ' 等 ' + state.tags.length + ' 个'));
+  }
+
   function randomJump() {
     if (state.contestMode) { toast('比赛模式下不可随机跳题'); return; }
     var pool = state.filtered.slice();
@@ -2493,7 +2690,7 @@
       if (ev.target.closest('#btnEditList')) { openListEditor(state.listId); return; }
       var tag = ev.target.closest('[data-tag]');
       if (tag) {
-        state.tag = tag.dataset.tag; $('#tagFilter').value = state.tag;
+        toggleTagFilter(tag.dataset.tag);
         switchView('bank'); return;
       }
     });
@@ -2565,7 +2762,8 @@
     $('#statusFilter').addEventListener('change', function () {
       state.status = this.value; state.page = 1; renderAll();
     });
-    $('#tagFilter').addEventListener('keydown', function (ev) { if (ev.key === 'Enter') doSearch(); });
+    $('#tagPickerBtn').addEventListener('click', openTagPicker);
+    bindTagPickerEvents();
     $('#keyword').addEventListener('keydown', function (ev) { if (ev.key === 'Enter') doSearch(); });
     $('#btnSearch').addEventListener('click', doSearch);
     $('#btnClear').addEventListener('click', clearFilters);
@@ -2575,7 +2773,12 @@
       var key = x.dataset.clear;
       if (key === 'library') { state.library = '全部'; }
       if (key === 'status') { state.status = '全部'; $('#statusFilter').value = '全部'; }
-      if (key === 'tag') { state.tag = ''; $('#tagFilter').value = ''; }
+      if (key === 'tag') {
+        var v = x.dataset.tagValue;
+        if (v) {
+          state.tags = state.tags.filter(function (t) { return t !== v; });
+        } else state.tags = [];
+      }
       if (key === 'keyword') { state.keyword = ''; $('#keyword').value = ''; }
       state.page = 1; renderAll();
     });
@@ -2590,9 +2793,8 @@
     $('#problemRows').addEventListener('click', function (ev) {
       var tag = ev.target.closest('[data-tag]');
       if (tag) {
-        state.tag = tag.dataset.tag;
-        $('#tagFilter').value = state.tag;
-        state.page = 1; renderAll(); return;
+        toggleTagFilter(tag.dataset.tag);
+        return;
       }
       var open = ev.target.closest('[data-open]');
       if (open) openDetail(open.dataset.open);
@@ -2617,6 +2819,7 @@
 
     document.addEventListener('keydown', function (ev) {
       if (ev.key === 'Escape') {
+        if (tagPicker.open) { closeTagPicker(); return; }
         if (!$('#lightbox').classList.contains('hidden')) { closeLightbox(); return; }
         if ($('#modalRoot').innerHTML) { closeModal(); return; }
         if (state.view === 'problem') { closeProblem(); return; }
@@ -2627,7 +2830,7 @@
       var tag = ev.target.tagName;
       if ((ev.key === 'r' || ev.key === 'R') && !ev.ctrlKey && !ev.metaKey && !ev.altKey &&
           ['INPUT', 'TEXTAREA', 'SELECT'].indexOf(tag) < 0 && !$('#modalRoot').innerHTML &&
-          $('#lightbox').classList.contains('hidden')) {
+          !tagPicker.open && $('#lightbox').classList.contains('hidden')) {
         randomJump();
       }
     });

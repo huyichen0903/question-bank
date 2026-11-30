@@ -134,7 +134,11 @@
             <option value="none">未标记</option>
             <option value="favorite">只看收藏</option>
           </select>
-          <input id="tagFilter" class="control text-control" placeholder="知识点 / 来源（如：动态规划）" list="tagSuggestions">
+          <button id="tagPickerBtn" type="button" class="control tag-picker-btn" title="按标签筛选（可多选，多选时为「或」）">
+            <svg class="tag-picker-ico" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.6 13.4l-7.2 7.2a2 2 0 0 1-2.8 0l-7.2-7.2A2 2 0 0 1 3 12V5a2 2 0 0 1 2-2h7a2 2 0 0 1 1.4.6l7.2 7.2a2 2 0 0 1 0 2.6z"></path><circle cx="7.5" cy="7.5" r="1.4" fill="currentColor" stroke="none"></circle></svg>
+            <span id="tagPickerTags" class="tag-picker-tags"></span>
+            <svg class="tag-picker-caret" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"></path></svg>
+          </button>
           <div class="search-wrap">
             <input id="keyword" class="control text-control" placeholder="搜索标题、正文、题解或题号">
             <span class="search-icon" aria-hidden="true">
@@ -216,6 +220,7 @@
 
 <datalist id="tagSuggestions"></datalist>
 <input type="file" id="importFile" accept="application/json,.json" hidden>
+<div id="tagPickerRoot"></div>
 <div id="modalRoot"></div>
 
 <div id="lightbox" class="lightbox hidden">
