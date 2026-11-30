@@ -3,7 +3,7 @@
 (function () {
   window.QUESTION_BANK = {
   "version": 6,
-  "exportedAt": "2026-11-30T12:33:11.271Z",
+  "exportedAt": "2026-11-30T12:58:50.787Z",
   "questions": [
     {
       "id": "MAT_09A_U35_001",
@@ -156,7 +156,7 @@
       "source": "九创数学第35课时 二次函数的概念 家庭作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图，线段 $AB=5$，动点 $P$ 以每秒 $1$ 个单位长度的速度从点 $A$ 出发，沿线段 $AB$ 运动至点 $B$，以点 $A$ 为圆心、线段 $AP$ 长为半径作圆。设点 $P$ 的运动时间为 $t$，点 $P$、$B$ 之间的距离为 $y$，⊙$A$ 的面积为 $S$，则 $y$ 与 $t$、$S$ 与 $t$ 满足的函数关系分别是______，______。（填“正比例函数”或“一次函数”或“二次函数”）\n\n> \n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/q35/p01.jpg)\n\n</details>",
+      "content": "如图，线段 $AB=5$，动点 $P$ 以每秒 $1$ 个单位长度的速度从点 $A$ 出发，沿线段 $AB$ 运动至点 $B$，以点 $A$ 为圆心、线段 $AP$ 长为半径作圆。设点 $P$ 的运动时间为 $t$，点 $P$、$B$ 之间的距离为 $y$，⊙$A$ 的面积为 $S$，则 $y$ 与 $t$、$S$ 与 $t$ 满足的函数关系分别是______，______。（填“正比例函数”或“一次函数”或“二次函数”）\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/q35/p01.jpg)\n\n</details>",
       "solution": "【解答】根据题意得：$AP=t$，故 $y=5-t$，是一次函数（不是正比例函数）；\n\n圆的面积 $S=\\pi t^2$，属于二次函数。\n\n故答案为：一次函数；二次函数。",
       "tags": [
         "二次函数",
@@ -230,7 +230,7 @@
       "source": "九创数学第35课时 二次函数的概念 家庭作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图，四边形 $ABCD$ 中，$\\angle BAD=\\angle ACB=90^\\circ$，$AB=AD$，$AC=4BC$，设 $CD$ 的长为 $x$，四边形 $ABCD$ 的面积为 $y$，则 $y$ 与 $x$ 之间的函数关系式是______。\n\n> \n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/q35/p01.jpg)\n\n</details>",
+      "content": "如图，四边形 $ABCD$ 中，$\\angle BAD=\\angle ACB=90^\\circ$，$AB=AD$，$AC=4BC$，设 $CD$ 的长为 $x$，四边形 $ABCD$ 的面积为 $y$，则 $y$ 与 $x$ 之间的函数关系式是______。\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/q35/p01.jpg)\n\n</details>",
       "solution": "【解答】过 $D$ 作 $DE\\perp AC$ 于点 $E$，设 $BC=a$，则 $AC=4a$。\n\n∵ $\\angle BAD=90^\\circ$，$\\angle AED=90^\\circ$，∴ $\\angle1=\\angle3$；又 $\\angle ACB=90^\\circ$，$AB=AD$，\n\n∴ $\\triangle ABC\\cong\\triangle DAE$，∴ $AE=BC=a$，$DE=AC=4a$，\n\n∴ $EC=AC-AE=4a-a=3a$。\n\n在 $\\mathrm{Rt}\\triangle DEC$ 中，$DC=5a$，即 $x=5a$，$a=\\frac{1}{5}x$。\n\n又四边形 $ABCD$ 的面积 $y=S_{\\triangle ABC}+S_{\\triangle ACD}=\\frac{1}{2}\\cdot a\\cdot4a+\\frac{1}{2}\\cdot4a\\cdot4a=10a^2=\\frac{2}{5}x^2$。\n\n故答案为：$y=\\frac{2}{5}x^2$。",
       "tags": [
         "二次函数"
@@ -277,7 +277,7 @@
       "source": "九创数学第35课时 二次函数的概念 家庭作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图，点 $C$ 是⊙$O$ 优弧 $ACB$ 上的中点，弦 $AB=6\\text{cm}$，$E$ 为 $OC$ 上任意一点，动点 $F$ 从点 $A$ 出发，以每秒 $1\\text{cm}$ 的速度沿 $AB$ 方向向点 $B$ 匀速运动，若 $y=AE^2-EF^2$，则 $y$ 与动点 $F$ 的运动时间 $x$（$0\\le x\\le6$）秒的函数关系式为______。\n\n> \n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/q35/p01.jpg)\n\n</details>",
+      "content": "如图，点 $C$ 是⊙$O$ 优弧 $ACB$ 上的中点，弦 $AB=6\\text{cm}$，$E$ 为 $OC$ 上任意一点，动点 $F$ 从点 $A$ 出发，以每秒 $1\\text{cm}$ 的速度沿 $AB$ 方向向点 $B$ 匀速运动，若 $y=AE^2-EF^2$，则 $y$ 与动点 $F$ 的运动时间 $x$（$0\\le x\\le6$）秒的函数关系式为______。\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/q35/p01.jpg)\n\n</details>",
       "solution": "【解答】延长 $CO$ 交 $AB$ 于 $G$。\n\n∵ 点 $C$ 是优弧 $ACB$ 的中点，∴ $CO\\perp AB$，$AG=\\frac{1}{2}AB=\\frac{1}{2}\\times6=3$（cm）。\n\n∴ $AE^2=AG^2+EG^2$，$EF^2=FG^2+EG^2$。\n\n当 $0\\le x\\le3$ 时，$AF=x$，$FG=3-x$，\n\n$y=AE^2-EF^2=AG^2-FG^2=9-(3-x)^2=6x-x^2$；\n\n当 $3<x\\le6$ 时，$AF=x$，$FG=x-3$，\n\n$y=AE^2-EF^2=AG^2-FG^2=9-(x-3)^2=6x-x^2$。\n\n故答案为：$y=6x-x^2$。",
       "tags": [
         "二次函数",
@@ -322,7 +322,7 @@
       "source": "九创数学第35课时 二次函数的概念 家庭作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图所示，一个矩形的长为 $4\\text{cm}$，宽为 $3\\text{cm}$，如果将这个矩形的长与宽都增加 $x\\text{cm}$，那么这个矩形的面积增加 $y\\text{cm}^2$。\n\n（1）求 $y$ 与 $x$ 之间的函数关系式；\n\n（2）这个函数是二次函数吗？为什么？\n\n（3）求自变量的取值范围。\n\n> \n\n<details><summary>查看原题扫描图（第 2 页）</summary>\n\n![原题第2页](math9a/q35/p02.jpg)\n\n</details>",
+      "content": "如图所示，一个矩形的长为 $4\\text{cm}$，宽为 $3\\text{cm}$，如果将这个矩形的长与宽都增加 $x\\text{cm}$，那么这个矩形的面积增加 $y\\text{cm}^2$。\n\n（1）求 $y$ 与 $x$ 之间的函数关系式；\n\n（2）这个函数是二次函数吗？为什么？\n\n（3）求自变量的取值范围。\n<details><summary>查看原题扫描图（第 2 页）</summary>\n\n![原题第2页](math9a/q35/p02.jpg)\n\n</details>",
       "solution": "【解答】（1）∵ 矩形的长为 $4\\text{cm}$，宽为 $3\\text{cm}$，∴ 原矩形面积 $=4\\times3=12$（$\\text{cm}^2$）。\n\n长与宽都增加 $x\\text{cm}$ 后，面积 $=(4+x)(3+x)$（$\\text{cm}^2$），\n\n∴ $y=(4+x)(3+x)-12=x^2+7x$。\n\n（2）∵ 形如 $y=ax^2+bx+c$（$a$、$b$、$c$ 是常数，$a\\neq0$）的函数叫做二次函数，而 $y=x^2+7x$ 中 $a=1\\neq0$，∴ 它是二次函数。\n\n（3）∵ $x$ 为矩形增加的长与宽，∴ 自变量 $x$ 的取值范围为 $x\\ge0$。",
       "tags": [
         "二次函数",
@@ -342,7 +342,7 @@
       "source": "九创数学第35课时 二次函数的概念 家庭作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图，正方形 $ABCD$ 的边长为 $4\\text{cm}$，动点 $P$、$Q$ 同时从点 $A$ 出发，以 $1\\text{cm/s}$ 的速度分别沿 $A\\to B\\to C$ 和 $A\\to D\\to C$ 的路径向点 $C$ 移动。设运动时间为 $x\\text{s}$，由点 $P$、$B$、$D$、$Q$ 确定的图形的面积为 $y\\text{cm}^2$，求 $y$ 与 $x$（$0\\le x\\le8$）之间的函数关系式。\n\n> \n\n<details><summary>查看原题扫描图（第 2 页）</summary>\n\n![原题第2页](math9a/q35/p02.jpg)\n\n</details>",
+      "content": "如图，正方形 $ABCD$ 的边长为 $4\\text{cm}$，动点 $P$、$Q$ 同时从点 $A$ 出发，以 $1\\text{cm/s}$ 的速度分别沿 $A\\to B\\to C$ 和 $A\\to D\\to C$ 的路径向点 $C$ 移动。设运动时间为 $x\\text{s}$，由点 $P$、$B$、$D$、$Q$ 确定的图形的面积为 $y\\text{cm}^2$，求 $y$ 与 $x$（$0\\le x\\le8$）之间的函数关系式。\n<details><summary>查看原题扫描图（第 2 页）</summary>\n\n![原题第2页](math9a/q35/p02.jpg)\n\n</details>",
       "solution": "【解答】① 当 $0\\le x\\le4$ 时，\n\n$y=S_{\\triangle ABD}-S_{\\triangle APQ}=\\frac{1}{2}\\times4\\times4-\\frac{1}{2}x\\cdot x=-\\frac{1}{2}x^2+8$。\n\n② 当 $4\\le x\\le8$ 时，\n\n$y=S_{\\triangle BCD}-S_{\\triangle CPQ}=\\frac{1}{2}\\times4\\times4-\\frac{1}{2}(8-x)\\cdot(8-x)=-\\frac{1}{2}(8-x)^2+8$。\n\n综上所述，$y=\\begin{cases}-\\frac{1}{2}x^2+8 & (0\\le x\\le4)\\\\-\\frac{1}{2}(8-x)^2+8 & (4\\le x\\le8)\\end{cases}$。",
       "tags": [
         "二次函数",
@@ -362,7 +362,7 @@
       "source": "九创数学第35课时 二次函数的概念 家庭作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图，梯形 $ABCD$ 中，$AD\\parallelBC$，$\\angle BAD=90^\\circ$，$CE\\perp AD$ 于点 $E$，$AD=4\\text{cm}$，$BC=2\\text{cm}$，$AB=3\\text{cm}$。从初始时刻开始，动点 $P$、$Q$ 分别从点 $A$、$B$ 同时出发，运动速度均为 $1\\text{cm/s}$，动点 $P$ 沿 $A\\to B\\to C\\to E$ 的方向运动，到点 $E$ 停止；动点 $Q$ 沿 $B\\to C\\to E\\to D$ 的方向运动，到点 $D$ 停止。设运动时间为 $x\\text{s}$，$\\triangle PAQ$ 的面积为 $y\\text{cm}^2$。（这里规定：线段是面积为 $0$ 的三角形）解答下列问题：\n\n（1）当 $x=2\\text{s}$ 时，$y=$______$\\text{cm}^2$；当 $x=\\frac{5}{2}\\text{s}$ 时，$y=$______$\\text{cm}^2$；\n\n（2）当动点 $P$ 在线段 $BC$ 上运动，即 $3\\le x\\le5$ 时，求 $y$ 与 $x$ 之间的函数关系式，并求出 $y=2.5$ 时 $x$ 的值；\n\n（3）当动点 $P$ 在线段 $CE$ 上运动，即 $5<x\\le8$ 时，求 $y$ 与 $x$ 之间的函数关系式；\n\n（4）直接写出在整个运动过程中，使 $PQ$ 与四边形 $ABCE$ 的对角线平行的所有 $x$ 的值。\n\n> \n\n<details><summary>查看原题扫描图（第 2 页）</summary>\n\n![原题第2页](math9a/q35/p02.jpg)\n\n</details>",
+      "content": "如图，梯形 $ABCD$ 中，$AD\\parallel BC$，$\\angle BAD=90^\\circ$，$CE\\perp AD$ 于点 $E$，$AD=4\\text{cm}$，$BC=2\\text{cm}$，$AB=3\\text{cm}$。从初始时刻开始，动点 $P$、$Q$ 分别从点 $A$、$B$ 同时出发，运动速度均为 $1\\text{cm/s}$，动点 $P$ 沿 $A\\to B\\to C\\to E$ 的方向运动，到点 $E$ 停止；动点 $Q$ 沿 $B\\to C\\to E\\to D$ 的方向运动，到点 $D$ 停止。设运动时间为 $x\\text{s}$，$\\triangle PAQ$ 的面积为 $y\\text{cm}^2$。（这里规定：线段是面积为 $0$ 的三角形）解答下列问题：\n\n（1）当 $x=2\\text{s}$ 时，$y=$______$\\text{cm}^2$；当 $x=\\frac{5}{2}\\text{s}$ 时，$y=$______$\\text{cm}^2$；\n\n（2）当动点 $P$ 在线段 $BC$ 上运动，即 $3\\le x\\le5$ 时，求 $y$ 与 $x$ 之间的函数关系式，并求出 $y=2.5$ 时 $x$ 的值；\n\n（3）当动点 $P$ 在线段 $CE$ 上运动，即 $5<x\\le8$ 时，求 $y$ 与 $x$ 之间的函数关系式；\n\n（4）直接写出在整个运动过程中，使 $PQ$ 与四边形 $ABCE$ 的对角线平行的所有 $x$ 的值。\n<details><summary>查看原题扫描图（第 2 页）</summary>\n\n![原题第2页](math9a/q35/p02.jpg)\n\n</details>",
       "solution": "【解答】（1）当 $x=2$ 时，$AP=2$，$BQ=2$，∴ $y=\\frac{1}{2}\\times2\\times2=2$（$\\text{cm}^2$）；\n\n当 $x=\\frac{5}{2}$ 时，$\\triangle PAQ$ 的高等于 2，底等于 2.5，∴ $y=\\frac{1}{2}\\times2\\times2.5=2.5$（$\\text{cm}^2$）。\n\n（2）当 $3\\le x\\le5$ 时，\n\n$y=S_{\\text{梯形}ABCQ}-S_{\\triangle ABP}-S_{\\triangle CPQ}=(x+1)-\\frac{3}{2}(x-3)-\\frac{1}{2}(5-x)(x-2)=\\frac{1}{2}x^2-4x+\\frac{21}{2}$。\n\n当 $y=2.5$ 时，$\\frac{1}{2}x^2-4x+\\frac{21}{2}=\\frac{5}{2}$，即 $x^2-8x+16=0$，$(x-4)^2=0$，解得 $x_1=x_2=4$。\n\n∴ 当 $x=4$ 时，$y=2.5$。\n\n（3）当 $5<x\\le7$ 时，$y=\\frac{1}{2}PE\\cdot AQ=\\frac{1}{2}(2+x-5)(8-x)=-\\frac{1}{2}x^2+\\frac{11}{2}x-12$；\n\n当 $7<x\\le8$ 时，$y=\\frac{1}{2}AD\\cdot PE=\\frac{1}{2}\\times4\\times(8-x)=16-2x$。\n\n（4）设运动时间为 $x$ 秒。当 $PQ\\parallel AC$ 时，$\\triangle BPQ\\sim\\triangle BAC$，$\\frac{BP}{AB}=\\frac{BQ}{BC}$，即 $\\frac{3-x}{3}=\\frac{x}{2}$，解得 $x=1.2$；\n\n当 $PQ\\parallel BE$ 时（$P$ 在 $BC$ 上），$\\triangle PCQ\\sim\\triangle BCE$，$\\frac{PC}{BC}=\\frac{CQ}{CE}$，即 $\\frac{5-x}{2}=\\frac{x-2}{3}$，解得 $x=3.8$；\n\n当 $PQ\\parallel BE$ 时（$P$ 在 $CE$ 上），$\\triangle PEQ\\sim\\triangle BAE$，$\\frac{EP}{AB}=\\frac{EQ}{AE}$，即 $\\frac{8-x}{3}=\\frac{x-5}{2}$，解得 $x=6.2$。\n\n综上所述，$x$ 的值为 $1.2$，$3.8$，$6.2$。",
       "tags": [
         "二次函数",
@@ -480,7 +480,7 @@
       "source": "九创数学第36课时 二次函数的图象与性质1 课堂作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "二次函数 $y=ax^2$ 与一次函数 $y=ax+a$ 在同一平面直角坐标系中的图象可能是（　　）\n\nA．　B．　C．　D．（四个选项均为函数图象，见配图）\n\n> \n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/q36class/p01.jpg)\n\n</details>",
+      "content": "二次函数 $y=ax^2$ 与一次函数 $y=ax+a$ 在同一平面直角坐标系中的图象可能是（　　）\n\nA．　B．　C．　D．（四个选项均为函数图象，见配图）\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/q36class/p01.jpg)\n\n</details>",
       "solution": "**解：** 由一次函数 $y=ax+a=a(x+1)$ 可知，其图象与 $x$ 轴交于点 $(-1,0)$，排除 A、B；\n\n当 $a>0$ 时，二次函数 $y=ax^2$ 开口向上，一次函数 $y=ax+a$ 经过一、二、三象限；\n\n当 $a<0$ 时，二次函数开口向下，一次函数经过二、三、四象限，排除 C。\n\n故选：**D**。",
       "tags": [
         "二次函数",
@@ -505,7 +505,7 @@
       "source": "九创数学第36课时 二次函数的图象与性质1 课堂作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图，菱形 $OABC$ 的顶点 $O$、$A$、$C$ 在抛物线 $y=\\frac{1}{3}x^2$ 上，其中点 $O$ 为坐标原点，对角线 $OB$ 在 $y$ 轴上，且 $OB=2$。则菱形 $OABC$ 的面积是（　　）\n\nA．$2\\sqrt{2}$\nB．$2\\sqrt{3}$\nC．$4$\nD．$4\\sqrt{3}$\n\n> \n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/q36class/p01.jpg)\n\n</details>",
+      "content": "如图，菱形 $OABC$ 的顶点 $O$、$A$、$C$ 在抛物线 $y=\\frac{1}{3}x^2$ 上，其中点 $O$ 为坐标原点，对角线 $OB$ 在 $y$ 轴上，且 $OB=2$。则菱形 $OABC$ 的面积是（　　）\n\nA．$2\\sqrt{2}$\nB．$2\\sqrt{3}$\nC．$4$\nD．$4\\sqrt{3}$\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/q36class/p01.jpg)\n\n</details>",
       "solution": "**解：** $\\because$ 菱形 $OABC$ 的顶点 $O$、$A$、$C$ 在抛物线 $y=\\frac{1}{3}x^2$ 上，对角线 $OB$ 在 $y$ 轴上，且 $OB=2$，\n\n$\\therefore A$、$C$ 两点的纵坐标为 $1$。\n\n令 $1=\\frac{1}{3}x^2$，解得 $x=\\pm\\sqrt{3}$，故 $A(\\sqrt{3},1)$、$C(-\\sqrt{3},1)$。\n\n$\\therefore S_{\\text{菱形}OABC}=2\\times\\left(\\frac{1}{2}\\times 2\\times\\sqrt{3}\\right)=2\\sqrt{3}$。\n\n故选：**B**。",
       "tags": [
         "二次函数",
@@ -529,7 +529,7 @@
       "source": "九创数学第36课时 二次函数的图象与性质1 课堂作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图，在平面直角坐标系中，$Rt\\triangle OAB$ 的顶点 $A(-2,4)$ 在抛物线 $y=ax^2$ 上，顶点 $B$ 在 $x$ 轴负半轴上，$\\angle ABO=90^\\circ$。将 $Rt\\triangle OAB$ 绕点 $O$ 顺时针旋转 $90^\\circ$ 得到 $\\triangle OCD$，边 $CD$ 与该抛物线交于点 $P$，则点 $P$ 的坐标为（　　）\n\nA．$(\\sqrt{2},\\sqrt{2})$\nB．$(2,2)$\nC．$(2,\\sqrt{2})$\nD．$(\\sqrt{2},2)$\n\n> \n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/q36class/p01.jpg)\n\n</details>",
+      "content": "如图，在平面直角坐标系中，$Rt\\triangle OAB$ 的顶点 $A(-2,4)$ 在抛物线 $y=ax^2$ 上，顶点 $B$ 在 $x$ 轴负半轴上，$\\angle ABO=90^\\circ$。将 $Rt\\triangle OAB$ 绕点 $O$ 顺时针旋转 $90^\\circ$ 得到 $\\triangle OCD$，边 $CD$ 与该抛物线交于点 $P$，则点 $P$ 的坐标为（　　）\n\nA．$(\\sqrt{2},\\sqrt{2})$\nB．$(2,2)$\nC．$(2,\\sqrt{2})$\nD．$(\\sqrt{2},2)$\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/q36class/p01.jpg)\n\n</details>",
       "solution": "**解：** $\\because Rt\\triangle OAB$ 的顶点 $A(-2,4)$ 在抛物线 $y=ax^2$ 上，\n\n$\\therefore 4=a\\times(-2)^2$，解得 $a=1$，$\\therefore$ 抛物线解析式为 $y=x^2$。\n\n$\\because$ 点 $A(-2,4)$，将 $Rt\\triangle OAB$ 绕点 $O$ 顺时针旋转 $90^\\circ$ 得到 $\\triangle OCD$，\n\n$\\therefore OB=OD=2$，$CD\\parallel x$ 轴，$\\therefore$ 点 $D$ 和点 $P$ 的纵坐标均为 $2$。\n\n令 $y=2$，得 $2=x^2$，解得 $x=\\pm\\sqrt{2}$。$\\because$ 点 $P$ 在第一象限，$\\therefore P(\\sqrt{2},2)$。\n\n故选：**D**。",
       "tags": [
         "二次函数",
@@ -658,7 +658,7 @@
       "source": "九创数学第36课时 二次函数的图象与性质1 课堂作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图，垂直于 $x$ 轴的直线 $AB$ 分别与抛物线 $C_1:y=x^2\\ (x\\geq 0)$ 和抛物线 $C_2:y=\\frac{x^2}{4}\\ (x\\geq 0)$ 交于 $A$、$B$ 两点，过点 $A$ 作 $CD\\parallel x$ 轴分别与 $y$ 轴和抛物线 $C_2$ 交于点 $C$、$D$，过点 $B$ 作 $EF\\parallel x$ 轴分别与 $y$ 轴和抛物线 $C_1$ 交于点 $E$、$F$，则 $\\frac{S_{\\triangle OFB}}{S_{\\triangle EAD}}$ 的值为______。\n\n> \n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/q36class/p01.jpg)\n\n</details>",
+      "content": "如图，垂直于 $x$ 轴的直线 $AB$ 分别与抛物线 $C_1:y=x^2\\ (x\\geq 0)$ 和抛物线 $C_2:y=\\frac{x^2}{4}\\ (x\\geq 0)$ 交于 $A$、$B$ 两点，过点 $A$ 作 $CD\\parallel x$ 轴分别与 $y$ 轴和抛物线 $C_2$ 交于点 $C$、$D$，过点 $B$ 作 $EF\\parallel x$ 轴分别与 $y$ 轴和抛物线 $C_1$ 交于点 $E$、$F$，则 $\\frac{S_{\\triangle OFB}}{S_{\\triangle EAD}}$ 的值为______。\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/q36class/p01.jpg)\n\n</details>",
       "solution": "**解：** 设点 $A$、$B$ 横坐标为 $a$，则点 $A$ 纵坐标为 $a^2$，点 $B$ 的纵坐标为 $\\frac{a^2}{4}$。\n\n$\\because BE\\parallel x$ 轴，$\\therefore$ 点 $F$ 纵坐标为 $\\frac{a^2}{4}$。又点 $F$ 在抛物线 $y=x^2$ 上，$\\therefore x_F=\\sqrt{\\frac{a^2}{4}}=\\frac{1}{2}a$。\n\n$\\because CD\\parallel x$ 轴，$\\therefore$ 点 $D$ 纵坐标为 $a^2$。又点 $D$ 在抛物线 $y=\\frac{x^2}{4}$ 上，$\\therefore x_D=\\sqrt{4a^2}=2a$。\n\n$\\therefore AD=a$，$BF=\\frac{1}{2}a$，$CE=\\frac{3}{4}a^2$，$OE=\\frac{1}{4}a^2$。\n\n$$\\frac{S_{\\triangle OFB}}{S_{\\triangle EAD}}=\\frac{\\frac{1}{2}\\cdot BF\\cdot OE}{\\frac{1}{2}\\cdot AD\\cdot CE}=\\frac{\\frac{1}{2}a\\cdot\\frac{1}{4}a^2}{a\\cdot\\frac{3}{4}a^2}=\\frac{1}{6}$$\n\n故答案为：$\\frac{1}{6}$。",
       "tags": [
         "二次函数"
@@ -681,7 +681,7 @@
       "source": "九创数学第36课时 二次函数的图象与性质1 课堂作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图，正方形四个顶点的坐标依次为 $(1,1)$，$(3,1)$，$(3,3)$，$(1,3)$，若抛物线 $y=ax^2$ 的图象与正方形的边有公共点，则实数 $a$ 的取值范围是______。\n\n> \n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/q36class/p01.jpg)\n\n</details>",
+      "content": "如图，正方形四个顶点的坐标依次为 $(1,1)$，$(3,1)$，$(3,3)$，$(1,3)$，若抛物线 $y=ax^2$ 的图象与正方形的边有公共点，则实数 $a$ 的取值范围是______。\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/q36class/p01.jpg)\n\n</details>",
       "solution": "**解：** 设抛物线的解析式为 $y=ax^2$。\n\n当抛物线经过点 $(1,3)$ 时，$a=3$；\n\n当抛物线经过点 $(3,1)$ 时，$a=\\frac{1}{9}$。\n\n观察图象可知 $\\frac{1}{9}\\leq a\\leq 3$。\n\n故答案为：$\\frac{1}{9}\\leq a\\leq 3$。",
       "tags": [
         "二次函数",
@@ -705,7 +705,7 @@
       "source": "九创数学第36课时 二次函数的图象与性质1 课堂作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图，点 $A_1$、$A_2$、$A_3$、$\\dots$、$A_n$ 在抛物线 $y=x^2$ 上，点 $B_0$、$B_1$、$B_2$、$\\dots$、$B_n$ 在 $y$ 轴上，且点 $B_0$ 是坐标原点，若 $\\triangle A_1B_0B_1$、$\\triangle A_2B_1B_2$、$\\dots$、$\\triangle A_nB_{n-1}B_n$ 都是等腰直角三角形，则 $\\triangle A_{2019}B_{2018}B_{2019}$ 的腰长 $A_{2019}B_{2018}=$______。\n\n> \n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/q36class/p01.jpg)\n\n</details>",
+      "content": "如图，点 $A_1$、$A_2$、$A_3$、$\\dots$、$A_n$ 在抛物线 $y=x^2$ 上，点 $B_0$、$B_1$、$B_2$、$\\dots$、$B_n$ 在 $y$ 轴上，且点 $B_0$ 是坐标原点，若 $\\triangle A_1B_0B_1$、$\\triangle A_2B_1B_2$、$\\dots$、$\\triangle A_nB_{n-1}B_n$ 都是等腰直角三角形，则 $\\triangle A_{2019}B_{2018}B_{2019}$ 的腰长 $A_{2019}B_{2018}=$______。\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/q36class/p01.jpg)\n\n</details>",
       "solution": "**解：** 作 $A_1C\\perp y$ 轴、$A_2E\\perp y$ 轴，垂足分别为 $C$、$E$。\n\n$\\because \\triangle A_1B_0B_1$、$\\triangle A_2B_1B_2$ 都是等腰直角三角形，\n\n$\\therefore B_1C=B_0C=DB_0=A_1D$，$B_2E=B_1E$。\n\n设 $A_1(a,b)$，则 $a=b$，代入 $y=x^2$ 得 $a=a^2$，解得 $a=0$（不合题意）或 $a=1$。由勾股定理得 $A_1B_0=\\sqrt{2}$，$\\therefore B_0B_1=2$。\n\n过 $B_1$ 作 $B_1N\\perp A_2F$，设 $A_2(x_2,y_2)$，则 $A_2N=y_2-2$，$B_1N=x_2=y_2-2$。又点 $A_2$ 在抛物线上，$y_2=x_2^2$，\n\n$\\therefore x_2^2-2=x_2$，即 $x_2^2-x_2-2=0$，解得 $x_2=2$（$x_2=-1$ 不合题意舍去），$\\therefore A_2B_1=2\\sqrt{2}$。\n\n同理可得 $A_3B_2=3\\sqrt{2}$，$A_4B_3=4\\sqrt{2}$，$\\dots$\n\n$\\therefore A_{2019}B_{2018}=2019\\sqrt{2}$。\n\n故答案为：$2019\\sqrt{2}$。",
       "tags": [
         "二次函数",
@@ -769,7 +769,7 @@
       "source": "九创数学第36课时 二次函数的图象与性质1 课堂作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图，已知直线 $l$ 过 $A(4,0)$、$B(0,4)$ 两点，它与二次函数 $y=ax^2$ 的图象在第一象限内相交于点 $P$。若 $\\triangle AOP$ 的面积为 $\\frac{9}{2}$，求 $a$ 的值。\n\n> \n\n<details><summary>查看原题扫描图（第 2 页）</summary>\n\n![原题第2页](math9a/q36class/p02.jpg)\n\n</details>",
+      "content": "如图，已知直线 $l$ 过 $A(4,0)$、$B(0,4)$ 两点，它与二次函数 $y=ax^2$ 的图象在第一象限内相交于点 $P$。若 $\\triangle AOP$ 的面积为 $\\frac{9}{2}$，求 $a$ 的值。\n<details><summary>查看原题扫描图（第 2 页）</summary>\n\n![原题第2页](math9a/q36class/p02.jpg)\n\n</details>",
       "solution": "**解：** 设点 $P(x,y)$，直线 $AB$ 的解析式为 $y=kx+b$。\n\n将 $A(4,0)$、$B(0,4)$ 分别代入 $y=kx+b$，得 $k=-1$，$b=4$，故 $y=-x+4$。\n\n$\\because S_{\\triangle AOP}=\\frac{9}{2}=\\frac{1}{2}\\times 4\\times y$，$\\therefore y=\\frac{9}{4}$。\n\n再把 $y=\\frac{9}{4}$ 代入 $y=-x+4$，得 $x=\\frac{7}{4}$，所以 $P\\left(\\frac{7}{4},\\frac{9}{4}\\right)$。\n\n把 $P\\left(\\frac{7}{4},\\frac{9}{4}\\right)$ 代入 $y=ax^2$ 中得 $a=\\frac{36}{49}$。",
       "tags": [
         "二次函数"
@@ -788,7 +788,7 @@
       "source": "九创数学第36课时 二次函数的图象与性质1 课堂作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图，已知直线 $AB:y=kx+2k+4$ 与抛物线 $y=\\frac{1}{2}x^2$ 交于 $A$、$B$ 两点。\n\n（1）直线 $AB$ 总经过一个定点 $C$，请直接写出点 $C$ 坐标；\n（2）当 $k=-\\frac{1}{2}$ 时，在直线 $AB$ 下方的抛物线上求点 $P$，使 $\\triangle ABP$ 的面积等于 $5$。\n\n> \n\n<details><summary>查看原题扫描图（第 2 页）</summary>\n\n![原题第2页](math9a/q36class/p02.jpg)\n\n</details>",
+      "content": "如图，已知直线 $AB:y=kx+2k+4$ 与抛物线 $y=\\frac{1}{2}x^2$ 交于 $A$、$B$ 两点。\n\n（1）直线 $AB$ 总经过一个定点 $C$，请直接写出点 $C$ 坐标；\n（2）当 $k=-\\frac{1}{2}$ 时，在直线 $AB$ 下方的抛物线上求点 $P$，使 $\\triangle ABP$ 的面积等于 $5$。\n<details><summary>查看原题扫描图（第 2 页）</summary>\n\n![原题第2页](math9a/q36class/p02.jpg)\n\n</details>",
       "solution": "**解：**（1）$\\because$ 直线 $AB$ 的解析式为 $y=kx+2k+4=k(x+2)+4$，$\\therefore$ 直线 $AB$ 总经过一个定点 $C(-2,4)$。\n\n（2）过点 $P$ 作 $PD\\parallel y$ 轴交直线 $AB$ 于点 $D$。\n\n当 $k=-\\frac{1}{2}$ 时，直线 $AB$ 的解析式为 $y=-\\frac{1}{2}x+3$。\n\n联立 $\\begin{cases}y=-\\frac{1}{2}x+3\\\\ y=\\frac{1}{2}x^2\\end{cases}$，解得 $\\begin{cases}x_1=-3\\\\ y_1=\\frac{9}{2}\\end{cases}$，$\\begin{cases}x_2=2\\\\ y_2=2\\end{cases}$，\n\n$\\therefore A\\left(-3,\\frac{9}{2}\\right)$，$B(2,2)$。\n\n设点 $P\\left(m,\\frac{1}{2}m^2\\right)\\ (-3<m<2)$，则点 $D\\left(m,-\\frac{1}{2}m+3\\right)$。\n\n$$S_{\\triangle ABP}=\\frac{1}{2}\\cdot PD\\cdot(x_B-x_A)=\\frac{1}{2}\\times\\left(-\\frac{1}{2}m+3-\\frac{1}{2}m^2\\right)\\times[2-(-3)]=5$$\n\n解得 $m_1=-2$，$m_2=1$。\n\n$\\therefore$ 点 $P$ 的坐标为 $(-2,2)$ 或 $\\left(1,\\frac{1}{2}\\right)$。",
       "tags": [
         "二次函数"
@@ -881,7 +881,7 @@
       "source": "九创数学第37课时 二次函数的图象与性质2 课堂作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图，在平面直角坐标系中，二次函数 $y=ax^2+mc\\ (a\\neq0)$ 的图象经过正方形 $ABOC$ 的三个顶点，且 $ac=-2$，则 $m$ 的值为（　　）\n\nA．$1$　　B．$-1$　　C．$2$　　D．$-2$\n\n> \n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/q37/p01.jpg)\n\n</details>",
+      "content": "如图，在平面直角坐标系中，二次函数 $y=ax^2+mc\\ (a\\neq0)$ 的图象经过正方形 $ABOC$ 的三个顶点，且 $ac=-2$，则 $m$ 的值为（　　）\n\nA．$1$　　B．$-1$　　C．$2$　　D．$-2$\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/q37/p01.jpg)\n\n</details>",
       "solution": "**解答：** 令 $x=0$，得 $A$ 点坐标 $(0,mc)$。\n\n因为四边形 $ABOC$ 为正方形，知 $\\angle AOC=45^\\circ$，所以 $C$ 点坐标为 $\\left(\\frac{mc}{2},\\frac{mc}{2}\\right)$。\n\n代入得：$\\frac{mc}{2}=a\\times\\left(\\frac{mc}{2}\\right)^2+mc$。\n\n左右两边都除以 $\\frac{1}{4}mc$ 得：$amc+2=0$。\n\n又有 $ac=-2$，∴ $m=1$。\n\n故选：A．",
       "tags": [
         "二次函数",
@@ -931,7 +931,7 @@
       "source": "九创数学第37课时 二次函数的图象与性质2 课堂作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "已知函数 $y=x^2$ 与 $y=-x+1$ 图象交点的横坐标就是一元二次方程 $x^2+x-1=0$ 的解。如图，抛物线 $y=x^2+1$ 与双曲线 $y=\\frac{k}{x}$ 的交点 $A$ 的横坐标是 $1$，则关于 $x$ 的不等式 $\\frac{k}{x}+x^2+1<0$ 的解集是________。\n\n> \n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/q37/p01.jpg)\n\n</details>",
+      "content": "已知函数 $y=x^2$ 与 $y=-x+1$ 图象交点的横坐标就是一元二次方程 $x^2+x-1=0$ 的解。如图，抛物线 $y=x^2+1$ 与双曲线 $y=\\frac{k}{x}$ 的交点 $A$ 的横坐标是 $1$，则关于 $x$ 的不等式 $\\frac{k}{x}+x^2+1<0$ 的解集是________。\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/q37/p01.jpg)\n\n</details>",
       "solution": "**解答：** 当 $x=1$ 时，$y=x^2+1=2$，∴ $A(1,2)$。\n\n$k=xy=1\\times2=2$，即 $y=\\frac{2}{x}$。\n\n解方程 $\\frac{2}{x}+x^2+1=0$，实际就是求出 $y=\\frac{2}{x}$ 与 $y=-x^2-1$ 的交点，进而得出 $\\frac{2}{x}<-x^2-1$ 的解集。\n\n∵ $y=\\frac{2}{x}$ 与 $y=-x^2-1$ 交点横坐标为 $x=-1$，由图象可知，不等式 $\\frac{2}{x}<-x^2-1$ 的解集就是 $\\frac{k}{x}+x^2+1<0$ 的解集。\n\n得出：$-1<x<0$。\n\n故答案为：$-1<x<0$．",
       "tags": [
         "二次函数",
@@ -956,7 +956,7 @@
       "source": "九创数学第37课时 二次函数的图象与性质2 课堂作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图，抛物线 $y=ax^2+c\\ (a<0)$ 交 $x$ 轴于点 $G$、$F$，交 $y$ 轴于点 $D$，在 $x$ 轴上方的抛物线上有两点 $B$、$E$，它们关于 $y$ 轴对称，点 $G$、$B$ 在 $y$ 轴左侧，$BA\\perp OG$ 于点 $A$，$BC\\perp OD$ 于点 $C$，四边形 $OABC$ 与四边形 $ODEF$ 的面积分别为 $6$ 和 $10$，则 $\\triangle ABG$ 与 $\\triangle BCD$ 的面积之和为________。\n\n> \n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/q37/p01.jpg)\n\n</details>",
+      "content": "如图，抛物线 $y=ax^2+c\\ (a<0)$ 交 $x$ 轴于点 $G$、$F$，交 $y$ 轴于点 $D$，在 $x$ 轴上方的抛物线上有两点 $B$、$E$，它们关于 $y$ 轴对称，点 $G$、$B$ 在 $y$ 轴左侧，$BA\\perp OG$ 于点 $A$，$BC\\perp OD$ 于点 $C$，四边形 $OABC$ 与四边形 $ODEF$ 的面积分别为 $6$ 和 $10$，则 $\\triangle ABG$ 与 $\\triangle BCD$ 的面积之和为________。\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/q37/p01.jpg)\n\n</details>",
       "solution": "**解答：** 由于抛物线的对称轴是 $y$ 轴，根据抛物线的对称性知：\n\n$S_{\\text{四边形 }ODEF}=S_{\\text{四边形 }ODBG}=10$；\n\n∴ $S_{\\triangle ABG}+S_{\\triangle BCD}=S_{\\text{四边形 }ODBG}-S_{\\text{四边形 }OABC}=10-6=4$。\n\n故答案为：$4$．",
       "tags": [
         "二次函数"
@@ -998,7 +998,7 @@
       "source": "九创数学第37课时 二次函数的图象与性质2 课堂作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图，坐标平面上有一直线 $L:y=-2$，且 $L$ 与二次函数 $y=3x^2+a$ 的图象相交于 $A$、$B$ 两点，与二次函数 $y=-2x^2+b$ 的图象相交于 $C$、$D$ 两点，其中 $a$、$b$ 为整数。\n\n（1）求证：$AC=BD$；\n（2）若 $AB=2$，$CD=4$，求 $a+b$ 的值。\n\n> \n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/q37/p01.jpg)\n\n</details>",
+      "content": "如图，坐标平面上有一直线 $L:y=-2$，且 $L$ 与二次函数 $y=3x^2+a$ 的图象相交于 $A$、$B$ 两点，与二次函数 $y=-2x^2+b$ 的图象相交于 $C$、$D$ 两点，其中 $a$、$b$ 为整数。\n\n（1）求证：$AC=BD$；\n（2）若 $AB=2$，$CD=4$，求 $a+b$ 的值。\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/q37/p01.jpg)\n\n</details>",
       "solution": "**解答：** （1）证明：当 $3x^2+a=-2$ 时，解得 $x=\\pm\\sqrt{\\frac{-a-2}{3}}$；\n\n当 $-2x^2+b=-2$ 时，解得 $x=\\pm\\sqrt{\\frac{b+2}{2}}$。\n\n即可得点 $A\\left(\\sqrt{\\frac{-a-2}{3}},-2\\right)$，点 $B\\left(-\\sqrt{\\frac{-a-2}{3}},-2\\right)$，点 $C\\left(\\sqrt{\\frac{b+2}{2}},-2\\right)$，点 $D\\left(-\\sqrt{\\frac{b+2}{2}},-2\\right)$。\n\n∴ $AC=\\sqrt{\\frac{b+2}{2}}-\\sqrt{\\frac{-a-2}{3}}$，$BD=-\\sqrt{\\frac{-a-2}{3}}-\\left(-\\sqrt{\\frac{b+2}{2}}\\right)=\\sqrt{\\frac{b+2}{2}}-\\sqrt{\\frac{-a-2}{3}}$。\n\n∴ $AC=BD$。\n\n（2）∵ $AB=\\sqrt{\\frac{-a-2}{3}}-\\left(-\\sqrt{\\frac{-a-2}{3}}\\right)=2\\sqrt{\\frac{-a-2}{3}}$，又 $AB=2$，\n\n即 $2\\sqrt{\\frac{-a-2}{3}}=2$，解得：$a=-5$。\n\n∵ $CD=\\sqrt{\\frac{b+2}{2}}-\\left(-\\sqrt{\\frac{b+2}{2}}\\right)=2\\sqrt{\\frac{b+2}{2}}$，又 $CD=4$，\n\n即 $2\\sqrt{\\frac{b+2}{2}}=4$，解得：$b=6$。\n\n∴ $a+b=-5+6=1$．",
       "tags": [
         "二次函数"
@@ -1017,7 +1017,7 @@
       "source": "九创数学第37课时 二次函数的图象与性质2 课堂作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图，二次函数 $y=-\\frac{1}{2}x^2+c$ 的图象经过点 $D(-\\sqrt{3},\\frac{9}{2})$，与 $x$ 轴交于 $A$、$B$ 两点。\n\n（1）求 $c$ 的值；\n（2）设点 $C$ 为该二次函数的图象在 $x$ 轴上方的一点，直线 $AC$ 将四边形 $ABCD$ 的面积二等分，试证明线段 $BD$ 被直线 $AC$ 平分，并求此时直线 $AC$ 的函数表达式。\n\n> \n\n<details><summary>查看原题扫描图（第 2 页）</summary>\n\n![原题第2页](math9a/q37/p02.jpg)\n\n</details>",
+      "content": "如图，二次函数 $y=-\\frac{1}{2}x^2+c$ 的图象经过点 $D(-\\sqrt{3},\\frac{9}{2})$，与 $x$ 轴交于 $A$、$B$ 两点。\n\n（1）求 $c$ 的值；\n（2）设点 $C$ 为该二次函数的图象在 $x$ 轴上方的一点，直线 $AC$ 将四边形 $ABCD$ 的面积二等分，试证明线段 $BD$ 被直线 $AC$ 平分，并求此时直线 $AC$ 的函数表达式。\n<details><summary>查看原题扫描图（第 2 页）</summary>\n\n![原题第2页](math9a/q37/p02.jpg)\n\n</details>",
       "solution": "**解答：** （1）将点 $D$ 代入二次函数 $y=-\\frac{1}{2}x^2+c$ 中，则有 $\\frac{9}{2}=-\\frac{3}{2}+c$，∴ $c=6$。\n\n（2）作 $CF\\perp BD$，$AG\\perp BD$。\n\n∵ 直线 $AC$ 将四边形 $ABCD$ 的面积二等分，∴ $S_{\\triangle ACD}=S_{\\triangle ACB}$。\n\n∵ $S_{\\triangle ACD}=S_{\\triangle CDE}+S_{\\triangle ADE}$，$S_{\\triangle ACB}=S_{\\triangle BCE}+S_{\\triangle ABE}$，\n\n∴ $S_{\\triangle CDE}+S_{\\triangle ADE}=S_{\\triangle BCE}+S_{\\triangle ABE}$。\n\n∴ $\\frac{1}{2}DE\\cdot AG+\\frac{1}{2}DE\\cdot CF=\\frac{1}{2}BE\\cdot AG+\\frac{1}{2}BE\\cdot CF$，即 $DE(AG+CF)=BE(AG+CF)$，\n\n∴ $BE=DE$，即线段 $BD$ 被直线 $AC$ 平分。\n\n∵ 二次函数解析式为 $y=-\\frac{1}{2}x^2+6$，$A$、$C$ 为抛物线与 $x$ 轴交点，\n\n∴ $B$ 点坐标为 $(2\\sqrt{3},0)$，$A$ 点坐标为 $(-2\\sqrt{3},0)$。\n\n∵ $E$ 是 $BD$ 中点，∴ $E$ 点坐标为 $\\left(\\frac{\\sqrt{3}}{2},\\frac{9}{4}\\right)$。\n\n∴ 直线 $AC$ 经过 $A$、$E$ 两点，设直线 $AC$ 解析式为 $y=kx+b$，则有\n\n$\\begin{cases}0=-2\\sqrt{3}k+b\\\\\\frac{9}{4}=\\frac{\\sqrt{3}}{2}k+b\\end{cases}$\n\n解得：$b=\\frac{9}{5}$，$k=\\frac{3\\sqrt{3}}{10}$。\n\n∴ 直线 $AC$ 解析式为 $y=\\frac{3\\sqrt{3}}{10}x+\\frac{9}{5}$．",
       "tags": [
         "二次函数",
@@ -1037,7 +1037,7 @@
       "source": "九创数学第37课时 二次函数的图象与性质2 课堂作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图，抛物线的顶点为 $A(0,2)$，且经过点 $B(2,0)$。以坐标原点 $O$ 为圆心的圆的半径 $r=\\sqrt{2}$，$OC\\perp AB$ 于点 $C$。\n\n（1）求抛物线的函数表达式；\n（2）求证：直线 $AB$ 与 $\\odot O$ 相切；\n（3）已知 $P$ 为抛物线上一动点，线段 $PO$ 交 $\\odot O$ 于点 $M$，当以 $M$、$O$、$A$、$C$ 为顶点的四边形是平行四边形时，求 $P$ 点的坐标。\n\n> \n\n<details><summary>查看原题扫描图（第 2 页）</summary>\n\n![原题第2页](math9a/q37/p02.jpg)\n\n</details>",
+      "content": "如图，抛物线的顶点为 $A(0,2)$，且经过点 $B(2,0)$。以坐标原点 $O$ 为圆心的圆的半径 $r=\\sqrt{2}$，$OC\\perp AB$ 于点 $C$。\n\n（1）求抛物线的函数表达式；\n（2）求证：直线 $AB$ 与 $\\odot O$ 相切；\n（3）已知 $P$ 为抛物线上一动点，线段 $PO$ 交 $\\odot O$ 于点 $M$，当以 $M$、$O$、$A$、$C$ 为顶点的四边形是平行四边形时，求 $P$ 点的坐标。\n<details><summary>查看原题扫描图（第 2 页）</summary>\n\n![原题第2页](math9a/q37/p02.jpg)\n\n</details>",
       "solution": "**解答：** （1）∵ 抛物线的顶点为 $A(0,2)$，∴ 设抛物线的解析式为 $y=ax^2+2$。\n\n∵ 抛物线经过点 $B(2,0)$，∴ $4a+2=0$，解得 $a=-\\frac{1}{2}$。\n\n∴ 抛物线的解析式为 $y=-\\frac{1}{2}x^2+2$。\n\n（2）证明：∵ $A(0,2)$，$B(2,0)$，∴ $OA=OB=2$，∴ $AB=2\\sqrt{2}$。\n\n∵ $OC\\perp AB$，∴ $\\frac{1}{2}\\cdot OA\\cdot OB=\\frac{1}{2}\\cdot AB\\cdot OC$，\n\n即 $\\frac{1}{2}\\times2\\times2=\\frac{1}{2}\\times2\\sqrt{2}\\cdot OC$，解得：$OC=\\sqrt{2}$。\n\n∵ $\\odot O$ 的半径 $r=\\sqrt{2}$，∴ $OC$ 是 $\\odot O$ 的半径，∴ 直线 $AB$ 与 $\\odot O$ 相切。\n\n（3）解：如图。∵ 点 $P$ 在抛物线 $y=-\\frac{1}{2}x^2+2$ 上，∴ 设 $P\\left(x,-\\frac{1}{2}x^2+2\\right)$。\n\n以 $M_1$、$O$、$A$、$C$ 为顶点的四边形是平行四边形时，可得 $AC=OM_1=\\sqrt{2}$，$CM_1=OA=2$。\n\n∵ 点 $C$ 是 $AB$ 的中点，∴ $C(1,1)$，$M_1(1,-1)$。\n\n设直线 $OM_1$ 的解析式为 $y=kx$，将点 $M_1(1,-1)$ 代入，得 $k=-1$，∴ 直线 $OM_1$ 的解析式为 $y=-x$。\n\n∵ 点 $P$ 在 $OM_1$ 上，∴ $-\\frac{1}{2}x^2+2=-x$，\n\n解得：$x_1=1+\\sqrt{5}$，$x_2=1-\\sqrt{5}$，\n\n∴ $y_1=-1-\\sqrt{5}$，$y_2=-1+\\sqrt{5}$。\n\n由圆的对称性可知，满足条件的 $P$ 的坐标为 $(1+\\sqrt{5},-1-\\sqrt{5})$ 或 $(1-\\sqrt{5},-1+\\sqrt{5})$．",
       "tags": [
         "二次函数",
@@ -1163,7 +1163,7 @@
       "source": "九创数学第36课时 二次函数的图象与性质1 家庭作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "下列抛物线中，抛物线的开口最小的是（　　）\n\nA. $y=\\frac{1}{3}x^2$　　B. $y=-x^2$　　C. $y=2x^2$　　D. $y=3x^2$\n\n> \n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/q36home/p01.jpg)\n\n</details>",
+      "content": "下列抛物线中，抛物线的开口最小的是（　　）\n\nA. $y=\\frac{1}{3}x^2$　　B. $y=-x^2$　　C. $y=2x^2$　　D. $y=3x^2$\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/q36home/p01.jpg)\n\n</details>",
       "solution": "【解答】各选项二次项系数的绝对值分别为 $\\left|\\frac{1}{3}\\right|=\\frac{1}{3}$，$|-1|=1$，$|2|=2$，$|3|=3$。\n\n∵ $3>2>1>\\frac{1}{3}$，即 $y=3x^2$ 的二次项系数绝对值最大，\n\n∴ 抛物线 $y=3x^2$ 的开口最小。\n\n故选：D。",
       "tags": [
         "二次函数",
@@ -1255,7 +1255,7 @@
       "source": "九创数学第36课时 二次函数的图象与性质1 家庭作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图，在平面直角坐标系中，点 $A$ 的坐标是 $(3,2)$，点 $B$ 的坐标是 $(-1,2)$，连接 $AB$，抛物线 $y=ax^2(a\\neq0)$ 与线段 $AB$ 恰有一个公共点，则 $a$ 的取值范围是（　　）\n\nA. $\\frac{2}{9}<a<2$　　B. $\\frac{2}{9}\\le a\\le 2$　　C. $\\frac{2}{9}<a\\le 2$　　D. $\\frac{2}{9}\\le a<2$\n\n> \n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/q36home/p01.jpg)\n\n</details>",
+      "content": "如图，在平面直角坐标系中，点 $A$ 的坐标是 $(3,2)$，点 $B$ 的坐标是 $(-1,2)$，连接 $AB$，抛物线 $y=ax^2(a\\neq0)$ 与线段 $AB$ 恰有一个公共点，则 $a$ 的取值范围是（　　）\n\nA. $\\frac{2}{9}<a<2$　　B. $\\frac{2}{9}\\le a\\le 2$　　C. $\\frac{2}{9}<a\\le 2$　　D. $\\frac{2}{9}\\le a<2$\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/q36home/p01.jpg)\n\n</details>",
       "solution": "【解答】将点 $A(3,2)$ 代入抛物线 $y=ax^2(a\\neq0)$ 得：$9a=2$，解得 $a=\\frac{2}{9}$；\n\n将点 $B(-1,2)$ 代入抛物线 $y=ax^2(a\\neq0)$ 得：$a=2$。\n\n线段 $AB$ 在直线 $y=2$ 上，横坐标范围为 $-1\\le x\\le 3$。结合图象可知，抛物线 $y=ax^2$ 与线段 $AB$ 恰有一个公共点时，抛物线经过点 $A$（$a=\\frac{2}{9}$）可以取到，经过点 $B$（$a=2$）时有两个公共点不能取到，\n\n∴ $a$ 的取值范围是 $\\frac{2}{9}\\le a<2$。\n\n故选：D。",
       "tags": [
         "二次函数",
@@ -1350,7 +1350,7 @@
       "source": "九创数学第36课时 二次函数的图象与性质1 家庭作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图，二次函数 $y=ax^2(a\\neq0)$ 的图象经过点 $(-4,4)$，过点 $F(0,1)$ 作 $x$ 轴的平行线交该二次函数的图象于 $M$、$N$ 两点。\n\n（1）求二次函数的解析式；\n\n（2）$P$ 为平面内一点，当 $\\triangle PMN$ 是等边三角形时，求点 $P$ 的坐标。\n\n> \n\n<details><summary>查看原题扫描图（第 2 页）</summary>\n\n![原题第2页](math9a/q36home/p02.jpg)\n\n</details>",
+      "content": "如图，二次函数 $y=ax^2(a\\neq0)$ 的图象经过点 $(-4,4)$，过点 $F(0,1)$ 作 $x$ 轴的平行线交该二次函数的图象于 $M$、$N$ 两点。\n\n（1）求二次函数的解析式；\n\n（2）$P$ 为平面内一点，当 $\\triangle PMN$ 是等边三角形时，求点 $P$ 的坐标。\n<details><summary>查看原题扫描图（第 2 页）</summary>\n\n![原题第2页](math9a/q36home/p02.jpg)\n\n</details>",
       "solution": "【解答】（1）∵ 二次函数 $y=ax^2(a\\neq0)$ 的图象经过点 $(-4,4)$，\n\n∴ $4=a(-4)^2=16a$，解得：$a=\\frac{1}{4}$，\n\n∴ 二次函数的解析式为 $y=\\frac{1}{4}x^2$。\n\n（2）将 $y=1$ 代入 $y=\\frac{1}{4}x^2$，\n\n解得：$x_1=2$，$x_2=-2$，\n\n∴ 点 $M$、$N$ 的坐标分别为 $(-2,1)$、$(2,1)$。\n\n∴ $MN=2-(-2)=4$，$FM=FN=2$。\n\n∵ $\\triangle PMN$ 是等边三角形，∴ 易得点 $P$ 在 $y$ 轴上，且 $PM=MN=4$。\n\n∵ $MN\\parallel x$ 轴，∴ $\\angle PFM=90^\\circ$，\n\n∴ $PF=\\sqrt{4^2-2^2}=2\\sqrt{3}$。\n\n∵ 点 $F$ 的坐标为 $(0,1)$，\n\n∴ 点 $P$ 的坐标为 $(0,1+2\\sqrt{3})$ 或 $(0,1-2\\sqrt{3})$。",
       "tags": [
         "二次函数",
@@ -1371,7 +1371,7 @@
       "source": "九创数学第36课时 二次函数的图象与性质1 家庭作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "已知二次函数 $y_1=x^2$、$y_2=2x^2$ 的图像如图所示，过点 $P(0,n)(n>0)$ 作直线 $l$ 与这两个函数图像交于 $A$、$B$、$C$、$D$ 四点（点 $A$、$B$、$C$、$D$ 依次从左往右）。\n\n（1）若直线 $l\\parallel x$ 轴，则 $AB$______$CD$（填“>”“<”或“=”）。\n\n（2）设直线 $l$ 的函数表达式为 $y=x+n$，$A$、$B$、$C$、$D$ 四点的横坐标分别为 $x_A$、$x_B$、$x_C$、$x_D$，记 $s=x_B-x_A$，$t=x_D-x_C$。\n\n①若 $n=1$，请你判断 $s$、$t$ 中哪一个是黄金分割数，并说明理由；\n\n②若 $s=2$，求 $AB:CD$ 的值。\n\n> \n\n<details><summary>查看原题扫描图（第 2 页）</summary>\n\n![原题第2页](math9a/q36home/p02.jpg)\n\n</details>",
+      "content": "已知二次函数 $y_1=x^2$、$y_2=2x^2$ 的图像如图所示，过点 $P(0,n)(n>0)$ 作直线 $l$ 与这两个函数图像交于 $A$、$B$、$C$、$D$ 四点（点 $A$、$B$、$C$、$D$ 依次从左往右）。\n\n（1）若直线 $l\\parallel x$ 轴，则 $AB$______$CD$（填“>”“<”或“=”）。\n\n（2）设直线 $l$ 的函数表达式为 $y=x+n$，$A$、$B$、$C$、$D$ 四点的横坐标分别为 $x_A$、$x_B$、$x_C$、$x_D$，记 $s=x_B-x_A$，$t=x_D-x_C$。\n\n①若 $n=1$，请你判断 $s$、$t$ 中哪一个是黄金分割数，并说明理由；\n\n②若 $s=2$，求 $AB:CD$ 的值。\n<details><summary>查看原题扫描图（第 2 页）</summary>\n\n![原题第2页](math9a/q36home/p02.jpg)\n\n</details>",
       "solution": "【解答】（1）∵ 直线 $l\\parallel x$ 轴，∴ 设直线为 $y=k(k>0)$。\n\n联立 $\\begin{cases}y=k\\\\y=x^2\\end{cases}$，解得：$x=\\pm\\sqrt{k}$，∴ $x_A=-\\sqrt{k}$，$x_D=\\sqrt{k}$；\n\n联立 $\\begin{cases}y=k\\\\y=2x^2\\end{cases}$，解得：$x=\\pm\\frac{\\sqrt{2k}}{2}$，∴ $x_B=-\\frac{\\sqrt{2k}}{2}$，$x_C=\\frac{\\sqrt{2k}}{2}$。\n\n∴ $AB=x_B-x_A=\\sqrt{k}-\\frac{\\sqrt{2k}}{2}$，$CD=x_D-x_C=\\sqrt{k}-\\frac{\\sqrt{2k}}{2}$，\n\n∴ $AB=CD$。\n\n故答案为：=。\n\n（2）①联立 $\\begin{cases}y=x+n\\\\y=x^2\\end{cases}$，解得：$x=\\frac{1\\pm\\sqrt{1+4n}}{2}$；\n\n联立 $\\begin{cases}y=x+n\\\\y=2x^2\\end{cases}$，解得：$x=\\frac{1\\pm\\sqrt{1+8n}}{4}$。\n\n当 $n=1$ 时，$x_A=\\frac{1-\\sqrt{5}}{2}$，$x_B=-\\frac{1}{2}$，$x_C=1$，$x_D=\\frac{1+\\sqrt{5}}{2}$，\n\n∴ $s=x_B-x_A=\\frac{\\sqrt{5}-2}{2}$，$t=x_D-x_C=\\frac{\\sqrt{5}-1}{2}$。\n\n∵ 黄金分割数为 $\\frac{\\sqrt{5}-1}{2}$，∴ $t$ 是黄金分割数。\n\n②当 $s=2$ 时，即 $x_B-x_A=2$。\n\n∵ $x_A+x_D=1$，$x_B+x_C=\\frac{1}{2}$，\n\n∴ $x_D-x_C=(1-x_A)-(\\frac{1}{2}-x_B)=\\frac{1}{2}+x_B-x_A=\\frac{1}{2}+s=\\frac{5}{2}$。\n\n直线 $y=x+n$ 的斜率为 $1$，故 $AB=\\sqrt{2}(x_B-x_A)=2\\sqrt{2}$，$CD=\\sqrt{2}(x_D-x_C)=\\frac{5\\sqrt{2}}{2}$，\n\n∴ $AB:CD=2\\sqrt{2}:\\frac{5\\sqrt{2}}{2}=4:5$。",
       "tags": [
         "二次函数"
@@ -1390,7 +1390,7 @@
       "source": "九创数学第36课时 二次函数的图象与性质1 家庭作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图，在平面直角坐标系 $xOy$ 中，已知抛物线的解析式是 $y_1=x^2$，直线 $l$ 的解析式是 $y_2=-\\frac{1}{4}$，点 $F(0,\\frac{1}{4})$，点 $P$ 是在该抛物线上的动点，连接 $PF$，过 $P$ 作 $PN\\perp l$。\n\n（1）求证：$PF=PN$；\n\n（2）设点 $E(-2,6)$，求 $PE+PF$ 的最小值及此时点 $P$ 的坐标。\n\n> \n\n<details><summary>查看原题扫描图（第 2 页）</summary>\n\n![原题第2页](math9a/q36home/p02.jpg)\n\n</details>",
+      "content": "如图，在平面直角坐标系 $xOy$ 中，已知抛物线的解析式是 $y_1=x^2$，直线 $l$ 的解析式是 $y_2=-\\frac{1}{4}$，点 $F(0,\\frac{1}{4})$，点 $P$ 是在该抛物线上的动点，连接 $PF$，过 $P$ 作 $PN\\perp l$。\n\n（1）求证：$PF=PN$；\n\n（2）设点 $E(-2,6)$，求 $PE+PF$ 的最小值及此时点 $P$ 的坐标。\n<details><summary>查看原题扫描图（第 2 页）</summary>\n\n![原题第2页](math9a/q36home/p02.jpg)\n\n</details>",
       "solution": "【解答】（1）证明：∵ 点 $P$ 是在该抛物线 $y_1=x^2$ 上的动点，\n\n∴ 设点 $P$ 的坐标为 $(p,p^2)$。\n\n∵ $F(0,\\frac{1}{4})$，∴ $PF=\\sqrt{p^2+(p^2-\\frac{1}{4})^2}=\\sqrt{(p^2+\\frac{1}{4})^2}=p^2+\\frac{1}{4}$；\n\n∵ 直线 $l$ 的解析式是 $y_2=-\\frac{1}{4}$，$PN\\perp l$，∴ $N(p,-\\frac{1}{4})$，\n\n∴ $PN=p^2-(-\\frac{1}{4})=p^2+\\frac{1}{4}$；\n\n∴ $PF=PN$。\n\n（2）∵ 点 $P$ 在抛物线 $y=x^2$ 的上方，由（1）知 $PF=PN$，\n\n∴ $PE+PF=PE+PN\\ge EN$，当 $E$、$P$、$N$ 共线时等号成立。\n\n∵ $E(-2,6)$，$N(p,-\\frac{1}{4})$，∴ $EN=\\sqrt{(p+2)^2+(6+\\frac{1}{4})^2}\\ge\\frac{25}{4}$，当 $p=-2$ 时取等号。\n\n此时点 $P$ 的坐标为 $(-2,4)$，$PE+PF$ 的最小值为 $\\frac{25}{4}$。",
       "tags": [
         "二次函数",
@@ -3794,7 +3794,7 @@
       "source": "九创数学第5课时 圆的对称性2家庭作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "已知⊙O的半径为7，AB是⊙O的弦，点P在弦AB上．若PA＝4，PB＝6，则OP＝ （　　）\n\nA．$\\sqrt[^{}]{14}$ B．4 C．$\\sqrt[^{}]{23}$ D．5",
+      "content": "已知⊙O的半径为7，AB是⊙O的弦，点P在弦AB上．若PA＝4，PB＝6，则OP＝ （　　）\n\nA．$\\sqrt{14}$ B．4 C．$\\sqrt{23}$ D．5",
       "solution": "【解答】解：如图，过点O作OC⊥AB于点C，连接OB，\n\n则OB＝7，\n\n![f](math9a/mat_09a_u05hw/image24.png)\n\n∵PA＝4，PB＝6，\n\n∴AB＝PA+PB＝10，\n\n∵OC⊥AB，\n\n∴AC＝BC＝5，\n\n∴PC＝PB﹣BC＝1，\n\n在Rt△OBC中，根据勾股定理得：\n\nOC2＝OB2﹣BC2＝72﹣52＝24，\n\n在Rt△OPC中，根据勾股定理得：\n\nOP＝![f](math9a/mat_09a_u05hw/image25.png)＝![f](math9a/mat_09a_u05hw/image26.png)＝5，\n\n故选：D．",
       "tags": [
         "圆的对称性",
@@ -4609,7 +4609,7 @@
       "source": "九创数学第6课时 圆周角1家庭作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图，以AB为直径的半圆沿弦BC折叠后，AB与$\\overset{\\frown}{CB}$相交于点D．若$\\overset{\\frown}{CD}$＝$\\frac{1}{3}$$\\overset{\\frown}{BD}$，则∠B＝　      　．\n\n![题图](math9a/mat_09a_u06hw/image14.png)",
+      "content": "如图，以AB为直径的半圆沿弦BC折叠后，AB与$\\overset{\\frown}{CB}$相交于点D．若$\\overset{\\frown}{CD}$＝$\\frac{1}{3}\\overset{\\frown}{BD}$，则∠B＝　      　．\n\n![题图](math9a/mat_09a_u06hw/image14.png)",
       "solution": "【解答】解：如图，取点D关于AB的对称点E，连接OC，BE．则∠DBC＝∠EBC，\n\n![f](math9a/mat_09a_u06hw/image49.png)\n\n∴![f](math9a/mat_09a_u06hw/image50.png)，\n\n∵∠ABC＝∠DBC，\n\n∴∠ABC＝∠EBC，\n\n∴![f](math9a/mat_09a_u06hw/image51.png)，\n\n∴![f](math9a/mat_09a_u06hw/image52.png)，\n\n∵![f](math9a/mat_09a_u06hw/image53.png)\n\n∴![f](math9a/mat_09a_u06hw/image54.png)，\n\n∴![f](math9a/mat_09a_u06hw/image55.png)，\n\n∴![f](math9a/mat_09a_u06hw/image56.png)，\n\n∵OC＝OB，\n\n∴∠OCB＝∠B，\n\n∵∠AOC＝∠B+∠OCB，\n\n∴∠B＝18°．\n\n故答案为：18°．\n\n三．解答题（共5小题）",
       "tags": [
         "圆周角",
@@ -6305,7 +6305,7 @@
       "source": "九创数学第9课时 直线与圆的位置关系2课堂作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "给出下列说法：①与圆只有一个公共点的直线是圆的切线；②与圆心的距离等于半径的直线是圆的切线；③垂直于圆的半径的直线是圆的切线；④过圆的半径的外端的直线是圆的切线；⑤经过圆心和切点的直线垂直于这条切线．其中正确的是　      　．（填序号）\n\n21如图，AB是半圆的直径，点O是圆心，C是OA的中点，CD⊥OA交半圆于点D，E是 $\\* jc3 \\* \"Font:宋体\" \\* hps32 11(︵),BD$的中点，连接AE、OD，过点D作DP∥AE交BA的延长线于点P．\n\n（1）求∠AOD的度数；\n\n（2）求证：PD是半圆O的切线．\n\n![f](math9a/mat_09a_u09cl/image20.png)",
+      "content": "给出下列说法：①与圆只有一个公共点的直线是圆的切线；②与圆心的距离等于半径的直线是圆的切线；③垂直于圆的半径的直线是圆的切线；④过圆的半径的外端的直线是圆的切线；⑤经过圆心和切点的直线垂直于这条切线．其中正确的是　      　．（填序号）\n\n**21．** 如图，AB是半圆的直径，点O是圆心，C是OA的中点，CD⊥OA交半圆于点D，E是 $\\overset{\\frown}{BD}$的中点，连接AE、OD，过点D作DP∥AE交BA的延长线于点P．\n\n（1）求∠AOD的度数；\n\n（2）求证：PD是半圆O的切线．\n\n![f](math9a/mat_09a_u09cl/image20.png)",
       "solution": "",
       "tags": [
         "直线与圆的位置关系",
@@ -6608,7 +6608,7 @@
       "source": "九创数学第9课时 直线与圆的位置关系2家庭作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图，AB为⊙O的直径，ED切⊙O于点C，AD交⊙O于点F，连接AC，BF，且BF∥CD．\n\n（1）求证：AC平分∠BAD；\n\n（2）若⊙O的半径为$\\sqrt[^{}]{17}$，AF＝2，求CD的长度．\n\n![f](math9a/mat_09a_u09hw/image12.png)",
+      "content": "如图，AB为⊙O的直径，ED切⊙O于点C，AD交⊙O于点F，连接AC，BF，且BF∥CD．\n\n（1）求证：AC平分∠BAD；\n\n（2）若⊙O的半径为$\\sqrt{17}$，AF＝2，求CD的长度．\n\n![f](math9a/mat_09a_u09hw/image12.png)",
       "solution": "【解答】解：（1）如图，连接OC，交BF于点H，\n\n∵ED切⊙O于点C，\n\n∴OC⊥DE，\n\n∵AB为⊙O的直径，\n\n∴BF⊥AD，\n\n∵BF∥CD，\n\n∴ED⊥AD，\n\n∴OC∥AD，\n\n∴∠OCA＝∠CAD，\n\n∵OC＝OA，\n\n∴∠OCA＝∠OAC，\n\n∴∠OAC＝∠CAD，\n\n∴AC平分∠BAD；\n\n（2）∵⊙O的半径为![f](math9a/mat_09a_u09hw/image80.png)，AF＝2，∠AFB＝90°，\n\n∴BF＝![f](math9a/mat_09a_u09hw/image81.png)，\n\n由（1）知，∠D＝∠HFD＝∠OCD＝90°，\n\n∴四边形HFDC为矩形，\n\n∴OC⊥BF，\n\n∴CD＝HF＝![f](math9a/mat_09a_u09hw/image82.png)BF＝4．\n\n![f](math9a/mat_09a_u09hw/image83.png)",
       "tags": [
         "直线与圆的位置关系",
@@ -7167,7 +7167,7 @@
       "difficulty": "未评级",
       "link": "",
       "content": "为了测量一个圆形铁环的半径，小明采用如下方法：将铁环平放在水平桌面上，用一个锐角为30°的三角板和一把刻度尺，按照如图所示的方法得到相关数据，进而可求得铁环的半径．若测得PA＝5cm，则铁环的半径是\n\ncm．\n\n![f](math9a/mat_09a_u11cl/image10.png)11．如图，PA、PB是⊙O的切线，CD切⊙O于点E，△PCD的周长为12，∠APB＝60°．求：（1）PA的长；（2）∠COD的度数．",
-      "solution": "（2024春•同步）为了测量一个圆形铁环的半径，小明采用如下方法：将铁环平放在水平桌面上，用一个锐角为30°的三角板和一把刻度尺，按照如图所示的方法得到相关数据，进而可求得铁环的半径．若测得PA＝5cm，则铁环的半径是    　 cm．\n\n解：如图，连接OP、OA、ON，则AP＝AN，∠OPA＝∠ONA＝90°，\n\n![f](math9a/mat_09a_u11cl/image14.png)在△AOP和△AON中，，∴△AOP≌△AON（SAS），\n\n∴∠OAP＝∠OAN，\n\n在Rt△ABC中，∠BAC＝180°﹣30°﹣90°＝60°，\n\n∴∠PAN＝180°﹣60°＝120°，\n\n∴∠OAP＝∠OAN＝60°，\n\n在Rt△OAP中，，即，∴OP＝5，∴铁环的半径为5cm．\n\n![f](math9a/mat_09a_u11cl/image10.png)11．（2024•滨海县一模）如图，PA、PB是⊙O的切线，CD切⊙O于点E，△PCD的周长为12，∠APB＝60°．求：（1）PA的长；（2）∠COD的度数．\n\n解：（1）∵CA，CE都是圆O的切线，∴CA＝CE，\n\n同理DE＝DB，PA＝PB，\n\n∴三角形PCD的周长＝PD+CD+PC＝PD+PC+CA+BD＝PA+PB＝2PA＝12，\n\n即PA的长为6；\n\n（2）∵∠P＝60°，∴∠PCE+∠PDE＝120°，∴∠ACD+∠CDB＝360°﹣120°＝240°，\n\n∵CA，CE是圆O的切线，∴∠OCE＝∠OCA∠ACD；\n\n同理：∠ODE∠CDB，\n\n∴∠OCE+∠ODE（∠ACD+∠CDB）＝120°，∴∠COD＝180﹣120°＝60°．",
+      "solution": "（2024春•同步）为了测量一个圆形铁环的半径，小明采用如下方法：将铁环平放在水平桌面上，用一个锐角为30°的三角板和一把刻度尺，按照如图所示的方法得到相关数据，进而可求得铁环的半径．若测得PA＝5cm，则铁环的半径是    　 cm．\n\n解：如图，连接OP、OA、ON，则AP＝AN，∠OPA＝∠ONA＝90°，\n\n![f](math9a/mat_09a_u11cl/image14.png)在△AOP和△AON中，∴△AOP≌△AON（SAS），\n\n∴∠OAP＝∠OAN，\n\n在Rt△ABC中，∠BAC＝180°﹣30°﹣90°＝60°，\n\n∴∠PAN＝180°﹣60°＝120°，\n\n∴∠OAP＝∠OAN＝60°，\n\n在Rt△OAP中，即，∴OP＝5，∴铁环的半径为5cm．\n\n![f](math9a/mat_09a_u11cl/image10.png)11．（2024•滨海县一模）如图，PA、PB是⊙O的切线，CD切⊙O于点E，△PCD的周长为12，∠APB＝60°．求：（1）PA的长；（2）∠COD的度数．\n\n解：（1）∵CA，CE都是圆O的切线，∴CA＝CE，\n\n同理DE＝DB，PA＝PB，\n\n∴三角形PCD的周长＝PD+CD+PC＝PD+PC+CA+BD＝PA+PB＝2PA＝12，\n\n即PA的长为6；\n\n（2）∵∠P＝60°，∴∠PCE+∠PDE＝120°，∴∠ACD+∠CDB＝360°﹣120°＝240°，\n\n∵CA，CE是圆O的切线，∴∠OCE＝∠OCA∠ACD；\n\n同理：∠ODE∠CDB，\n\n∴∠OCE+∠ODE（∠ACD+∠CDB）＝120°，∴∠COD＝180﹣120°＝60°．",
       "tags": [
         "直线与圆的位置关系",
         "切线的判定与性质",
@@ -8534,7 +8534,7 @@
       "source": "九创数学第13课时 圆与圆的位置关系家庭作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "已知⊙O1和⊙O2的半径分别为m、n，且m、n满足$\\sqrt[^{}]{m－1}$+(n﹣2)2＝0，圆心距O1O2＝$\\frac{5}{2}$，则两圆的位置关系为______．",
+      "content": "已知 $\\odot O_1$ 和 $\\odot O_2$ 的半径分别为 $m$、$n$，且 $m$、$n$ 满足 $\\sqrt{m-1}+(n-2)^2=0$，圆心距 $O_1O_2=\\frac{5}{2}$，则两圆的位置关系为______．",
       "solution": "【解答】解：∵⊙O1和⊙O2的半径分别为m、n，且m、n满足![f](math9a/mat_09a_u13hw/image17.png)+（n﹣2）2=0，\n\n∴m﹣1=0，n﹣2=0，\n\n解得：m=1，n=2，\n\n∴m+n=3，\n\n∵圆心距O1O2=![f](math9a/mat_09a_u13hw/image18.png)，\n\n∴两圆的位置关系为：相交．\n\n故答案为：相交．",
       "tags": [
         "圆与圆的位置关系",
@@ -10030,7 +10030,7 @@
       "source": "九创数学第15课时 弧长与扇形面积课堂作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图1是一块弘扬“社会主义核心价值观”的扇面宣传展板，该展板的部分示意图如图2所示，它是以 $O$ 为圆心，$OA$，$OB$ 长分别为半径，圆心角 $\\angle O＝120^\\circ$ 形成的扇面，若 $OA＝3m$，$OB＝1.5m$，则阴影部分的面积为（　　）\n\nA．$4.25\\pi m^2$　　B．$3.25\\pi m^2$　　C．$3\\pi m^2$　　D．$2.25\\pi m^2$\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u15cl/p01.jpg)\n\n</details>",
+      "content": "如图1是一块弘扬“社会主义核心价值观”的扇面宣传展板，该展板的部分示意图如图2所示，它是以 $O$ 为圆心，$OA$，$OB$ 长分别为半径，圆心角 $\\angle O=120^\\circ$ 形成的扇面，若 $OA=3m$，$OB=1.5m$，则阴影部分的面积为（　　）\n\nA．$4.25\\pi m^2$　　B．$3.25\\pi m^2$　　C．$3\\pi m^2$　　D．$2.25\\pi m^2$\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u15cl/p01.jpg)\n\n</details>",
       "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
       "tags": [
         "弧长与扇形面积",
@@ -10080,7 +10080,7 @@
       "source": "九创数学第15课时 弧长与扇形面积课堂作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图，在正方形 $ABCD$ 中，边长 $AB＝1$，将正方形 $ABCD$ 绕点 $A$ 按逆时针方向旋转 $180^\\circ$ 至正方形 $AB_1C_1D_1$，则线段 $CD$ 扫过的面积为______．\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u15cl/p01.jpg)\n\n</details>",
+      "content": "如图，在正方形 $ABCD$ 中，边长 $AB=1$，将正方形 $ABCD$ 绕点 $A$ 按逆时针方向旋转 $180^\\circ$ 至正方形 $AB_1C_1D_1$，则线段 $CD$ 扫过的面积为______．\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u15cl/p01.jpg)\n\n</details>",
       "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
       "tags": [
         "弧长与扇形面积",
@@ -10102,7 +10102,7 @@
       "source": "九创数学第15课时 弧长与扇形面积课堂作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "某款“不倒翁”（图1）的主视图是图2，$PA$，$PB$ 分别与 $\\overset{\\frown}{AMB}$ 所在圆相切于点 $A$，$B$．若该圆半径是 $9cm$，$\\angle P＝40^\\circ$，则 $\\overset{\\frown}{AMB}$ 的长是______．\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u15cl/p01.jpg)\n\n</details>",
+      "content": "某款“不倒翁”（图1）的主视图是图2，$PA$，$PB$ 分别与 $\\overset{\\frown}{AMB}$ 所在圆相切于点 $A$，$B$．若该圆半径是 $9cm$，$\\angle P=40^\\circ$，则 $\\overset{\\frown}{AMB}$ 的长是______．\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u15cl/p01.jpg)\n\n</details>",
       "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
       "tags": [
         "弧长与扇形面积",
@@ -10128,7 +10128,7 @@
       "source": "九创数学第15课时 弧长与扇形面积课堂作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图，已知正方形 $ABCD$ 的边长为 $12cm$，$E$ 为 $CD$ 边上一点，$DE＝5cm$．以点 $A$ 为中心，将 $\\triangle ADE$ 按顺时针方向旋转得 $\\triangle ABF$，则点 $E$ 所经过的路径长为______$cm$．\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u15cl/p01.jpg)\n\n</details>",
+      "content": "如图，已知正方形 $ABCD$ 的边长为 $12cm$，$E$ 为 $CD$ 边上一点，$DE=5cm$．以点 $A$ 为中心，将 $\\triangle ADE$ 按顺时针方向旋转得 $\\triangle ABF$，则点 $E$ 所经过的路径长为______$cm$．\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u15cl/p01.jpg)\n\n</details>",
       "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
       "tags": [
         "弧长与扇形面积",
@@ -10150,7 +10150,7 @@
       "source": "九创数学第15课时 弧长与扇形面积课堂作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图，将扇形 $AOB$ 沿 $OB$ 方向平移，使点 $O$ 移到 $OB$ 的中点 $O'$ 处，得到扇形 $A'O'B'$．若 $\\angle O＝90^\\circ$，$OA＝2$，则阴影部分的面积为______．\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u15cl/p01.jpg)\n\n</details>",
+      "content": "如图，将扇形 $AOB$ 沿 $OB$ 方向平移，使点 $O$ 移到 $OB$ 的中点 $O'$ 处，得到扇形 $A'O'B'$．若 $\\angle O=90^\\circ$，$OA=2$，则阴影部分的面积为______．\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u15cl/p01.jpg)\n\n</details>",
       "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
       "tags": [
         "弧长与扇形面积",
@@ -10219,7 +10219,7 @@
       "source": "九创数学第15课时 弧长与扇形面积家庭作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图，$AB$ 是 $\\odot O$ 的直径，$CD$ 是弦，点 $C$，$D$ 在直径 $AB$ 的两侧．若 $\\angle AOC:\\angle AOD:\\angle DOB＝2:7:11$，$CD＝4$，则 $\\overset{\\frown}{CD}$ 的长为（　　）\n\nA．$2\\pi$　　B．$4\\pi$　　C．$\\dfrac{\\sqrt{2}}{2}\\pi$　　D．$\\sqrt{2}\\pi$\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u15hw/p01.jpg)\n\n</details>",
+      "content": "如图，$AB$ 是 $\\odot O$ 的直径，$CD$ 是弦，点 $C$，$D$ 在直径 $AB$ 的两侧．若 $\\angle AOC:\\angle AOD:\\angle DOB=2:7:11$，$CD=4$，则 $\\overset{\\frown}{CD}$ 的长为（　　）\n\nA．$2\\pi$　　B．$4\\pi$　　C．$\\dfrac{\\sqrt{2}}{2}\\pi$　　D．$\\sqrt{2}\\pi$\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u15hw/p01.jpg)\n\n</details>",
       "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
       "tags": [
         "弧长与扇形面积",
@@ -10244,7 +10244,7 @@
       "source": "九创数学第15课时 弧长与扇形面积家庭作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图，在 $Rt\\triangle ABC$ 中，$\\angle C＝90^\\circ$，$\\angle B＝30^\\circ$，$AB＝8$，以点 $C$ 为圆心，$CA$ 的长为半径画弧，交 $AB$ 于点 $D$，则 $\\overset{\\frown}{AD}$ 的长为______．\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u15hw/p01.jpg)\n\n</details>",
+      "content": "如图，在 $Rt\\triangle ABC$ 中，$\\angle C=90^\\circ$，$\\angle B=30^\\circ$，$AB=8$，以点 $C$ 为圆心，$CA$ 的长为半径画弧，交 $AB$ 于点 $D$，则 $\\overset{\\frown}{AD}$ 的长为______．\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u15hw/p01.jpg)\n\n</details>",
       "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
       "tags": [
         "弧长与扇形面积",
@@ -10265,7 +10265,7 @@
       "source": "九创数学第15课时 弧长与扇形面积家庭作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "（1）已知圆弧的半径为 24，所对的圆心角为 $60^\\circ$，它的弧长为______．\n（2）已知一条弧的半径为 9，弧长为 $3\\pi$，那么这条弧所对的圆心角为______．\n（3）如图，已知 $\\overset{\\frown}{AB}$ 长为 $12\\pi cm$，$\\angle AOB＝160^\\circ$，则 $\\odot O$ 的半径______．\n（4）已知扇形的半径为 $3cm$，圆心角为 $120^\\circ$，则扇形的面积为______$cm^2$．\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u15hw/p01.jpg)\n\n</details>",
+      "content": "（1）已知圆弧的半径为 24，所对的圆心角为 $60^\\circ$，它的弧长为______．\n（2）已知一条弧的半径为 9，弧长为 $3\\pi$，那么这条弧所对的圆心角为______．\n（3）如图，已知 $\\overset{\\frown}{AB}$ 长为 $12\\pi cm$，$\\angle AOB=160^\\circ$，则 $\\odot O$ 的半径______．\n（4）已知扇形的半径为 $3cm$，圆心角为 $120^\\circ$，则扇形的面积为______$cm^2$．\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u15hw/p01.jpg)\n\n</details>",
       "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
       "tags": [
         "弧长与扇形面积",
@@ -10287,7 +10287,7 @@
       "source": "九创数学第15课时 弧长与扇形面积家庭作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图，菱形 $ABCD$ 中，分别以点 $A$，$C$ 为圆心，$AD$，$CB$ 长为半径画弧，分别交对角线 $AC$ 于点 $E$，$F$．若 $AB＝2$，$\\angle BAD＝60^\\circ$，则图中阴影部分的面积为______．（结果不取近似值）\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u15hw/p01.jpg)\n\n</details>",
+      "content": "如图，菱形 $ABCD$ 中，分别以点 $A$，$C$ 为圆心，$AD$，$CB$ 长为半径画弧，分别交对角线 $AC$ 于点 $E$，$F$．若 $AB=2$，$\\angle BAD=60^\\circ$，则图中阴影部分的面积为______．（结果不取近似值）\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u15hw/p01.jpg)\n\n</details>",
       "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
       "tags": [
         "弧长与扇形面积",
@@ -10309,7 +10309,7 @@
       "source": "九创数学第15课时 弧长与扇形面积家庭作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "已知：如图，半圆 $O$ 的直径 $AB＝12cm$，点 $C$，$D$ 是这个半圆的三等分点，则弦 $AC$，$AD$ 和弧 $CD$ 围成的图形（图中阴影部分）的面积 $S$ 是______．\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u15hw/p01.jpg)\n\n</details>",
+      "content": "已知：如图，半圆 $O$ 的直径 $AB=12cm$，点 $C$，$D$ 是这个半圆的三等分点，则弦 $AC$，$AD$ 和弧 $CD$ 围成的图形（图中阴影部分）的面积 $S$ 是______．\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u15hw/p01.jpg)\n\n</details>",
       "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
       "tags": [
         "弧长与扇形面积",
@@ -10331,7 +10331,7 @@
       "source": "九创数学第15课时 弧长与扇形面积家庭作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图，边长为 12 的正方形 $ABCD$ 的对角线交于点 $O$，以 $OC$ 为半径的扇形的圆心角 $\\angle FOH＝90^\\circ$，则图中阴影部分面积是______．\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u15hw/p01.jpg)\n\n</details>",
+      "content": "如图，边长为 12 的正方形 $ABCD$ 的对角线交于点 $O$，以 $OC$ 为半径的扇形的圆心角 $\\angle FOH=90^\\circ$，则图中阴影部分面积是______．\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u15hw/p01.jpg)\n\n</details>",
       "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
       "tags": [
         "弧长与扇形面积",
@@ -10381,7 +10381,7 @@
       "source": "九创数学第15课时 弧长与扇形面积家庭作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图，在正方形 $ABCD$ 中，$AC$ 和 $BD$ 交于点 $O$，过点 $O$ 的直线 $EF$ 交 $AB$ 于点 $E$（$E$ 不与 $A$，$B$ 重合），交 $CD$ 于点 $F$．以点 $O$ 为圆心，$OC$ 为半径的圆交直线 $EF$ 于点 $M$，$N$．若 $AB＝1$，则图中阴影部分的面积为______．\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u15hw/p01.jpg)\n\n</details>",
+      "content": "如图，在正方形 $ABCD$ 中，$AC$ 和 $BD$ 交于点 $O$，过点 $O$ 的直线 $EF$ 交 $AB$ 于点 $E$（$E$ 不与 $A$，$B$ 重合），交 $CD$ 于点 $F$．以点 $O$ 为圆心，$OC$ 为半径的圆交直线 $EF$ 于点 $M$，$N$．若 $AB=1$，则图中阴影部分的面积为______．\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u15hw/p01.jpg)\n\n</details>",
       "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
       "tags": [
         "弧长与扇形面积",
@@ -10403,7 +10403,7 @@
       "source": "九创数学第15课时 弧长与扇形面积家庭作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图，在 $Rt\\triangle ABC$ 中，$\\angle ACB＝90^\\circ$，$AB＝\\sqrt{5}$，$BC＝2$，以点 $A$ 为圆心，$AC$ 长为半径画弧，交 $AB$ 于点 $D$，交 $AC$ 于点 $C$；以点 $B$ 为圆心，$AC$ 长为半径画弧，交 $AB$ 于点 $E$，交 $BC$ 于点 $F$，则图中阴影部分的面积为______．\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u15hw/p01.jpg)\n\n</details>",
+      "content": "如图，在 $Rt\\triangle ABC$ 中，$\\angle ACB=90^\\circ$，$AB=\\sqrt{5}$，$BC=2$，以点 $A$ 为圆心，$AC$ 长为半径画弧，交 $AB$ 于点 $D$，交 $AC$ 于点 $C$；以点 $B$ 为圆心，$AC$ 长为半径画弧，交 $AB$ 于点 $E$，交 $BC$ 于点 $F$，则图中阴影部分的面积为______．\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u15hw/p01.jpg)\n\n</details>",
       "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
       "tags": [
         "弧长与扇形面积",
@@ -10425,7 +10425,7 @@
       "source": "九创数学第15课时 弧长与扇形面积家庭作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图，在矩形 $ABCD$ 中，已知 $AB＝4$，$BC＝3$，矩形在直线 $l$ 上绕其右下角的顶点 $B$ 向右旋转 $90^\\circ$ 至图①位置，再绕右下角的顶点继续向右旋转 $90^\\circ$ 至图②位置，…，依次类推，这样连续旋转 2015 次后，顶点 $A$ 在整个旋转过程中所经过的路程之和是______．\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u15hw/p01.jpg)\n\n</details>",
+      "content": "如图，在矩形 $ABCD$ 中，已知 $AB=4$，$BC=3$，矩形在直线 $l$ 上绕其右下角的顶点 $B$ 向右旋转 $90^\\circ$ 至图①位置，再绕右下角的顶点继续向右旋转 $90^\\circ$ 至图②位置，…，依次类推，这样连续旋转 2015 次后，顶点 $A$ 在整个旋转过程中所经过的路程之和是______．\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u15hw/p01.jpg)\n\n</details>",
       "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
       "tags": [
         "弧长与扇形面积",
@@ -10452,7 +10452,7 @@
       "source": "九创数学第15课时 弧长与扇形面积家庭作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图，在 $\\triangle ABC$ 中，$\\angle ACB＝90^\\circ$，$AC＝BC＝2\\sqrt{2}$，将 $\\triangle ABC$ 绕 $AC$ 的中点 $D$ 逆时针旋转 $90^\\circ$ 得到 $\\triangle A'B'C'$，其中点 $B$ 的运动路径为弧 $BB'$，则图中阴影部分的面积为______．\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u15hw/p01.jpg)\n\n</details>",
+      "content": "如图，在 $\\triangle ABC$ 中，$\\angle ACB=90^\\circ$，$AC=BC=2\\sqrt{2}$，将 $\\triangle ABC$ 绕 $AC$ 的中点 $D$ 逆时针旋转 $90^\\circ$ 得到 $\\triangle A'B'C'$，其中点 $B$ 的运动路径为弧 $BB'$，则图中阴影部分的面积为______．\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u15hw/p01.jpg)\n\n</details>",
       "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
       "tags": [
         "弧长与扇形面积",
@@ -10475,7 +10475,7 @@
       "source": "九创数学第15课时 弧长与扇形面积家庭作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图，已知四边形 $ABCD$ 内接于圆 $O$，连接 $BD$，$\\angle BAD＝105^\\circ$，$\\angle DBC＝75^\\circ$．\n（1）求证：$BD＝CD$；\n（2）若圆 $O$ 的半径为 3，求 $\\overset{\\frown}{BC}$ 的长．\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u15hw/p01.jpg)\n\n</details>",
+      "content": "如图，已知四边形 $ABCD$ 内接于圆 $O$，连接 $BD$，$\\angle BAD=105^\\circ$，$\\angle DBC=75^\\circ$．\n（1）求证：$BD=CD$；\n（2）若圆 $O$ 的半径为 3，求 $\\overset{\\frown}{BC}$ 的长．\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u15hw/p01.jpg)\n\n</details>",
       "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
       "tags": [
         "弧长与扇形面积",
@@ -10496,7 +10496,7 @@
       "source": "九创数学第15课时 弧长与扇形面积家庭作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图，在 $\\triangle BCE$ 中，点 $A$ 是边 $BE$ 上一点，以 $AB$ 为直径的 $\\odot O$ 与 $CE$ 相切于点 $D$，$AD\\parallel OC$，点 $F$ 为 $OC$ 与 $\\odot O$ 的交点．\n（1）求证：$CB$ 是 $\\odot O$ 的切线；\n（2）连接 $DB$ 与 $OC$ 交于点 $G$，$FG＝2$，$BD＝4\\sqrt{3}$，求阴影部分面积．\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u15hw/p01.jpg)\n\n</details>",
+      "content": "如图，在 $\\triangle BCE$ 中，点 $A$ 是边 $BE$ 上一点，以 $AB$ 为直径的 $\\odot O$ 与 $CE$ 相切于点 $D$，$AD\\parallel OC$，点 $F$ 为 $OC$ 与 $\\odot O$ 的交点．\n（1）求证：$CB$ 是 $\\odot O$ 的切线；\n（2）连接 $DB$ 与 $OC$ 交于点 $G$，$FG=2$，$BD=4\\sqrt{3}$，求阴影部分面积．\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u15hw/p01.jpg)\n\n</details>",
       "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
       "tags": [
         "弧长与扇形面积",
@@ -10900,7 +10900,7 @@
       "source": "九创数学第34课时 等可能条件下的概率家庭作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "从 1，2，3，4 中任取一个数记为 $b$，再从余下的三个数中，任取一个数记为 $c$，则关于 $x$ 的方程 $x^2+bx+c＝0$ 有实数根的概率为（　　）\n\nA．$\\dfrac{1}{4}$　　B．$\\dfrac{1}{3}$　　C．$\\dfrac{1}{2}$　　D．$\\dfrac{2}{3}$\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u34hw/p01.jpg)\n\n</details>",
+      "content": "从 1，2，3，4 中任取一个数记为 $b$，再从余下的三个数中，任取一个数记为 $c$，则关于 $x$ 的方程 $x^2+bx+c=0$ 有实数根的概率为（　　）\n\nA．$\\dfrac{1}{4}$　　B．$\\dfrac{1}{3}$　　C．$\\dfrac{1}{2}$　　D．$\\dfrac{2}{3}$\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u34hw/p01.jpg)\n\n</details>",
       "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
       "tags": [
         "等可能条件下的概率",
@@ -11008,7 +11008,7 @@
       "source": "九创数学第34课时 等可能条件下的概率家庭作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "一个不透明的盒子中装有 3 个白球，2 个黄球，1 个红球，这些球除颜色外形状和大小完全一样．\n（1）在上述盒子中再放入 $n$ 个形状和大小完全相同的红球，小颖同学从盒子中任意摸出一个球，摸到黄球的概率为 $\\dfrac{1}{2}$，则 $n＝$______．\n（2）在（1）的条件下，小颖和小英同学一起做游戏，小颖从上述盒子中任意摸出一个球，如果摸到红球，小颖获胜，否则小英获胜．这个游戏对双方公平吗？为什么？（利用概率的知识进行说明）\n\n<details><summary>查看原题页（第 2 页）</summary>\n\n![原题第2页](math9a/mat_09a_u34hw/p02.jpg)\n\n</details>",
+      "content": "一个不透明的盒子中装有 3 个白球，2 个黄球，1 个红球，这些球除颜色外形状和大小完全一样．\n（1）在上述盒子中再放入 $n$ 个形状和大小完全相同的红球，小颖同学从盒子中任意摸出一个球，摸到黄球的概率为 $\\dfrac{1}{2}$，则 $n=$______．\n（2）在（1）的条件下，小颖和小英同学一起做游戏，小颖从上述盒子中任意摸出一个球，如果摸到红球，小颖获胜，否则小英获胜．这个游戏对双方公平吗？为什么？（利用概率的知识进行说明）\n\n<details><summary>查看原题页（第 2 页）</summary>\n\n![原题第2页](math9a/mat_09a_u34hw/p02.jpg)\n\n</details>",
       "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
       "tags": [
         "等可能条件下的概率",
@@ -11096,7 +11096,7 @@
       "source": "九创数学第34课时 等可能条件下的概率家庭作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "从不等于 $5x+14>2x-1$ 的负整数解中任意取一个数作为 $m$ 的值，则关于 $y$ 的分式方程 $3+\\dfrac{y}{2-y}＝\\dfrac{2m}{y-2}$ 的解是正整数的概率为______．\n\n<details><summary>查看原题页（第 3 页）</summary>\n\n![原题第3页](math9a/mat_09a_u34hw/p03.jpg)\n\n</details>",
+      "content": "从不等于 $5x+14>2x-1$ 的负整数解中任意取一个数作为 $m$ 的值，则关于 $y$ 的分式方程 $3+\\dfrac{y}{2-y}=\\dfrac{2m}{y-2}$ 的解是正整数的概率为______．\n\n<details><summary>查看原题页（第 3 页）</summary>\n\n![原题第3页](math9a/mat_09a_u34hw/p03.jpg)\n\n</details>",
       "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
       "tags": [
         "等可能条件下的概率",
@@ -11398,7 +11398,7 @@
       "source": "九创数学第27课时 频数与频率课堂作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "七年级数学小组开展了一个“调查居民平均每月电费支出”的活动，随机调查了幸福小区部分居民住户，并根据调查结果绘制出如下不完整的统计图表：\n\n| 电费支出数额 $x/$元 | 户数（频数） | 频率 |\n| --- | --- | --- |\n| $0\\leq x<30$ | 6 | 0.15 |\n| $30\\leq x<60$ | 12 | 0.30 |\n| $60\\leq x<90$ | 16 | 0.40 |\n| $90\\leq x<120$ | $b$ | 0.10 |\n| $120\\leq x<150$ | 2 | $a$ |\n\n请根据以上图表，解答下列问题：\n（1）这次被调查的居民共有______户，$a＝$______；\n（2）计算并补全频数分布直方图；\n（3）请估计该小区 1500 名住户中每月电费支出数额低于 90 元的户数．\n\n<details><summary>查看原题页（第 3 页）</summary>\n\n![原题第3页](math9a/mat_09a_u27cl/p03.jpg)\n\n</details>",
+      "content": "七年级数学小组开展了一个“调查居民平均每月电费支出”的活动，随机调查了幸福小区部分居民住户，并根据调查结果绘制出如下不完整的统计图表：\n\n| 电费支出数额 $x/$元 | 户数（频数） | 频率 |\n| --- | --- | --- |\n| $0\\leq x<30$ | 6 | 0.15 |\n| $30\\leq x<60$ | 12 | 0.30 |\n| $60\\leq x<90$ | 16 | 0.40 |\n| $90\\leq x<120$ | $b$ | 0.10 |\n| $120\\leq x<150$ | 2 | $a$ |\n\n请根据以上图表，解答下列问题：\n（1）这次被调查的居民共有______户，$a=$______；\n（2）计算并补全频数分布直方图；\n（3）请估计该小区 1500 名住户中每月电费支出数额低于 90 元的户数．\n\n<details><summary>查看原题页（第 3 页）</summary>\n\n![原题第3页](math9a/mat_09a_u27cl/p03.jpg)\n\n</details>",
       "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
       "tags": [
         "频数与频率",
@@ -11626,7 +11626,7 @@
       "source": "九创数学第27课时 频数与频率家庭作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "数学兴趣小组为探究事件 $A$ 发生的概率，进行试验并将数据汇总填入下表：\n\n| 试验总次数 $n$ | 100 | 200 | 500 | 800 | 1000 |\n| --- | --- | --- | --- | --- | --- |\n| 事件 $A$ 出现的次数 $m$ | 34 | 64 | 160 | $b$ | 330 |\n| 事件 $A$ 发生的频率 $\\dfrac{m}{n}$ | 0.34 | $a$ | 0.32 | 0.33 | 0.33 |\n\n（1）表中 $a＝$______，$b＝$______；\n（2）根据上表，完成折线统计图．\n\n<details><summary>查看原题页（第 2 页）</summary>\n\n![原题第2页](math9a/mat_09a_u27hw/p02.jpg)\n\n</details>",
+      "content": "数学兴趣小组为探究事件 $A$ 发生的概率，进行试验并将数据汇总填入下表：\n\n| 试验总次数 $n$ | 100 | 200 | 500 | 800 | 1000 |\n| --- | --- | --- | --- | --- | --- |\n| 事件 $A$ 出现的次数 $m$ | 34 | 64 | 160 | $b$ | 330 |\n| 事件 $A$ 发生的频率 $\\dfrac{m}{n}$ | 0.34 | $a$ | 0.32 | 0.33 | 0.33 |\n\n（1）表中 $a=$______，$b=$______；\n（2）根据上表，完成折线统计图．\n\n<details><summary>查看原题页（第 2 页）</summary>\n\n![原题第2页](math9a/mat_09a_u27hw/p02.jpg)\n\n</details>",
       "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
       "tags": [
         "频数与频率",
@@ -11647,7 +11647,7 @@
       "source": "九创数学第27课时 频数与频率家庭作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "某校七年级（3）班有 50 名学生，他们去上学有的步行，有的骑车，还有的乘车，根据表中已知信息可得（　　）\n\n| 上学方式 | 步行 | 骑车 | 乘车 |\n| --- | --- | --- | --- |\n| 频数 | $a$ | $b$ | 20 |\n| 频率 | 36% | $c$ | $d$ |\n\nA．$a＝18$，$d＝24\\%$　　B．$a＝18$，$d＝40\\%$　　C．$a＝12$，$c＝24\\%$　　D．$b＝12$，$c＝40\\%$\n\n<details><summary>查看原题页（第 2 页）</summary>\n\n![原题第2页](math9a/mat_09a_u27hw/p02.jpg)\n\n</details>",
+      "content": "某校七年级（3）班有 50 名学生，他们去上学有的步行，有的骑车，还有的乘车，根据表中已知信息可得（　　）\n\n| 上学方式 | 步行 | 骑车 | 乘车 |\n| --- | --- | --- | --- |\n| 频数 | $a$ | $b$ | 20 |\n| 频率 | 36% | $c$ | $d$ |\n\nA．$a=18$，$d=24\\%$　　B．$a=18$，$d=40\\%$　　C．$a=12$，$c=24\\%$　　D．$b=12$，$c=40\\%$\n\n<details><summary>查看原题页（第 2 页）</summary>\n\n![原题第2页](math9a/mat_09a_u27hw/p02.jpg)\n\n</details>",
       "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
       "tags": [
         "频数与频率",
@@ -11744,7 +11744,7 @@
       "source": "九创数学第27课时 频数与频率家庭作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "在太空种子种植体验实践活动中，为了解“宇番 2 号”番茄，某校科技小组随机调查 60 株番茄的挂果数量 $x$（单位：个），并绘制如下不完整的统计图表：\n\n| 挂果数量 $x$（个） | 频数（株） | 频率 |\n| --- | --- | --- |\n| $25\\leq x<35$ | 6 | 0.1 |\n| $35\\leq x<45$ | 12 | 0.2 |\n| $45\\leq x<55$ | $a$ | 0.25 |\n| $55\\leq x<65$ | 18 | $b$ |\n| $65\\leq x<75$ | 9 | 0.15 |\n\n（1）统计表中，$a＝$______，$b＝$______；\n（2）将频数分布直方图补充完整；\n（3）若绘制“番茄挂果数量扇形统计图”，则挂果数量在 $35\\leq x<45$ 所对应扇形的圆心角度数为______$^\\circ$；\n（4）若所种植的“宇番 2 号”番茄有 1000 株，请估计挂果数量在“$55\\leq x<65$”范围的番茄有多少株？\n\n<details><summary>查看原题页（第 3 页）</summary>\n\n![原题第3页](math9a/mat_09a_u27hw/p03.jpg)\n\n</details>",
+      "content": "在太空种子种植体验实践活动中，为了解“宇番 2 号”番茄，某校科技小组随机调查 60 株番茄的挂果数量 $x$（单位：个），并绘制如下不完整的统计图表：\n\n| 挂果数量 $x$（个） | 频数（株） | 频率 |\n| --- | --- | --- |\n| $25\\leq x<35$ | 6 | 0.1 |\n| $35\\leq x<45$ | 12 | 0.2 |\n| $45\\leq x<55$ | $a$ | 0.25 |\n| $55\\leq x<65$ | 18 | $b$ |\n| $65\\leq x<75$ | 9 | 0.15 |\n\n（1）统计表中，$a=$______，$b=$______；\n（2）将频数分布直方图补充完整；\n（3）若绘制“番茄挂果数量扇形统计图”，则挂果数量在 $35\\leq x<45$ 所对应扇形的圆心角度数为______$^\\circ$；\n（4）若所种植的“宇番 2 号”番茄有 1000 株，请估计挂果数量在“$55\\leq x<65$”范围的番茄有多少株？\n\n<details><summary>查看原题页（第 3 页）</summary>\n\n![原题第3页](math9a/mat_09a_u27hw/p03.jpg)\n\n</details>",
       "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
       "tags": [
         "频数与频率",
@@ -11789,7 +11789,7 @@
       "source": "九创数学第27课时 频数与频率家庭作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "为了了解 1000 名初三毕业班学生一分钟跳绳次数的情况，某校抽取了一部分初三毕业生进行一分钟跳绳次数的测试，将所得数据进行处理，可得频率分布表：\n（1）这个问题中，总体是______；样本容量 $a＝$______；\n（2）第四小组的频数 $b＝$______，频率 $c＝$______；\n（3）若次数在 110 次（含 110 次）以上为达标，试估计该校初三毕业生一分钟跳绳的达标率是多少？\n\n| 组别 | 分组 | 频数 | 频率 |\n| --- | --- | --- | --- |\n| 1 | 89.5～99.5 | 4 | 0.04 |\n| 2 | 99.5～109.5 | 3 | 0.03 |\n| 3 | 109.5～119.5 | 45 | 0.45 |\n| 4 | 119.5～129.5 | $b$ | $c$ |\n| 5 | 129.5～139.5 | 6 | 0.06 |\n| 6 | 139.5～149.5 | 2 | 0.02 |\n| 合计 |  | $a$ | 1.00 |\n\n<details><summary>查看原题页（第 4 页）</summary>\n\n![原题第4页](math9a/mat_09a_u27hw/p04.jpg)\n\n</details>",
+      "content": "为了了解 1000 名初三毕业班学生一分钟跳绳次数的情况，某校抽取了一部分初三毕业生进行一分钟跳绳次数的测试，将所得数据进行处理，可得频率分布表：\n（1）这个问题中，总体是______；样本容量 $a=$______；\n（2）第四小组的频数 $b=$______，频率 $c=$______；\n（3）若次数在 110 次（含 110 次）以上为达标，试估计该校初三毕业生一分钟跳绳的达标率是多少？\n\n| 组别 | 分组 | 频数 | 频率 |\n| --- | --- | --- | --- |\n| 1 | 89.5～99.5 | 4 | 0.04 |\n| 2 | 99.5～109.5 | 3 | 0.03 |\n| 3 | 109.5～119.5 | 45 | 0.45 |\n| 4 | 119.5～129.5 | $b$ | $c$ |\n| 5 | 129.5～139.5 | 6 | 0.06 |\n| 6 | 139.5～149.5 | 2 | 0.02 |\n| 合计 |  | $a$ | 1.00 |\n\n<details><summary>查看原题页（第 4 页）</summary>\n\n![原题第4页](math9a/mat_09a_u27hw/p04.jpg)\n\n</details>",
       "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
       "tags": [
         "频数与频率",
@@ -11811,7 +11811,7 @@
       "source": "九创数学第27课时 频数与频率家庭作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "2012 年 2 月，国务院发布新修订的《环境空气质量标准》中增加了 $PM_{2.5}$ 检测指标，“$PM_{2.5}$”是指大气中危害健康的直径小于 2.5 微米的颗粒物．环境检测中心今年在京津冀、长三角、珠三角等城市群以及直辖市和省会城市进行 $PM_{2.5}$ 检测，某日随机抽取 25 个监测点的研究性数据，并绘制成统计表和扇形统计图如下：\n\n| 类别 | 组别 | $PM_{2.5}$ | 频数 | 频率 |\n| --- | --- | --- | --- | --- |\n| $A$ | 1 | 15～30 | 2 | 0.08 |\n| $A$ | 2 | 30～45 | 3 | 0.12 |\n| $B$ | 3 | 45～60 | $a$ | $b$ |\n| $B$ | 4 | 60～75 | 5 | 0.20 |\n| $C$ | 5 | 75～90 | 6 | $c$ |\n| $D$ | 6 | 90～105 | 4 | 0.16 |\n| 合计 | 含最小，不含最大值 |  | 25 | 1.00 |\n\n（1）统计表中的 $a＝$______，$b＝$______，$c＝$______；\n（2）在扇形统计图中，$A$ 类所对应的圆心角是______度；\n（3）我国 $PM_{2.5}$ 安全值的标准采用世卫组织（WHO）设定的最宽限值：日平均浓度小于 75 微克/立方米．请你估计当日环境检测中心在检测 100 个城市中，$PM_{2.5}$ 日平均浓度值符合安全值的城市约有多少个？\n\n<details><summary>查看原题页（第 4 页）</summary>\n\n![原题第4页](math9a/mat_09a_u27hw/p04.jpg)\n\n</details>",
+      "content": "2012 年 2 月，国务院发布新修订的《环境空气质量标准》中增加了 $PM_{2.5}$ 检测指标，“$PM_{2.5}$”是指大气中危害健康的直径小于 2.5 微米的颗粒物．环境检测中心今年在京津冀、长三角、珠三角等城市群以及直辖市和省会城市进行 $PM_{2.5}$ 检测，某日随机抽取 25 个监测点的研究性数据，并绘制成统计表和扇形统计图如下：\n\n| 类别 | 组别 | $PM_{2.5}$ | 频数 | 频率 |\n| --- | --- | --- | --- | --- |\n| $A$ | 1 | 15～30 | 2 | 0.08 |\n| $A$ | 2 | 30～45 | 3 | 0.12 |\n| $B$ | 3 | 45～60 | $a$ | $b$ |\n| $B$ | 4 | 60～75 | 5 | 0.20 |\n| $C$ | 5 | 75～90 | 6 | $c$ |\n| $D$ | 6 | 90～105 | 4 | 0.16 |\n| 合计 | 含最小，不含最大值 |  | 25 | 1.00 |\n\n（1）统计表中的 $a=$______，$b=$______，$c=$______；\n（2）在扇形统计图中，$A$ 类所对应的圆心角是______度；\n（3）我国 $PM_{2.5}$ 安全值的标准采用世卫组织（WHO）设定的最宽限值：日平均浓度小于 75 微克/立方米．请你估计当日环境检测中心在检测 100 个城市中，$PM_{2.5}$ 日平均浓度值符合安全值的城市约有多少个？\n\n<details><summary>查看原题页（第 4 页）</summary>\n\n![原题第4页](math9a/mat_09a_u27hw/p04.jpg)\n\n</details>",
       "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
       "tags": [
         "频数与频率",
@@ -11858,7 +11858,7 @@
       "source": "九创数学第16课时 圆锥的侧面积家庭作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图，点 $C$ 为扇形 $OAB$ 的半径 $OB$ 上一点，将 $\\triangle OAC$ 沿 $AC$ 折叠，点 $O$ 恰好落在 $\\overset{\\frown}{AB}$ 上的点 $D$ 处，且 $\\overset{\\frown}{BD}:\\overset{\\frown}{AD}＝1:3$（$\\overset{\\frown}{BD}$ 表示 $\\overset{\\frown}{BD}$ 的长），若将此扇形 $OAB$ 围成一个圆锥，则圆锥的底面半径与母线长的比为（　　）\n\nA．$1:3$　　B．$1:\\pi$　　C．$1:4$　　D．$2:9$\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u16hw/p01.jpg)\n\n</details>",
+      "content": "如图，点 $C$ 为扇形 $OAB$ 的半径 $OB$ 上一点，将 $\\triangle OAC$ 沿 $AC$ 折叠，点 $O$ 恰好落在 $\\overset{\\frown}{AB}$ 上的点 $D$ 处，且 $\\overset{\\frown}{BD}:\\overset{\\frown}{AD}=1:3$（$\\overset{\\frown}{BD}$ 表示 $\\overset{\\frown}{BD}$ 的长），若将此扇形 $OAB$ 围成一个圆锥，则圆锥的底面半径与母线长的比为（　　）\n\nA．$1:3$　　B．$1:\\pi$　　C．$1:4$　　D．$2:9$\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u16hw/p01.jpg)\n\n</details>",
       "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
       "tags": [
         "圆锥的侧面积",
@@ -12130,7 +12130,7 @@
       "source": "九创数学第16课时 圆锥的侧面积家庭作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图 1，$O$ 为圆柱形木块底面的圆心，过底面的一条弦 $AD$，沿母线 $AB$ 剖开，得剖面矩形 $ABCD$，$AD＝24cm$，$AB＝25cm$．若 $\\overset{\\frown}{AmD}$ 的长为底面周长的 $\\dfrac{2}{3}$，如图 2 所示．\n（1）求 $\\odot O$ 的半径；\n（2）求这个圆柱形木块的侧面积．（结果可保留 $\\pi$ 和根号）\n\n<details><summary>查看原题页（第 2 页）</summary>\n\n![原题第2页](math9a/mat_09a_u16hw/p02.jpg)\n\n</details>",
+      "content": "如图 1，$O$ 为圆柱形木块底面的圆心，过底面的一条弦 $AD$，沿母线 $AB$ 剖开，得剖面矩形 $ABCD$，$AD=24cm$，$AB=25cm$．若 $\\overset{\\frown}{AmD}$ 的长为底面周长的 $\\dfrac{2}{3}$，如图 2 所示．\n（1）求 $\\odot O$ 的半径；\n（2）求这个圆柱形木块的侧面积．（结果可保留 $\\pi$ 和根号）\n\n<details><summary>查看原题页（第 2 页）</summary>\n\n![原题第2页](math9a/mat_09a_u16hw/p02.jpg)\n\n</details>",
       "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
       "tags": [
         "圆锥的侧面积",
@@ -12173,7 +12173,7 @@
       "source": "九创数学第17课时 圆（培优）家庭作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "阿基米德不仅是物理学家，还是伟大的数学家，阿基米德折弦定理就是圆中关于弦的一个定理，其条件大致如下：如图，$AB$，$BC$ 为 $\\odot O$ 的两条弦（$AB<BC$），点 $E$ 是 $\\overset{\\frown}{ABC}$ 的中点，过点 $E$ 作 $ED\\perp BC$ 于点 $D$，根据以上条件，下列说法错误的是（　　）\n\nA．$\\overset{\\frown}{AB}+\\overset{\\frown}{BE}＝\\overset{\\frown}{CE}$　　B．连接 $BE$、$CE$，则 $AB+BE＝CE$　　C．$CD＝BD+AB$　　D．作射线 $EO$ 交 $\\odot O$ 于点 $F$，则 $BF$ 平分 $\\angle ABC$\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u17hw/p01.jpg)\n\n</details>",
+      "content": "阿基米德不仅是物理学家，还是伟大的数学家，阿基米德折弦定理就是圆中关于弦的一个定理，其条件大致如下：如图，$AB$，$BC$ 为 $\\odot O$ 的两条弦（$AB<BC$），点 $E$ 是 $\\overset{\\frown}{ABC}$ 的中点，过点 $E$ 作 $ED\\perp BC$ 于点 $D$，根据以上条件，下列说法错误的是（　　）\n\nA．$\\overset{\\frown}{AB}+\\overset{\\frown}{BE}=\\overset{\\frown}{CE}$　　B．连接 $BE$、$CE$，则 $AB+BE=CE$　　C．$CD=BD+AB$　　D．作射线 $EO$ 交 $\\odot O$ 于点 $F$，则 $BF$ 平分 $\\angle ABC$\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u17hw/p01.jpg)\n\n</details>",
       "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
       "tags": [
         "圆中的最值",
@@ -12196,7 +12196,7 @@
       "source": "九创数学第17课时 圆（培优）家庭作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图，$\\odot O$ 是 $\\triangle HIJ$ 的外接圆，点 $M$ 是 $\\triangle HIJ$ 的内心，若 $\\angle H＝70^\\circ$，则 $\\angle IMJ$ 的度数为（　　）\n\nA．$140^\\circ$　　B．$125^\\circ$　　C．$150^\\circ$　　D．$135^\\circ$\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u17hw/p01.jpg)\n\n</details>",
+      "content": "如图，$\\odot O$ 是 $\\triangle HIJ$ 的外接圆，点 $M$ 是 $\\triangle HIJ$ 的内心，若 $\\angle H=70^\\circ$，则 $\\angle IMJ$ 的度数为（　　）\n\nA．$140^\\circ$　　B．$125^\\circ$　　C．$150^\\circ$　　D．$135^\\circ$\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u17hw/p01.jpg)\n\n</details>",
       "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
       "tags": [
         "圆中的最值",
@@ -12221,7 +12221,7 @@
       "source": "九创数学第17课时 圆（培优）家庭作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图，四边形 $ABCD$ 内接于 $\\odot O$，$AD$ 为 $\\odot O$ 的直径，点 $B$ 为 $\\overset{\\frown}{AC}$ 的中点，过点 $C$ 作 $CE\\parallel AB$ 交直径 $AD$ 于点 $E$．若 $\\angle CED＝75^\\circ$，则 $\\angle ABC$ 的度数为（　　）\n\nA．$120^\\circ$　　B．$130^\\circ$　　C．$140^\\circ$　　D．$150^\\circ$\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u17hw/p01.jpg)\n\n</details>",
+      "content": "如图，四边形 $ABCD$ 内接于 $\\odot O$，$AD$ 为 $\\odot O$ 的直径，点 $B$ 为 $\\overset{\\frown}{AC}$ 的中点，过点 $C$ 作 $CE\\parallel AB$ 交直径 $AD$ 于点 $E$．若 $\\angle CED=75^\\circ$，则 $\\angle ABC$ 的度数为（　　）\n\nA．$120^\\circ$　　B．$130^\\circ$　　C．$140^\\circ$　　D．$150^\\circ$\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u17hw/p01.jpg)\n\n</details>",
       "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
       "tags": [
         "圆中的最值",
@@ -12240,7 +12240,7 @@
       "source": "九创数学第17课时 圆（培优）家庭作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图，在半圆 $ACB$ 中，$AB＝6$，将半圆 $ACB$ 沿弦 $BC$ 所在的直线折叠，若 $\\overset{\\frown}{BC}$ 恰好过圆心 $O$，则 $BC$ 的长是（　　）\n\nA．$3\\sqrt{3}$　　B．$3\\sqrt{2}$　　C．$2\\pi$　　D．$2\\sqrt{3}$\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u17hw/p01.jpg)\n\n</details>",
+      "content": "如图，在半圆 $ACB$ 中，$AB=6$，将半圆 $ACB$ 沿弦 $BC$ 所在的直线折叠，若 $\\overset{\\frown}{BC}$ 恰好过圆心 $O$，则 $BC$ 的长是（　　）\n\nA．$3\\sqrt{3}$　　B．$3\\sqrt{2}$　　C．$2\\pi$　　D．$2\\sqrt{3}$\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u17hw/p01.jpg)\n\n</details>",
       "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
       "tags": [
         "圆中的最值",
@@ -12264,7 +12264,7 @@
       "source": "九创数学第17课时 圆（培优）家庭作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "在 $Rt\\triangle ABC$ 中，$\\angle C＝90^\\circ$，$AC＝3$，$AB＝5$，$\\odot O$ 是 $Rt\\triangle ABC$ 的内切圆，则 $\\odot O$ 的半径为（　　）\n\nA．1　　B．$\\sqrt{3}$　　C．2　　D．$2\\sqrt{3}$\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u17hw/p01.jpg)\n\n</details>",
+      "content": "在 $Rt\\triangle ABC$ 中，$\\angle C=90^\\circ$，$AC=3$，$AB=5$，$\\odot O$ 是 $Rt\\triangle ABC$ 的内切圆，则 $\\odot O$ 的半径为（　　）\n\nA．1　　B．$\\sqrt{3}$　　C．2　　D．$2\\sqrt{3}$\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u17hw/p01.jpg)\n\n</details>",
       "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
       "tags": [
         "圆中的最值",
@@ -12288,7 +12288,7 @@
       "source": "九创数学第17课时 圆（培优）家庭作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图，点 $O$ 为线段 $BC$ 的中点，点 $A$、$C$、$D$ 到点 $O$ 的距离相等，若 $\\angle ABC＝50^\\circ$，则 $\\angle ADC$ 的度数是______$^\\circ$．\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u17hw/p01.jpg)\n\n</details>",
+      "content": "如图，点 $O$ 为线段 $BC$ 的中点，点 $A$、$C$、$D$ 到点 $O$ 的距离相等，若 $\\angle ABC=50^\\circ$，则 $\\angle ADC$ 的度数是______$^\\circ$．\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u17hw/p01.jpg)\n\n</details>",
       "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
       "tags": [
         "圆中的最值",
@@ -12312,7 +12312,7 @@
       "source": "九创数学第17课时 圆（培优）家庭作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图，四边形 $ABCD$ 中，$DA＝DB＝DC$，$\\angle BDC＝72^\\circ$，则 $\\angle BAC$ 的度数为______．\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u17hw/p01.jpg)\n\n</details>",
+      "content": "如图，四边形 $ABCD$ 中，$DA=DB=DC$，$\\angle BDC=72^\\circ$，则 $\\angle BAC$ 的度数为______．\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u17hw/p01.jpg)\n\n</details>",
       "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
       "tags": [
         "圆中的最值",
@@ -12353,7 +12353,7 @@
       "source": "九创数学第17课时 圆（培优）家庭作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图，$\\angle B＝\\angle D＝90^\\circ$，$\\angle 1＝\\angle 2$，$AB$ 与 $CD$ 交于点 $O$，以 $O$ 为圆心，$OB$ 长为半径作圆．\n（1）证明：$AC$ 是 $\\odot O$ 的切线；\n（2）已知 $BC＝3$，$AB＝4$，求 $OC$ 的长．\n\n<details><summary>查看原题页（第 2 页）</summary>\n\n![原题第2页](math9a/mat_09a_u17hw/p02.jpg)\n\n</details>",
+      "content": "如图，$\\angle B=\\angle D=90^\\circ$，$\\angle 1=\\angle 2$，$AB$ 与 $CD$ 交于点 $O$，以 $O$ 为圆心，$OB$ 长为半径作圆．\n（1）证明：$AC$ 是 $\\odot O$ 的切线；\n（2）已知 $BC=3$，$AB=4$，求 $OC$ 的长．\n\n<details><summary>查看原题页（第 2 页）</summary>\n\n![原题第2页](math9a/mat_09a_u17hw/p02.jpg)\n\n</details>",
       "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
       "tags": [
         "圆中的最值",
@@ -12373,7 +12373,7 @@
       "source": "九创数学第17课时 圆（培优）家庭作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图，$\\odot O$ 是等腰 $Rt\\triangle ABC$ 的外接圆，$D$ 为弧 $AC$，$P$ 为 $\\triangle ABD$ 的内心，过 $P$ 作 $PE\\perp AB$，若 $CD＝2\\sqrt{2}$，则 $BE-AE$ 的值为（　　）\n\nA．4　　B．$4\\sqrt{2}$　　C．2　　D．$2\\sqrt{2}$\n\n<details><summary>查看原题页（第 2 页）</summary>\n\n![原题第2页](math9a/mat_09a_u17hw/p02.jpg)\n\n</details>",
+      "content": "如图，$\\odot O$ 是等腰 $Rt\\triangle ABC$ 的外接圆，$D$ 为弧 $AC$，$P$ 为 $\\triangle ABD$ 的内心，过 $P$ 作 $PE\\perp AB$，若 $CD=2\\sqrt{2}$，则 $BE-AE$ 的值为（　　）\n\nA．4　　B．$4\\sqrt{2}$　　C．2　　D．$2\\sqrt{2}$\n\n<details><summary>查看原题页（第 2 页）</summary>\n\n![原题第2页](math9a/mat_09a_u17hw/p02.jpg)\n\n</details>",
       "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
       "tags": [
         "圆中的最值",
@@ -12445,7 +12445,7 @@
       "source": "九创数学第17课时 圆（培优）家庭作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "在 $\\odot O$ 中，$AB$ 为直径，点 $C$ 为圆上一点，将劣弧沿弦 $AC$ 翻折交 $AB$ 于点 $D$，连接 $CD$．\n（1）如图 1，若点 $D$ 与圆心 $O$ 重合，$AC＝\\sqrt{3}$，求 $\\odot O$ 的半径 $r$；\n（2）如图 2，若点 $D$ 与圆心 $O$ 不重合，$\\angle BAC＝20^\\circ$，请求出 $\\angle DCA$ 的度数．\n（3）如图 2，如果 $AD＝6$，$DB＝2$，求 $AC$ 的长．\n\n<details><summary>查看原题页（第 2 页）</summary>\n\n![原题第2页](math9a/mat_09a_u17hw/p02.jpg)\n\n</details>",
+      "content": "在 $\\odot O$ 中，$AB$ 为直径，点 $C$ 为圆上一点，将劣弧沿弦 $AC$ 翻折交 $AB$ 于点 $D$，连接 $CD$．\n（1）如图 1，若点 $D$ 与圆心 $O$ 重合，$AC=\\sqrt{3}$，求 $\\odot O$ 的半径 $r$；\n（2）如图 2，若点 $D$ 与圆心 $O$ 不重合，$\\angle BAC=20^\\circ$，请求出 $\\angle DCA$ 的度数．\n（3）如图 2，如果 $AD=6$，$DB=2$，求 $AC$ 的长．\n\n<details><summary>查看原题页（第 2 页）</summary>\n\n![原题第2页](math9a/mat_09a_u17hw/p02.jpg)\n\n</details>",
       "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
       "tags": [
         "圆中的最值",
@@ -12465,7 +12465,7 @@
       "source": "九创数学第18课时 圆中的最值家庭作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图，在足球比赛中，运动员甲从本方后场 $D$ 处沿着垂直于对方球门线 $PQ$ 的方向带球前进，$DC\\perp PQ$，垂足为 $C$，若 $PQ＝8$ 米，$PC＝2$ 米，若仅从射门角度大小考虑（射门角度越大越容易进球），则甲位于最佳射门位置时离点 $C$ 的距离为（　　）\n\nA．4 米　　B．$2\\sqrt{5}$ 米　　C．$2\\sqrt{6}$ 米　　D．5 米\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u18hw/p01.jpg)\n\n</details>",
+      "content": "如图，在足球比赛中，运动员甲从本方后场 $D$ 处沿着垂直于对方球门线 $PQ$ 的方向带球前进，$DC\\perp PQ$，垂足为 $C$，若 $PQ=8$ 米，$PC=2$ 米，若仅从射门角度大小考虑（射门角度越大越容易进球），则甲位于最佳射门位置时离点 $C$ 的距离为（　　）\n\nA．4 米　　B．$2\\sqrt{5}$ 米　　C．$2\\sqrt{6}$ 米　　D．5 米\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u18hw/p01.jpg)\n\n</details>",
       "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
       "tags": [
         "圆中的最值",
@@ -12489,7 +12489,7 @@
       "source": "九创数学第18课时 圆中的最值家庭作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图，矩形 $ABCD$ 中，$AB＝2$，$BC＝3$，以 $A$ 为圆心，1 为半径作 $\\odot A$．若动点 $E$ 在 $\\odot A$ 上，动点 $P$ 在 $BC$ 上，则 $PE+PD$ 的最小值是（　　）\n\nA．4　　B．5　　C．6　　D．7\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u18hw/p01.jpg)\n\n</details>",
+      "content": "如图，矩形 $ABCD$ 中，$AB=2$，$BC=3$，以 $A$ 为圆心，1 为半径作 $\\odot A$．若动点 $E$ 在 $\\odot A$ 上，动点 $P$ 在 $BC$ 上，则 $PE+PD$ 的最小值是（　　）\n\nA．4　　B．5　　C．6　　D．7\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u18hw/p01.jpg)\n\n</details>",
       "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
       "tags": [
         "圆中的最值",
@@ -12514,7 +12514,7 @@
       "source": "九创数学第18课时 圆中的最值家庭作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图，在 $Rt\\triangle ABC$ 中，$\\angle ACB＝90^\\circ$，$AC＝5$，$BC＝12$，$D$ 是以点 $A$ 为圆心，3 为半径的圆上一点，连接 $BD$，$M$ 是 $BD$ 的中点，则线段 $CM$ 长度的最小值为（　　）\n\nA．3　　B．4　　C．5　　D．6\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u18hw/p01.jpg)\n\n</details>",
+      "content": "如图，在 $Rt\\triangle ABC$ 中，$\\angle ACB=90^\\circ$，$AC=5$，$BC=12$，$D$ 是以点 $A$ 为圆心，3 为半径的圆上一点，连接 $BD$，$M$ 是 $BD$ 的中点，则线段 $CM$ 长度的最小值为（　　）\n\nA．3　　B．4　　C．5　　D．6\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u18hw/p01.jpg)\n\n</details>",
       "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
       "tags": [
         "圆中的最值",
@@ -12538,7 +12538,7 @@
       "source": "九创数学第18课时 圆中的最值家庭作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "在平面直角坐标系中，已知点 $A(2-m,0)$、$B(2+m,0)$、$D(2,0)$，点 $C$ 在以 $E(10,6)$ 为圆心，2 为半径的 $\\odot E$ 上运动，且始终满足 $\\angle ACB＝90^\\circ$，则 $m$ 的取值范围是______．\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u18hw/p01.jpg)\n\n</details>",
+      "content": "在平面直角坐标系中，已知点 $A(2-m,0)$、$B(2+m,0)$、$D(2,0)$，点 $C$ 在以 $E(10,6)$ 为圆心，2 为半径的 $\\odot E$ 上运动，且始终满足 $\\angle ACB=90^\\circ$，则 $m$ 的取值范围是______．\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u18hw/p01.jpg)\n\n</details>",
       "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
       "tags": [
         "圆中的最值",
@@ -12611,7 +12611,7 @@
       "source": "九创数学第18课时 圆中的最值家庭作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图，$C$、$D$ 是以 $AB$ 为直径的圆 $O$ 上的两个动点（点 $C$、$D$ 不与 $A$、$B$ 重合），在运动过程中弦 $CD$ 始终保持不变，$M$ 是弦 $CD$ 的中点，过点 $C$ 作 $CP\\perp AB$ 于点 $P$，若 $CD＝3$，$AB＝7$，则 $PM$ 最大值是______．\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u18hw/p01.jpg)\n\n</details>",
+      "content": "如图，$C$、$D$ 是以 $AB$ 为直径的圆 $O$ 上的两个动点（点 $C$、$D$ 不与 $A$、$B$ 重合），在运动过程中弦 $CD$ 始终保持不变，$M$ 是弦 $CD$ 的中点，过点 $C$ 作 $CP\\perp AB$ 于点 $P$，若 $CD=3$，$AB=7$，则 $PM$ 最大值是______．\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u18hw/p01.jpg)\n\n</details>",
       "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
       "tags": [
         "圆中的最值",
@@ -12636,7 +12636,7 @@
       "source": "九创数学第18课时 圆中的最值家庭作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "在平面直角坐标系中，以点 $A(3,0)$ 为圆心，$\\sqrt{13}$ 为半径作 $\\odot A$．直线 $y＝kx-3k+2$ 与 $\\odot A$ 交于 $B$、$C$ 两点，则 $BC$ 的最小值为______．\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u18hw/p01.jpg)\n\n</details>",
+      "content": "在平面直角坐标系中，以点 $A(3,0)$ 为圆心，$\\sqrt{13}$ 为半径作 $\\odot A$．直线 $y=kx-3k+2$ 与 $\\odot A$ 交于 $B$、$C$ 两点，则 $BC$ 的最小值为______．\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u18hw/p01.jpg)\n\n</details>",
       "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
       "tags": [
         "圆中的最值",
@@ -12657,7 +12657,7 @@
       "source": "九创数学第18课时 圆中的最值家庭作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图，在矩形 $ABCD$ 中，$AB＝4$，$BC＝10$，$P$ 是线段 $BC$ 上一动点，$M$ 是线段 $AP$ 上一点，且 $\\angle ADM＝\\angle BAP$，连接 $BM$，则线段 $BM$ 长的最小值为______．\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u18hw/p01.jpg)\n\n</details>",
+      "content": "如图，在矩形 $ABCD$ 中，$AB=4$，$BC=10$，$P$ 是线段 $BC$ 上一动点，$M$ 是线段 $AP$ 上一点，且 $\\angle ADM=\\angle BAP$，连接 $BM$，则线段 $BM$ 长的最小值为______．\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u18hw/p01.jpg)\n\n</details>",
       "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
       "tags": [
         "圆中的最值",
@@ -12678,7 +12678,7 @@
       "source": "九创数学第18课时 圆中的最值家庭作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图 1，在足球比赛场上，甲、乙两名队员互相配合向对方球门 $MN$ 进攻，当甲带球冲到 $B$ 点时，乙已跟随冲到 $A$ 点，假设球员对球门的视角越大，足球越容易被踢进，其中点 $C$ 为 $MA$ 与 $\\odot O$ 的交点，连接 $NC$．\n（1）仅从球员对球门的视角大小考虑，甲（视角 $\\angle MBN$）是自己射门好，还是迅速将球回传给乙（视角 $\\angle MAN$），让乙射门好？说明理由；\n（2）如图 2，墙壁上一副展品距地面最高处为点 $M$、最低处为点 $N$，人观看展品时眼睛可以在水平线 $AB$ 上移动．当过 $M$，$N$，$A$ 三点的圆与水平线 $AB$ 相切于点 $A$ 时，视角 $\\angle MAN$ 最大．当 $\\angle MAN$ 最大为 $30^\\circ$ 时，此时恰好 $\\angle AMN＝30^\\circ$，若此时观察者与墙的水平距离是 $\\sqrt{3}m$，求展品的竖直高度 $MN$ 的长．\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u18hw/p01.jpg)\n\n</details>",
+      "content": "如图 1，在足球比赛场上，甲、乙两名队员互相配合向对方球门 $MN$ 进攻，当甲带球冲到 $B$ 点时，乙已跟随冲到 $A$ 点，假设球员对球门的视角越大，足球越容易被踢进，其中点 $C$ 为 $MA$ 与 $\\odot O$ 的交点，连接 $NC$．\n（1）仅从球员对球门的视角大小考虑，甲（视角 $\\angle MBN$）是自己射门好，还是迅速将球回传给乙（视角 $\\angle MAN$），让乙射门好？说明理由；\n（2）如图 2，墙壁上一副展品距地面最高处为点 $M$、最低处为点 $N$，人观看展品时眼睛可以在水平线 $AB$ 上移动．当过 $M$，$N$，$A$ 三点的圆与水平线 $AB$ 相切于点 $A$ 时，视角 $\\angle MAN$ 最大．当 $\\angle MAN$ 最大为 $30^\\circ$ 时，此时恰好 $\\angle AMN=30^\\circ$，若此时观察者与墙的水平距离是 $\\sqrt{3}m$，求展品的竖直高度 $MN$ 的长．\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u18hw/p01.jpg)\n\n</details>",
       "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
       "tags": [
         "圆中的最值",
@@ -12699,7 +12699,7 @@
       "source": "九创数学第18课时 圆中的最值家庭作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图，在 $Rt\\triangle ABC$ 中，$\\angle ACB＝90^\\circ$，$AC＝3$，$BC＝4$，平面上有一点 $P$，$AP＝1$，连接 $AP$，$BP$，取 $BP$ 的中点 $G$．连接 $CG$，在 $AP$ 绕点 $A$ 的旋转过程中，则 $CG$ 的最大值是（　　）\n\nA．3　　B．4　　C．$3\\sqrt{2}$　　D．5\n\n<details><summary>查看原题页（第 2 页）</summary>\n\n![原题第2页](math9a/mat_09a_u18hw/p02.jpg)\n\n</details>",
+      "content": "如图，在 $Rt\\triangle ABC$ 中，$\\angle ACB=90^\\circ$，$AC=3$，$BC=4$，平面上有一点 $P$，$AP=1$，连接 $AP$，$BP$，取 $BP$ 的中点 $G$．连接 $CG$，在 $AP$ 绕点 $A$ 的旋转过程中，则 $CG$ 的最大值是（　　）\n\nA．3　　B．4　　C．$3\\sqrt{2}$　　D．5\n\n<details><summary>查看原题页（第 2 页）</summary>\n\n![原题第2页](math9a/mat_09a_u18hw/p02.jpg)\n\n</details>",
       "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
       "tags": [
         "圆中的最值",
@@ -12724,7 +12724,7 @@
       "source": "九创数学第18课时 圆中的最值家庭作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图，在四边形 $ABCD$ 中，$\\angle ABC＝\\angle ADC＝90^\\circ$，对角线 $AC$ 和 $BD$ 交于点 $E$，若 $AE＝4$，$CE＝2$，则 $BD$ 长的最小值为（　　）\n\nA．6　　B．$4\\sqrt{2}$　　C．4　　D．$2\\sqrt{2}$\n\n<details><summary>查看原题页（第 2 页）</summary>\n\n![原题第2页](math9a/mat_09a_u18hw/p02.jpg)\n\n</details>",
+      "content": "如图，在四边形 $ABCD$ 中，$\\angle ABC=\\angle ADC=90^\\circ$，对角线 $AC$ 和 $BD$ 交于点 $E$，若 $AE=4$，$CE=2$，则 $BD$ 长的最小值为（　　）\n\nA．6　　B．$4\\sqrt{2}$　　C．4　　D．$2\\sqrt{2}$\n\n<details><summary>查看原题页（第 2 页）</summary>\n\n![原题第2页](math9a/mat_09a_u18hw/p02.jpg)\n\n</details>",
       "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
       "tags": [
         "圆中的最值",
@@ -12748,7 +12748,7 @@
       "source": "九创数学第18课时 圆中的最值家庭作业",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图，在 $Rt\\triangle ABC$ 中，$\\angle ABC＝90^\\circ$，$D$ 是边 $BC$ 的中点，以 $D$ 为圆心，$BD$ 长为半径作 $\\odot D$，$E$ 是 $\\odot D$ 上一点，若 $AB＝12$，$BC＝10$，则 $AE$ 的最小值为______，最大值为______．\n\n<details><summary>查看原题页（第 2 页）</summary>\n\n![原题第2页](math9a/mat_09a_u18hw/p02.jpg)\n\n</details>",
+      "content": "如图，在 $Rt\\triangle ABC$ 中，$\\angle ABC=90^\\circ$，$D$ 是边 $BC$ 的中点，以 $D$ 为圆心，$BD$ 长为半径作 $\\odot D$，$E$ 是 $\\odot D$ 上一点，若 $AB=12$，$BC=10$，则 $AE$ 的最小值为______，最大值为______．\n\n<details><summary>查看原题页（第 2 页）</summary>\n\n![原题第2页](math9a/mat_09a_u18hw/p02.jpg)\n\n</details>",
       "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
       "tags": [
         "圆中的最值",
@@ -12816,7 +12816,7 @@
       "source": "九创数学限时作业3",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图，$BC$ 是 $\\odot O$ 的直径，$A$，$D$ 是 $\\odot O$ 上的两点，连接 $AB$，$AD$，$BD$，若 $\\angle ADB＝70^\\circ$，则 $\\angle ABC$ 的度数是（　　）\n\nA．$20^\\circ$　　B．$30^\\circ$　　C．$40^\\circ$　　D．$50^\\circ$\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_ut03/p01.jpg)\n\n</details>",
+      "content": "如图，$BC$ 是 $\\odot O$ 的直径，$A$，$D$ 是 $\\odot O$ 上的两点，连接 $AB$，$AD$，$BD$，若 $\\angle ADB=70^\\circ$，则 $\\angle ABC$ 的度数是（　　）\n\nA．$20^\\circ$　　B．$30^\\circ$　　C．$40^\\circ$　　D．$50^\\circ$\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_ut03/p01.jpg)\n\n</details>",
       "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
       "tags": [
         "综合复习",
@@ -12839,7 +12839,7 @@
       "source": "九创数学限时作业3",
       "difficulty": "未评级",
       "link": "",
-      "content": "在 $Rt\\triangle ABC$ 中，$\\angle C＝90^\\circ$，$AC＝5cm$，$BC＝12cm$，则它的外心与顶点的距离为（　　）．\n\nA．$6cm$　　B．$13cm$　　C．$7cm$　　D．$6.5cm$\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_ut03/p01.jpg)\n\n</details>",
+      "content": "在 $Rt\\triangle ABC$ 中，$\\angle C=90^\\circ$，$AC=5cm$，$BC=12cm$，则它的外心与顶点的距离为（　　）．\n\nA．$6cm$　　B．$13cm$　　C．$7cm$　　D．$6.5cm$\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_ut03/p01.jpg)\n\n</details>",
       "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
       "tags": [
         "综合复习",
@@ -12864,7 +12864,7 @@
       "source": "九创数学限时作业3",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图，$O$ 是 $AB$ 的中点，点 $B$，$C$，$D$ 到点 $O$ 的距离相等，连接 $AC$，$BD$．下列结论不一定成立的是（　　）\n\nA．$\\angle 1＝\\angle 2$　　B．$\\angle 3＝\\angle 4$　　C．$\\angle ABC+\\angle ADC＝180^\\circ$　　D．$AC$ 平分 $\\angle BAD$\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_ut03/p01.jpg)\n\n</details>",
+      "content": "如图，$O$ 是 $AB$ 的中点，点 $B$，$C$，$D$ 到点 $O$ 的距离相等，连接 $AC$，$BD$．下列结论不一定成立的是（　　）\n\nA．$\\angle 1=\\angle 2$　　B．$\\angle 3=\\angle 4$　　C．$\\angle ABC+\\angle ADC=180^\\circ$　　D．$AC$ 平分 $\\angle BAD$\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_ut03/p01.jpg)\n\n</details>",
       "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
       "tags": [
         "综合复习",
@@ -12887,7 +12887,7 @@
       "source": "九创数学限时作业3",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图，$AB$ 是 $\\odot O$ 的直径，$BC$ 是 $\\odot O$ 的弦，先将 $\\overset{\\frown}{BC}$ 沿 $BC$ 翻折交 $AB$ 于点 $D$，再将 $\\overset{\\frown}{BD}$ 沿 $AB$ 翻折交 $BC$ 于点 $E$．若 $\\overset{\\frown}{BE}＝\\overset{\\frown}{DE}$，则 $\\angle BCD$ 的度数是（　　）\n\nA．$22.5^\\circ$　　B．$30^\\circ$　　C．$45^\\circ$　　D．$60^\\circ$\n\n<details><summary>查看原题页（第 2 页）</summary>\n\n![原题第2页](math9a/mat_09a_ut03/p02.jpg)\n\n</details>",
+      "content": "如图，$AB$ 是 $\\odot O$ 的直径，$BC$ 是 $\\odot O$ 的弦，先将 $\\overset{\\frown}{BC}$ 沿 $BC$ 翻折交 $AB$ 于点 $D$，再将 $\\overset{\\frown}{BD}$ 沿 $AB$ 翻折交 $BC$ 于点 $E$．若 $\\overset{\\frown}{BE}=\\overset{\\frown}{DE}$，则 $\\angle BCD$ 的度数是（　　）\n\nA．$22.5^\\circ$　　B．$30^\\circ$　　C．$45^\\circ$　　D．$60^\\circ$\n\n<details><summary>查看原题页（第 2 页）</summary>\n\n![原题第2页](math9a/mat_09a_ut03/p02.jpg)\n\n</details>",
       "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
       "tags": [
         "综合复习",
@@ -12911,7 +12911,7 @@
       "source": "九创数学限时作业5",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图 $AB$ 与 $CD$ 交于点 $O$，且 $AC\\parallel BD$，若 $\\dfrac{OA+OC+AC}{OB+OD+BD}＝\\dfrac{1}{2}$，则下列说法不正确的是（　　）\n\nA．$OA:OB＝1:2$　　B．$\\triangle AOC\\backsim\\triangle BOD$　　C．$OD＝\\dfrac{2}{3}CD$　　D．$S_{\\triangle AOC}:S_{\\triangle BOD}＝1:2$\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_ut05/p01.jpg)\n\n</details>",
+      "content": "如图 $AB$ 与 $CD$ 交于点 $O$，且 $AC\\parallel BD$，若 $\\dfrac{OA+OC+AC}{OB+OD+BD}=\\dfrac{1}{2}$，则下列说法不正确的是（　　）\n\nA．$OA:OB=1:2$　　B．$\\triangle AOC\\backsim\\triangle BOD$　　C．$OD=\\dfrac{2}{3}CD$　　D．$S_{\\triangle AOC}:S_{\\triangle BOD}=1:2$\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_ut05/p01.jpg)\n\n</details>",
       "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
       "tags": [
         "综合复习",
@@ -12958,7 +12958,7 @@
       "source": "九创数学限时作业5",
       "difficulty": "未评级",
       "link": "",
-      "content": "反比例函数 $y＝\\dfrac{2}{x}$ 的图像与正比例函数 $y＝2x$ 的图像的一个交点为 $(1,2)$，则另一个交点是（　　）\n\nA．$(-1,-2)$　　B．$(-2,-1)$　　C．$(-1,2)$　　D．$(2,1)$\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_ut05/p01.jpg)\n\n</details>",
+      "content": "反比例函数 $y=\\dfrac{2}{x}$ 的图像与正比例函数 $y=2x$ 的图像的一个交点为 $(1,2)$，则另一个交点是（　　）\n\nA．$(-1,-2)$　　B．$(-2,-1)$　　C．$(-1,2)$　　D．$(2,1)$\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_ut05/p01.jpg)\n\n</details>",
       "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
       "tags": [
         "反比例函数",
@@ -12979,7 +12979,7 @@
       "source": "九创数学限时作业5",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图，$\\angle DCE$ 是 $\\odot O$ 内接四边形 $ABCD$ 的一个外角，若 $\\angle DCE＝82^\\circ$，那么 $\\angle BOD$ 的度数为（　　）\n\nA．$160^\\circ$　　B．$162^\\circ$　　C．$164^\\circ$　　D．$170^\\circ$\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_ut05/p01.jpg)\n\n</details>",
+      "content": "如图，$\\angle DCE$ 是 $\\odot O$ 内接四边形 $ABCD$ 的一个外角，若 $\\angle DCE=82^\\circ$，那么 $\\angle BOD$ 的度数为（　　）\n\nA．$160^\\circ$　　B．$162^\\circ$　　C．$164^\\circ$　　D．$170^\\circ$\n\n<details><summary>查看原题页（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_ut05/p01.jpg)\n\n</details>",
       "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
       "tags": [
         "综合复习",
@@ -13003,7 +13003,7 @@
       "source": "九创数学限时作业5",
       "difficulty": "未评级",
       "link": "",
-      "content": "在同一坐标系中，函数 $y＝\\dfrac{k}{x}$ 和 $y＝kx+3$（$k\\neq 0$）的图像大致是（　　）\n\n<details><summary>查看原题页（第 2 页）</summary>\n\n![原题第2页](math9a/mat_09a_ut05/p02.jpg)\n\n</details>",
+      "content": "在同一坐标系中，函数 $y=\\dfrac{k}{x}$ 和 $y=kx+3$（$k\\neq 0$）的图像大致是（　　）\n\n<details><summary>查看原题页（第 2 页）</summary>\n\n![原题第2页](math9a/mat_09a_ut05/p02.jpg)\n\n</details>",
       "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
       "tags": [
         "综合复习",
@@ -13026,7 +13026,7 @@
       "source": "九创数学限时作业5",
       "difficulty": "未评级",
       "link": "",
-      "content": "已知 $P(x_1,-2)$，$Q(x_2,2)$，$R(x_3,3)$ 三点都在反比例函数 $y＝\\dfrac{a^2+1}{x}$ 的图像上，则下列关系正确的是（　　）\n\nA．$x_1<x_3<x_2$　　B．$x_1<x_2<x_3$　　C．$x_3<x_2<x_1$　　D．$x_2<x_3<x_1$\n\n<details><summary>查看原题页（第 2 页）</summary>\n\n![原题第2页](math9a/mat_09a_ut05/p02.jpg)\n\n</details>",
+      "content": "已知 $P(x_1,-2)$，$Q(x_2,2)$，$R(x_3,3)$ 三点都在反比例函数 $y=\\dfrac{a^2+1}{x}$ 的图像上，则下列关系正确的是（　　）\n\nA．$x_1<x_3<x_2$　　B．$x_1<x_2<x_3$　　C．$x_3<x_2<x_1$　　D．$x_2<x_3<x_1$\n\n<details><summary>查看原题页（第 2 页）</summary>\n\n![原题第2页](math9a/mat_09a_ut05/p02.jpg)\n\n</details>",
       "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
       "tags": [
         "反比例函数",
@@ -13050,7 +13050,7 @@
       "source": "九创数学限时作业5",
       "difficulty": "未评级",
       "link": "",
-      "content": "在边长为 4 的正方形 $ABCD$ 中，$E$ 为 $AD$ 边上一点，$CO\\perp BE$ 交 $AB$ 于 $F$，已知 $\\tan\\angle EOD＝\\dfrac{3}{4}$，则 $AE$ 的长为（　　）\n\nA．1　　B．2　　C．3　　D．4\n\n<details><summary>查看原题页（第 2 页）</summary>\n\n![原题第2页](math9a/mat_09a_ut05/p02.jpg)\n\n</details>",
+      "content": "在边长为 4 的正方形 $ABCD$ 中，$E$ 为 $AD$ 边上一点，$CO\\perp BE$ 交 $AB$ 于 $F$，已知 $\\tan\\angle EOD=\\dfrac{3}{4}$，则 $AE$ 的长为（　　）\n\nA．1　　B．2　　C．3　　D．4\n\n<details><summary>查看原题页（第 2 页）</summary>\n\n![原题第2页](math9a/mat_09a_ut05/p02.jpg)\n\n</details>",
       "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
       "tags": [
         "综合复习",
@@ -13098,7 +13098,7 @@
       "source": "九创数学限时作业5",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图，矩形 $ABCD$ 中，$AB＝\\sqrt{3}$，$BC＝1$，动点 $E$，$F$ 分别从点 $A$，$C$ 同时出发，以每秒 1 个单位长度的速度沿 $AB$，$CD$ 向终点 $B$，$D$ 运动，过点 $E$，$F$ 作直线 $l$，过点 $A$ 作直线 $l$ 的垂线，垂足为 $G$，则 $AG$ 的最大值为（　　）\n\nA．$\\sqrt{3}$　　B．$\\dfrac{\\sqrt{3}}{2}$　　C．2　　D．1\n\n<details><summary>查看原题页（第 4 页）</summary>\n\n![原题第4页](math9a/mat_09a_ut05/p04.jpg)\n\n</details>",
+      "content": "如图，矩形 $ABCD$ 中，$AB=\\sqrt{3}$，$BC=1$，动点 $E$，$F$ 分别从点 $A$，$C$ 同时出发，以每秒 1 个单位长度的速度沿 $AB$，$CD$ 向终点 $B$，$D$ 运动，过点 $E$，$F$ 作直线 $l$，过点 $A$ 作直线 $l$ 的垂线，垂足为 $G$，则 $AG$ 的最大值为（　　）\n\nA．$\\sqrt{3}$　　B．$\\dfrac{\\sqrt{3}}{2}$　　C．2　　D．1\n\n<details><summary>查看原题页（第 4 页）</summary>\n\n![原题第4页](math9a/mat_09a_ut05/p04.jpg)\n\n</details>",
       "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
       "tags": [
         "综合复习",

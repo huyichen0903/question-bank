@@ -278,6 +278,16 @@ kbd { font-size: 10px; border: 1px solid #d2dde5; border-bottom-width: 2px; bord
 .selected-chip-tag { border-color: #b6dcf5; background: #f2faff; }
 .or-hint { color: #9aa7ae; font-size: 12px; }
 
+/* ---------- 题单搜索 ---------- */
+.list-search-line { margin-top: 10px; padding-top: 10px; border-top: 1px dashed rgba(120, 150, 140, 0.25); }
+.list-search-line .search-wrap { max-width: 420px; }
+.list-search-line .result-text { margin-left: auto; }
+.list-problem-search {
+  display: flex; align-items: center; gap: 12px; flex-wrap: wrap;
+  padding: 14px 16px; border-bottom: 1px solid var(--line); background: #fbfcfd;
+}
+.list-problem-search .search-wrap { flex: 1; max-width: 420px; min-width: 200px; }
+
 /* ---------- 选择标签弹窗（洛谷风格） ---------- */
 #tagPickerRoot:empty { display: none; }
 .tag-picker-mask { position: fixed; inset: 0; background: rgba(24, 40, 55, .42); z-index: 60; }

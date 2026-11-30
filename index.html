@@ -188,6 +188,17 @@
     <main id="listView" class="view hidden">
       <section class="filter-panel">
         <div class="plaza-cards" id="listCategoryCards"></div>
+        <div class="filter-line list-search-line">
+          <span class="filter-label">搜索题单</span>
+          <div class="search-wrap">
+            <input id="listSearch" class="control text-control" placeholder="题单名称、编号、作者、简介或内含题目">
+            <span class="search-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg>
+            </span>
+          </div>
+          <span class="result-text">共 <b id="listCount">0</b> 个题单</span>
+          <button id="btnClearListSearch" class="link-btn hidden">清除</button>
+        </div>
       </section>
       <section class="card list-plaza-body">
         <div class="list-tabs" id="listTabs"></div>

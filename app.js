@@ -39,7 +39,7 @@
     sort: 'updatedAt', sortDir: 'desc',
     selectedId: null, detailTab: 'statement', editor: null,
     lists: [], contests: [],
-    listId: null, listTab: 'intro', listCategory: '全部',
+    listId: null, listTab: 'intro', listCategory: '全部', listKeyword: '', listProblemKeyword: '',
     contestId: null, contestTab: 'desc',
     contestFilter: { category: '全部', series: '全部', keyword: '' },
     contestMode: null, listContext: null, problemFrom: 'bank'
@@ -832,13 +832,69 @@
   }
 
   /* ---------------- markdown rendering ---------------- */
+  /* 数学段先摘成占位符，交给 KaTeX 单独渲染：
+     否则 markdown 会把下标 _ 、绝对值 | 、幂 * 当成强调/表格/斜体语法，
+     例如 `$PM_{2.5}$` 里的 _ 会和空格线 `______` 配对，把整段 $ 拆散。 */
+  var MATH_TOKEN = '@@MATH';
+  var MATH_RE = /\$\$[\s\S]+?\$\$|\$[^$\n]+?\$/g;
+
+  function renderMathSpan(raw) {
+    var display = raw.slice(0, 2) === '$$';
+    var tex = display ? raw.slice(2, -2) : raw.slice(1, -1);
+    var holder = document.createElement('span');
+    holder.className = display ? 'math-display' : 'math-inline';
+    try {
+      holder.innerHTML = window.katex.renderToString(tex, {
+        displayMode: display, throwOnError: false, strict: 'ignore', errorColor: '#c0392b'
+      });
+    } catch (e) {
+      holder.textContent = raw;
+    }
+    return holder;
+  }
+
+  /* 把占位符还原成公式节点（在文本节点里替换，不碰属性） */
+  function restoreMath(box, maths) {
+    var walker = document.createTreeWalker(box, NodeFilter.SHOW_TEXT, null);
+    var nodes = [];
+    while (walker.nextNode()) nodes.push(walker.currentNode);
+    nodes.forEach(function (node) {
+      var text = node.nodeValue;
+      if (!text || text.indexOf(MATH_TOKEN) < 0) return;
+      var frag = document.createDocumentFragment();
+      var re = new RegExp(MATH_TOKEN + '(\\d+)' + MATH_TOKEN, 'g');
+      var last = 0, m;
+      while ((m = re.exec(text))) {
+        if (m.index > last) frag.appendChild(document.createTextNode(text.slice(last, m.index)));
+        var raw = maths[Number(m[1])];
+        frag.appendChild(raw ? renderMathSpan(raw) : document.createTextNode(m[0]));
+        last = re.lastIndex;
+      }
+      if (last < text.length) frag.appendChild(document.createTextNode(text.slice(last)));
+      node.parentNode.replaceChild(frag, node);
+    });
+  }
+
   function renderMarkdown(md, images) {
     var prepared = String(md || '').replace(/\]\(img:([^)\s]+)\)/g, '](#img-$1)');
+
+    var maths = [];
+    prepared = prepared.replace(MATH_RE, function (m) {
+      maths.push(m);
+      return MATH_TOKEN + (maths.length - 1) + MATH_TOKEN;
+    });
+    /* 空格的横线（______）在 markdown 里是加粗/斜体标记，必须转义 */
+    prepared = prepared.replace(/_{2,}/g, function (m) {
+      return m.replace(/_/g, '\\_');
+    });
+
     var html = marked.parse(prepared);
     html = DOMPurify.sanitize(html);
     var box = document.createElement('div');
     box.className = 'md-body';
     box.innerHTML = html;
+
+    restoreMath(box, maths);
 
     if (window.hljs) {
       $$('pre code', box).forEach(function (block) {
@@ -868,18 +924,6 @@
       }
     });
     $$('a', box).forEach(function (a) { a.target = '_blank'; a.rel = 'noopener noreferrer'; });
-    try {
-      renderMathInElement(box, {
-        delimiters: [
-          { left: '$$', right: '$$', display: true },
-          { left: '$', right: '$', display: false },
-          { left: '\\[', right: '\\]', display: true },
-          { left: '\\(', right: '\\)', display: false }
-        ],
-        throwOnError: false,
-        errorColor: '#c0392b'
-      });
-    } catch (e) { /* KaTeX 渲染失败时保留原文 */ }
     return box;
   }
 
@@ -1446,6 +1490,17 @@
       'stroke-linecap="round" transform="rotate(-90 22 22)"/>' +
       '<text x="22" y="26" text-anchor="middle" font-size="10" fill="#4a6577">' + pct + '%</text></svg>';
   }
+  /* 题单搜索：名称 / 编号 / 作者 / 简介 / 内含题目（题号、标题、标签） */
+  function listHaystack(l) {
+    var parts = [l.code, l.title, l.author, l.category, l.type, l.description || ''];
+    (l.codes || []).forEach(function (code) {
+      parts.push(code);
+      var q = findQuestionByCode(code);
+      if (q) parts.push(q.title, (q.tags || []).join(' '));
+    });
+    return parts.join(' ').toLowerCase();
+  }
+
   function renderListPlaza() {
     var cats = [
       ['入门基础', '从零开始，按部就班', 'blue'],
@@ -1462,9 +1517,17 @@
       return '<button class="list-tab' + (state.listCategory === t ? ' active' : '') +
         '" data-list-tab="' + esc(t) + '">' + esc(t) + '</button>';
     }).join('') + '<button class="btn primary small" id="btnNewList">＋ 新建题单</button>';
+
+    var kw = state.listKeyword.trim().toLowerCase();
     var lists = state.lists.filter(function (l) {
       return state.listCategory === '全部' || l.category === state.listCategory;
     });
+    if (kw) lists = lists.filter(function (l) { return listHaystack(l).indexOf(kw) >= 0; });
+
+    $('#listCount').textContent = lists.length;
+    var clearBtn = $('#btnClearListSearch');
+    if (clearBtn) clearBtn.classList.toggle('hidden', !kw);
+
     $('#listCards').innerHTML = lists.length ? lists.map(function (l) {
       var p = listProgress(l);
       return '<button class="list-card" data-open-list="' + esc(l.id) + '">' +
@@ -1473,7 +1536,46 @@
         '<div class="list-card-foot"><span>👤 ' + esc(l.author) + '</span><span>♡ ' + l.favorites.toLocaleString() + '</span></div>' +
         '<div class="list-card-ring">' + progressRing(p.pct) + '<span>' + p.done + '/' + p.total + ' 已通过</span></div>' +
         '</button>';
-    }).join('') : '<div class="empty-note">这个分类下还没有题单，点「新建题单」创建一个。</div>';
+    }).join('')
+      : '<div class="empty-note">' + (kw
+        ? '没有匹配「' + esc(state.listKeyword.trim()) + '」的题单，换个关键词试试。'
+        : '这个分类下还没有题单，点「新建题单」创建一个。') + '</div>';
+  }
+
+  /* 题单内题目行（可被搜索过滤） */
+  function listProblemRowHtml(code) {
+    var q = findQuestionByCode(code);
+    var mark = q && q.status === 'passed' ? '<span class="mark-pass">✓</span>'
+      : (q && q.status === 'failed' ? '<span class="mark-fail">✗</span>' : '<span class="mark-none">—</span>');
+    var tags = q ? (q.tags || []).map(function (t) {
+      return '<button class="problem-tag detail-tag" data-tag="' + esc(t) + '">' + esc(t) + '</button>';
+    }).join('') : '';
+    var pct = q && q.status === 'passed' ? 100 : 0;
+    return '<tr><td class="td-center">' + mark + '</td>' +
+      '<td class="td-code">' + esc(code) + '</td>' +
+      '<td>' + (q ? '<button class="table-link" data-open-code="' + esc(code) + '">' + esc(q.title) + '</button>' : '<span class="muted">题目已删除</span>') + '</td>' +
+      '<td>' + tags + '</td>' +
+      '<td class="td-center"><span class="diff-badge ' + esc(q ? q.difficulty : '未评级') + '">' + esc(q ? q.difficulty : '—') + '</span></td>' +
+      '<td class="td-center"><div class="mini-bar"><i style="width:' + pct + '%"></i></div></td></tr>';
+  }
+
+  function renderListProblemRows() {
+    var l = state.lists.filter(function (x) { return x.id === state.listId; })[0];
+    var tbody = $('#listProblemRows');
+    if (!l || !tbody) return;
+    var kw = state.listProblemKeyword.trim().toLowerCase();
+    var codes = l.codes.filter(function (code) {
+      if (!kw) return true;
+      var q = findQuestionByCode(code);
+      var hay = code + ' ' + (q ? q.title + ' ' + (q.tags || []).join(' ') : '');
+      return hay.toLowerCase().indexOf(kw) >= 0;
+    });
+    tbody.innerHTML = codes.length ? codes.map(listProblemRowHtml).join('')
+      : '<tr><td colspan="6" class="empty-note">本单没有匹配「' + esc(state.listProblemKeyword.trim()) + '」的题目</td></tr>';
+    var info = $('#listProblemCount');
+    if (info) {
+      info.textContent = kw ? '匹配 ' + codes.length + ' / ' + l.codes.length + ' 题' : '共 ' + l.codes.length + ' 题';
+    }
   }
 
   function renderListDetail() {
@@ -1481,21 +1583,6 @@
     if (!l) { switchView('lists'); return; }
     var p = listProgress(l);
     var intro = l.description.trim() ? '' : '<div class="solution-empty">（题单简介为空，点「编辑题单」补充）</div>';
-    var rows = l.codes.map(function (code, i) {
-      var q = findQuestionByCode(code);
-      var mark = q && q.status === 'passed' ? '<span class="mark-pass">✓</span>'
-        : (q && q.status === 'failed' ? '<span class="mark-fail">✗</span>' : '<span class="mark-none">—</span>');
-      var tags = q ? (q.tags || []).map(function (t) {
-        return '<button class="problem-tag detail-tag" data-tag="' + esc(t) + '">' + esc(t) + '</button>';
-      }).join('') : '';
-      var pct = q && q.status === 'passed' ? 100 : 0;
-      return '<tr><td class="td-center">' + mark + '</td>' +
-        '<td class="td-code">' + esc(code) + '</td>' +
-        '<td>' + (q ? '<button class="table-link" data-open-code="' + esc(code) + '">' + esc(q.title) + '</button>' : '<span class="muted">题目已删除</span>') + '</td>' +
-        '<td>' + tags + '</td>' +
-        '<td class="td-center"><span class="diff-badge ' + esc(q ? q.difficulty : '未评级') + '">' + esc(q ? q.difficulty : '—') + '</span></td>' +
-        '<td class="td-center"><div class="mini-bar"><i style="width:' + pct + '%"></i></div></td></tr>';
-    }).join('');
     $('#listDetailRoot').innerHTML =
       '<div class="page-crumb"><button class="crumb-link" data-back="lists">题单广场</button>' +
       '<span class="crumb-sep">/</span><span class="crumb-code">' + esc(l.title) + '</span></div>' +
@@ -1514,10 +1601,14 @@
       '<div class="problem-section-card"><div class="problem-section-head"><h3>题单简介</h3></div>' +
       '<div class="problem-section-body"><div id="listIntro"></div>' + intro + '</div></div></div>' +
       '<div class="problem-panel' + (state.listTab === 'problems' ? '' : ' hidden') + '" id="listPanelProblems">' +
-      '<div class="problem-section-card"><table class="problem-table list-problem-table"><thead><tr>' +
+      '<div class="problem-section-card">' +
+      '<div class="list-problem-search">' +
+      '<div class="search-wrap"><input id="listProblemSearch" class="control text-control" placeholder="搜索本单题目：题号、标题或标签" value="' + esc(state.listProblemKeyword) + '">' +
+      '<span class="search-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg></span></div>' +
+      '<span class="result-text" id="listProblemCount"></span></div>' +
+      '<table class="problem-table list-problem-table"><thead><tr>' +
       '<th class="col-mark"></th><th class="col-num2">题号</th><th>题目标题</th><th>标签</th>' +
-      '<th class="col-diff">难度</th><th class="col-master">掌握度</th></tr></thead><tbody>' +
-      (rows || '<tr><td colspan="6" class="empty-note">题单里还没有题目</td></tr>') + '</tbody></table></div></div>' +
+      '<th class="col-diff">难度</th><th class="col-master">掌握度</th></tr></thead><tbody id="listProblemRows"></tbody></table></div></div>' +
       '</div><aside class="problem-side">' +
       '<div class="info-card"><div class="info-row"><span>题单编号</span><b class="info-code">' + esc(l.code) + '</b></div>' +
       '<div class="info-row"><span>创建者</span><b>' + esc(l.author) + '</b></div>' +
@@ -1527,6 +1618,7 @@
       '<div class="wide-bar"><i style="width:' + p.pct + '%"></i></div></div>' +
       '</aside></div>';
     if (l.description.trim()) $('#listIntro').appendChild(renderMarkdown(l.description, []));
+    renderListProblemRows();
   }
 
   function openListEditor(id) {
@@ -2689,10 +2781,28 @@
       if (!btn) return;
       state.listCategory = btn.dataset.listTab; renderListPlaza();
     });
+    $('#listSearch').addEventListener('input', function () {
+      state.listKeyword = this.value;
+      renderListPlaza();
+    });
+    $('#listSearch').addEventListener('keydown', function (ev) {
+      if (ev.key === 'Escape') { this.value = ''; state.listKeyword = ''; renderListPlaza(); }
+    });
+    $('#btnClearListSearch').addEventListener('click', function () {
+      $('#listSearch').value = ''; state.listKeyword = ''; renderListPlaza();
+      $('#listSearch').focus();
+    });
     $('#listCards').addEventListener('click', function (ev) {
       var btn = ev.target.closest('[data-open-list]');
       if (!btn) return;
-      state.listId = btn.dataset.openList; state.listTab = 'intro'; switchView('listDetail');
+      state.listId = btn.dataset.openList; state.listTab = 'intro';
+      state.listProblemKeyword = '';
+      switchView('listDetail');
+    });
+    $('#listDetailRoot').addEventListener('input', function (ev) {
+      if (ev.target.id !== 'listProblemSearch') return;
+      state.listProblemKeyword = ev.target.value;
+      renderListProblemRows();
     });
     $('#listDetailRoot').addEventListener('click', async function (ev) {
       var back = ev.target.closest('[data-back]');
