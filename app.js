@@ -857,6 +857,15 @@
       img.classList.add('zoomable');
       img.setAttribute('loading', 'lazy');
       img.setAttribute('title', '点击放大');
+      // 行内公式图：段落里还有别的文字时按行内小图显示，否则当作题图块级显示
+      var p = img.parentElement;
+      var solo = p && p.tagName === 'P' && p.childElementCount === 1 &&
+        !(p.textContent || '').replace(/\s/g, '');
+      if (!solo) {
+        img.classList.add('eq-img');
+        img.removeAttribute('title');
+        img.style.cursor = 'default';
+      }
     });
     $$('a', box).forEach(function (a) { a.target = '_blank'; a.rel = 'noopener noreferrer'; });
     try {
