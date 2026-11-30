@@ -985,11 +985,24 @@
     return '<div class="cell-status">' + icon + fav + '</div>';
   }
 
+  /* 表格里的标签：按类别配色，最多显示 4 个，其余折叠成 +N */
+  function tagChipsHtml(tags, max) {
+    var list = tags || [];
+    var show = list.slice(0, max || 4);
+    var html = show.map(function (t) {
+      var cat = tagCategory(t);
+      var cls = cat === '来源' ? ' tag-source' : (cat === '章节' ? ' tag-chapter' : '');
+      return '<span class="tag-chip' + cls + '" data-tag="' + esc(t) + '">' + esc(t) + '</span>';
+    }).join('');
+    if (list.length > show.length) {
+      html += '<span class="tag-more" title="' + esc(list.slice(show.length).join('、')) + '">+' +
+        (list.length - show.length) + '</span>';
+    }
+    return html;
+  }
+
   function rowHtml(q) {
-    var tags = (q.tags || []).map(function (t) {
-      var source = /^\d{4}$/.test(t) || /NOIP|CSP|普及|提高|入门/.test(t);
-      return '<span class="tag-chip' + (source ? ' tag-source' : '') + '" data-tag="' + esc(t) + '">' + esc(t) + '</span>';
-    }).join('') || '<span class="updated">—</span>';
+    var tags = tagChipsHtml(q.tags, 3) || '<span class="updated">—</span>';
     var link = q.kind === 'info' && q.link
       ? '<a class="out-link" href="' + esc(safeUrl(q.link)) + '" target="_blank" rel="noopener" title="打开原题">↗</a>'
       : '';
@@ -1047,15 +1060,22 @@
   }
 
   /* ---------------- 标签选择器（洛谷风格：分类标签 + 多选，关系为「或」） ---------------- */
-  var TAG_TABS = ['全部', '知识点', '来源'];
+  var TAG_TABS = ['全部', '章节', '知识点', '来源'];
+  var TAG_ORDER = ['章节', '知识点', '来源'];
   var tagPicker = { open: false, draft: [], tab: '全部', query: '' };
 
-  /* 标签归类：试卷/作业类归「来源」，其余按知识点 */
+  /* 标签归类：优先用题库自带的 tagGroups（管理员发布时生成），否则按命名规则猜 */
   function tagCategory(t) {
+    var g = BANK.tagGroups || {};
+    for (var i = 0; i < TAG_ORDER.length; i++) {
+      var k = TAG_ORDER[i];
+      if (g[k] && g[k].indexOf(t) >= 0) return k;
+    }
     var s = String(t);
     if (/^\d{4}$/.test(s)) return '来源';
     if (/(作业|课堂|家庭|复习|期中|期末|测试|考试|卷|周练|限时)/.test(s)) return '来源';
     if (/(NOIP|CSP|NOI\b|IOI|APIO|CTSC|CTS|WC\b|集训|省选|联赛|初赛|复赛|决赛|洛谷|Codeforces|SPOJ|AtCoder|UVA)/i.test(s)) return '来源';
+    if (/(的位置关系|的概念|对称性|圆周角|侧面积|扇形|二次函数|概率|频数)/.test(s)) return '章节';
     return '知识点';
   }
 
@@ -1123,11 +1143,11 @@
 
     /* 分组内容 */
     var bodyHtml = '';
-    var cats = q ? ['知识点', '来源'] : (tagPicker.tab === '全部' ? ['知识点', '来源'] : [tagPicker.tab]);
+    var cats = q ? TAG_ORDER.slice() : (tagPicker.tab === '全部' ? TAG_ORDER.slice() : [tagPicker.tab]);
     cats.forEach(function (cat) {
       var list = hit.filter(function (t) { return tagCategory(t.name) === cat; });
       if (!list.length) return;
-      bodyHtml += '<div class="tag-group"><div class="tag-group-title">' + esc(cat) +
+      bodyHtml += '<div class="tag-group" data-cat="' + esc(cat) + '"><div class="tag-group-title">' + esc(cat) +
         '<span class="tag-group-count">' + list.length + '</span></div><div class="tag-opt-wrap">' +
         list.map(function (t) {
           var on = tagPicker.draft.indexOf(t.name) >= 0;
