@@ -706,10 +706,20 @@ kbd { font-size: 10px; border: 1px solid #d2dde5; border-bottom-width: 2px; bord
   object-fit: contain;
 }
 [data-theme="dark"] .md-body .fig-row img { border-color: #3a4a59; background: #fff; }
-/* 行内公式图（docx 转来的公式只能是图片）：跟着文字走，不占整行 */
+/* 暗色下：白底黑线的题图/公式图反相，避免白纸刺眼 */
+[data-theme="dark"] .md-body img {
+  filter: invert(.88) hue-rotate(180deg) contrast(1.04);
+}
+[data-theme="dark"] .md-body .fig-row img { border-color: #445363; }
+[data-theme="dark"] .md-body img.eq-img { border: 0; }
+/* lightbox 里的原图在暗色下也反相，保持阅读一致 */
+[data-theme="dark"] .lightbox-stage img { filter: invert(.88) hue-rotate(180deg); }
+/* 行内公式图（docx 的 MathType 公式）：跟随文字，像 LaTeX 行内公式一样带淡底 */
 .md-body img.eq-img {
-  display: inline-block; margin: 0 2px; vertical-align: -0.32em; max-height: 1.6em;
-  width: auto; border: 0; border-radius: 0; box-shadow: none; background: none;
+  display: inline-block; margin: 0 1px; vertical-align: -0.34em;
+  height: 1.55em; width: auto; max-height: none;
+  border: 0; border-radius: 4px; box-shadow: none;
+  padding: 0 3px; background: rgba(35, 135, 209, .07);
 }
 .md-body a { color: var(--blue); text-decoration: none; border-bottom: 1px solid rgba(35, 135, 209, .35); }
 .md-body a:hover { border-bottom-color: var(--blue); }

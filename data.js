@@ -9405,7 +9405,7 @@
       "source": "九创数学家庭作业20260922",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图，![f](math9a/mat_09a_ud922/image3.png)是![f](math9a/mat_09a_ud922/image4.png)的直径，![f](math9a/mat_09a_ud922/image5.png)，若![f](math9a/mat_09a_ud922/image6.png)，则![f](math9a/mat_09a_ud922/image7.png)的度数是（    ）\n\nA．![f](math9a/mat_09a_ud922/image8.png) B．![f](math9a/mat_09a_ud922/image9.png) C．![f](math9a/mat_09a_ud922/image10.png) D．![f](math9a/mat_09a_ud922/image11.png)",
+      "content": "如图，![f](math9a/mat_09a_ud922/image3.png)是![f](math9a/mat_09a_ud922/image4.png)的直径，![f](math9a/mat_09a_ud922/image5.png)，若![f](math9a/mat_09a_ud922/image6.png)，则![f](math9a/mat_09a_ud922/image7.png)的度数是（    ）\n\nA．$35$ B．$60$ C．$65$ D．$70$",
       "solution": "",
       "tags": [
         "圆的概念"
@@ -9451,7 +9451,7 @@
       "source": "九创数学家庭作业20260922",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图是一个隧道的横截面，它的形状是以点![f](math9a/mat_09a_ud922/image13.png)为圆心的圆的一部分．如果![f](math9a/mat_09a_ud922/image14.png)是![f](math9a/mat_09a_ud922/image4.png)中弦![f](math9a/mat_09a_ud922/image15.png)的中点，![f](math9a/mat_09a_ud922/image16.png)经过圆心交![f](math9a/mat_09a_ud922/image4.png)于点![f](math9a/mat_09a_ud922/image17.png)，并且![f](math9a/mat_09a_ud922/image18.png)，![f](math9a/mat_09a_ud922/image19.png)．则![f](math9a/mat_09a_ud922/image4.png)的半径为（   ）\n\nA．![f](math9a/mat_09a_ud922/image20.png) B．![f](math9a/mat_09a_ud922/image21.png) C．![f](math9a/mat_09a_ud922/image22.png) D．![f](math9a/mat_09a_ud922/image23.png)\n\n![f](math9a/mat_09a_ud922/image24.png)",
+      "content": "如图是一个隧道的横截面，它的形状是以点$O$为圆心的圆的一部分．如果![f](math9a/mat_09a_ud922/image14.png)是![f](math9a/mat_09a_ud922/image4.png)中弦$CD$的中点，$EM$经过圆心交![f](math9a/mat_09a_ud922/image4.png)于点![f](math9a/mat_09a_ud922/image17.png)，并且$CD=4m$，![f](math9a/mat_09a_ud922/image19.png)．则![f](math9a/mat_09a_ud922/image4.png)的半径为（   ）\n\nA．![f](math9a/mat_09a_ud922/image20.png) B．![f](math9a/mat_09a_ud922/image21.png) C．![f](math9a/mat_09a_ud922/image22.png) D．![f](math9a/mat_09a_ud922/image23.png)\n\n![f](math9a/mat_09a_ud922/image24.png)",
       "solution": "",
       "tags": [
         "圆的概念",
@@ -9474,7 +9474,7 @@
       "source": "九创数学家庭作业20260922",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图，![f](math9a/mat_09a_ud922/image25.png)是![f](math9a/mat_09a_ud922/image4.png)的直径，弦![f](math9a/mat_09a_ud922/image26.png)是下半圆![f](math9a/mat_09a_ud922/image27.png)上一个动点，E为![f](math9a/mat_09a_ud922/image28.png)的中点，连接![f](math9a/mat_09a_ud922/image29.png)，则![f](math9a/mat_09a_ud922/image29.png)的最小值为（    ）\n\nA．![f](math9a/mat_09a_ud922/image30.png) B．![f](math9a/mat_09a_ud922/image31.png) C．![f](math9a/mat_09a_ud922/image32.png) D．![f](math9a/mat_09a_ud922/image33.png)\n\n![f](math9a/mat_09a_ud922/image34.png)5．如图，![f](math9a/mat_09a_ud922/image28.png)是半圆![f](math9a/mat_09a_ud922/image13.png)的直径，点![f](math9a/mat_09a_ud922/image35.png)、![f](math9a/mat_09a_ud922/image36.png)在半圆上，且![f](math9a/mat_09a_ud922/image37.png)，点![f](math9a/mat_09a_ud922/image38.png)在![f](math9a/mat_09a_ud922/image39.png)上，若![f](math9a/mat_09a_ud922/image40.png)，则![f](math9a/mat_09a_ud922/image41.png)等于（   ）\n\nA．![f](math9a/mat_09a_ud922/image42.png) B．![f](math9a/mat_09a_ud922/image43.png) C．![f](math9a/mat_09a_ud922/image44.png) D．![f](math9a/mat_09a_ud922/image45.png)\n\n![f](math9a/mat_09a_ud922/image46.png)6．如图，![f](math9a/mat_09a_ud922/image47.png)切![f](math9a/mat_09a_ud922/image4.png)于点![f](math9a/mat_09a_ud922/image35.png)，连结![f](math9a/mat_09a_ud922/image48.png)交![f](math9a/mat_09a_ud922/image4.png)于点![f](math9a/mat_09a_ud922/image49.png)交![f](math9a/mat_09a_ud922/image4.png)于点![f](math9a/mat_09a_ud922/image50.png)，连接![f](math9a/mat_09a_ud922/image15.png)，若![f](math9a/mat_09a_ud922/image51.png)，则![f](math9a/mat_09a_ud922/image52.png)的度数为（    ）\n\nA．![f](math9a/mat_09a_ud922/image44.png) B．![f](math9a/mat_09a_ud922/image8.png) C．![f](math9a/mat_09a_ud922/image53.png) D．![f](math9a/mat_09a_ud922/image54.png)\n\n![f](math9a/mat_09a_ud922/image55.png)7．已知![f](math9a/mat_09a_ud922/image56.png)内接于![f](math9a/mat_09a_ud922/image4.png)，![f](math9a/mat_09a_ud922/image57.png)于点D，如果![f](math9a/mat_09a_ud922/image58.png)，那么![f](math9a/mat_09a_ud922/image59.png)的度数为（     ）\n\nA．![f](math9a/mat_09a_ud922/image60.png) B．![f](math9a/mat_09a_ud922/image61.png) C．![f](math9a/mat_09a_ud922/image60.png)或![f](math9a/mat_09a_ud922/image62.png) D．![f](math9a/mat_09a_ud922/image61.png)或![f](math9a/mat_09a_ud922/image63.png)",
+      "content": "如图，$BC$是![f](math9a/mat_09a_ud922/image4.png)的直径，弦![f](math9a/mat_09a_ud922/image26.png)是下半圆![f](math9a/mat_09a_ud922/image27.png)上一个动点，E为$AD$的中点，连接$BE$，则$BE$的最小值为（    ）\n\nA．![f](math9a/mat_09a_ud922/image30.png) B．$2$ C．$3$ D．$6$\n\n![f](math9a/mat_09a_ud922/image34.png)5．如图，$AD$是半圆$O$的直径，点![f](math9a/mat_09a_ud922/image35.png)、![f](math9a/mat_09a_ud922/image36.png)在半圆上，且![f](math9a/mat_09a_ud922/image37.png)，点$P$在$CD$上，若![f](math9a/mat_09a_ud922/image40.png)，则$POD$等于（   ）\n\nA．$15$ B．$20$ C．$25$ D．$30$\n\n![f](math9a/mat_09a_ud922/image46.png)6．如图，$AB$切![f](math9a/mat_09a_ud922/image4.png)于点![f](math9a/mat_09a_ud922/image35.png)，连结$OA$交![f](math9a/mat_09a_ud922/image4.png)于点![f](math9a/mat_09a_ud922/image49.png)交![f](math9a/mat_09a_ud922/image4.png)于点$D$，连接$CD$，若![f](math9a/mat_09a_ud922/image51.png)，则![f](math9a/mat_09a_ud922/image52.png)的度数为（    ）\n\nA．$25$ B．$35$ C．$40$ D．$50$\n\n![f](math9a/mat_09a_ud922/image55.png)7．已知![f](math9a/mat_09a_ud922/image56.png)内接于![f](math9a/mat_09a_ud922/image4.png)，![f](math9a/mat_09a_ud922/image57.png)于点D，如果![f](math9a/mat_09a_ud922/image58.png)，那么![f](math9a/mat_09a_ud922/image59.png)的度数为（     ）\n\nA．$16$ B．$32$ C．$16$或$164$ D．$32$或$148$",
       "solution": "",
       "tags": [
         "圆的概念",
@@ -9499,7 +9499,7 @@
       "source": "九创数学家庭作业20260922",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图，![f](math9a/mat_09a_ud922/image56.png)中，![f](math9a/mat_09a_ud922/image64.png)是![f](math9a/mat_09a_ud922/image65.png)的平分线，![f](math9a/mat_09a_ud922/image66.png)是![f](math9a/mat_09a_ud922/image67.png)的垂直平分线，交![f](math9a/mat_09a_ud922/image28.png)于点O．若![f](math9a/mat_09a_ud922/image68.png)，则![f](math9a/mat_09a_ud922/image56.png)外接圆的半径为________．",
+      "content": "如图，![f](math9a/mat_09a_ud922/image56.png)中，$AB=ACAD$是![f](math9a/mat_09a_ud922/image65.png)的平分线，$EF$是$AC$的垂直平分线，交$AD$于点O．若![f](math9a/mat_09a_ud922/image68.png)，则![f](math9a/mat_09a_ud922/image56.png)外接圆的半径为________．",
       "solution": "",
       "tags": [
         "圆的概念",
@@ -9518,7 +9518,7 @@
       "source": "九创数学家庭作业20260922",
       "difficulty": "未评级",
       "link": "",
-      "content": "点![f](math9a/mat_09a_ud922/image69.png)、![f](math9a/mat_09a_ud922/image35.png)、![f](math9a/mat_09a_ud922/image36.png)是![f](math9a/mat_09a_ud922/image4.png)上不同的三点，已知![f](math9a/mat_09a_ud922/image70.png)，则![f](math9a/mat_09a_ud922/image71.png)____度．\n\n![f](math9a/mat_09a_ud922/image72.png)10．如图，在![f](math9a/mat_09a_ud922/image73.png)中，![f](math9a/mat_09a_ud922/image74.png)，以点A为圆心，![f](math9a/mat_09a_ud922/image67.png)长为半径作圆，交![f](math9a/mat_09a_ud922/image25.png)于点D，交![f](math9a/mat_09a_ud922/image47.png)于点E．连接![f](math9a/mat_09a_ud922/image75.png)，![f](math9a/mat_09a_ud922/image76.png)，则![f](math9a/mat_09a_ud922/image77.png)的度数为________．\n\n![f](math9a/mat_09a_ud922/image78.png)",
+      "content": "点![f](math9a/mat_09a_ud922/image69.png)、![f](math9a/mat_09a_ud922/image35.png)、![f](math9a/mat_09a_ud922/image36.png)是![f](math9a/mat_09a_ud922/image4.png)上不同的三点，已知![f](math9a/mat_09a_ud922/image70.png)，则![f](math9a/mat_09a_ud922/image71.png)____度．\n\n![f](math9a/mat_09a_ud922/image72.png)10．如图，在![f](math9a/mat_09a_ud922/image73.png)中，![f](math9a/mat_09a_ud922/image74.png)，以点A为圆心，$AC$长为半径作圆，交$BC$于点D，交$AB$于点E．连接$DE$，![f](math9a/mat_09a_ud922/image76.png)，则![f](math9a/mat_09a_ud922/image77.png)的度数为________．\n\n![f](math9a/mat_09a_ud922/image78.png)",
       "solution": "",
       "tags": [
         "圆的概念"
@@ -9536,8 +9536,8 @@
       "source": "九创数学家庭作业20260922",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图，四边形![f](math9a/mat_09a_ud922/image79.png)是![f](math9a/mat_09a_ud922/image4.png)的内接四边形，![f](math9a/mat_09a_ud922/image29.png)是![f](math9a/mat_09a_ud922/image4.png)的直径，连接![f](math9a/mat_09a_ud922/image80.png)，若![f](math9a/mat_09a_ud922/image81.png)，![f](math9a/mat_09a_ud922/image82.png)________![f](math9a/mat_09a_ud922/image83.png)．",
-      "solution": "![f](math9a/mat_09a_ud922/image129.png)",
+      "content": "如图，四边形![f](math9a/mat_09a_ud922/image79.png)是![f](math9a/mat_09a_ud922/image4.png)的内接四边形，$BE$是![f](math9a/mat_09a_ud922/image4.png)的直径，连接$CE$，若![f](math9a/mat_09a_ud922/image81.png)，![f](math9a/mat_09a_ud922/image82.png)________![f](math9a/mat_09a_ud922/image83.png)．",
+      "solution": "$2$",
       "tags": [
         "圆的概念",
         "圆内接四边形"
@@ -9555,7 +9555,7 @@
       "source": "九创数学家庭作业20260922",
       "difficulty": "未评级",
       "link": "",
-      "content": "如下图，在一个大圆盘中，镶嵌着四个大小一样的小圆盘．已知大、小圆盘的直径都是整厘米数，涂色部分的面积为![f](math9a/mat_09a_ud922/image84.png)，求大、小圆盘的半径．\n\n![f](math9a/mat_09a_ud922/image85.png)",
+      "content": "如下图，在一个大圆盘中，镶嵌着四个大小一样的小圆盘．已知大、小圆盘的直径都是整厘米数，涂色部分的面积为$7m$，求大、小圆盘的半径．\n\n![f](math9a/mat_09a_ud922/image85.png)",
       "solution": "3",
       "tags": [
         "圆的概念"
@@ -9573,7 +9573,7 @@
       "source": "九创数学家庭作业20260922",
       "difficulty": "未评级",
       "link": "",
-      "content": "综合探究\n\n如图，在扇形![f](math9a/mat_09a_ud922/image86.png)中，![f](math9a/mat_09a_ud922/image87.png)是![f](math9a/mat_09a_ud922/image88.png)上异于![f](math9a/mat_09a_ud922/image89.png)的动点，过点![f](math9a/mat_09a_ud922/image69.png)作![f](math9a/mat_09a_ud922/image90.png)于点![f](math9a/mat_09a_ud922/image35.png)，作![f](math9a/mat_09a_ud922/image91.png)于点![f](math9a/mat_09a_ud922/image36.png)，连接![f](math9a/mat_09a_ud922/image25.png)，点![f](math9a/mat_09a_ud922/image92.png)在线段![f](math9a/mat_09a_ud922/image25.png)上，且![f](math9a/mat_09a_ud922/image93.png)．\n\n(1)求证：四边形![f](math9a/mat_09a_ud922/image94.png)是平行四边形．\n\n![f](math9a/mat_09a_ud922/image95.png)(2)当点![f](math9a/mat_09a_ud922/image69.png)在![f](math9a/mat_09a_ud922/image88.png)上运动时，在![f](math9a/mat_09a_ud922/image96.png)中，是否存在长度不变的线段？若存在，请求出该线段的长度；若不存在，请说明理由．\n\n(3)求证：![f](math9a/mat_09a_ud922/image97.png)是定值．\n\n![f](math9a/mat_09a_ud922/image98.png)第3章圆\n\n一、单选题",
+      "content": "综合探究\n\n如图，在扇形$OMN$中，![f](math9a/mat_09a_ud922/image87.png)是![f](math9a/mat_09a_ud922/image88.png)上异于![f](math9a/mat_09a_ud922/image89.png)的动点，过点![f](math9a/mat_09a_ud922/image69.png)作![f](math9a/mat_09a_ud922/image90.png)于点![f](math9a/mat_09a_ud922/image35.png)，作![f](math9a/mat_09a_ud922/image91.png)于点![f](math9a/mat_09a_ud922/image36.png)，连接$BC$，点![f](math9a/mat_09a_ud922/image92.png)在线段$BC$上，且![f](math9a/mat_09a_ud922/image93.png)．\n\n(1)求证：四边形![f](math9a/mat_09a_ud922/image94.png)是平行四边形．\n\n![f](math9a/mat_09a_ud922/image95.png)(2)当点![f](math9a/mat_09a_ud922/image69.png)在![f](math9a/mat_09a_ud922/image88.png)上运动时，在![f](math9a/mat_09a_ud922/image96.png)中，是否存在长度不变的线段？若存在，请求出该线段的长度；若不存在，请说明理由．\n\n(3)求证：![f](math9a/mat_09a_ud922/image97.png)是定值．\n\n![f](math9a/mat_09a_ud922/image98.png)第3章圆\n\n一、单选题",
       "solution": "140或60",
       "tags": [
         "圆的概念",
@@ -9593,7 +9593,7 @@
       "source": "九创数学家庭作业20260922",
       "difficulty": "未评级",
       "link": "",
-      "content": "我国很多古建筑，如图1所示的六角亭运用了简单的几何图形，如圆和正多边形．如图2，已知圆的内接正六边形的边长为2，则图中阴影部分的面积为（     ）\n\n![f](math9a/mat_09a_ud922/image99.png)\n\nA．![f](math9a/mat_09a_ud922/image100.png) B．![f](math9a/mat_09a_ud922/image101.png) C．![f](math9a/mat_09a_ud922/image102.png) D．![f](math9a/mat_09a_ud922/image103.png)",
+      "content": "我国很多古建筑，如图1所示的六角亭运用了简单的几何图形，如圆和正多边形．如图2，已知圆的内接正六边形的边长为2，则图中阴影部分的面积为（     ）\n\n![f](math9a/mat_09a_ud922/image99.png)\n\nA．$4$ B．$4$ C．$2$ D．$2$",
       "solution": "",
       "tags": [
         "圆的概念",
@@ -9616,7 +9616,7 @@
       "source": "九创数学家庭作业20260922",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图，![f](math9a/mat_09a_ud922/image3.png)是![f](math9a/mat_09a_ud922/image4.png)的直径，![f](math9a/mat_09a_ud922/image5.png)，若![f](math9a/mat_09a_ud922/image6.png)，则![f](math9a/mat_09a_ud922/image7.png)的度数是（    ）\n\n![f](math9a/mat_09a_ud922/image2.png)\n\nA．![f](math9a/mat_09a_ud922/image8.png) B．![f](math9a/mat_09a_ud922/image9.png) C．![f](math9a/mat_09a_ud922/image10.png) D．![f](math9a/mat_09a_ud922/image11.png)",
+      "content": "如图，![f](math9a/mat_09a_ud922/image3.png)是![f](math9a/mat_09a_ud922/image4.png)的直径，![f](math9a/mat_09a_ud922/image5.png)，若![f](math9a/mat_09a_ud922/image6.png)，则![f](math9a/mat_09a_ud922/image7.png)的度数是（    ）\n\n![f](math9a/mat_09a_ud922/image2.png)\n\nA．$35$ B．$60$ C．$65$ D．$70$",
       "solution": "",
       "tags": [
         "圆的概念"
@@ -9662,7 +9662,7 @@
       "source": "九创数学家庭作业20260922",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图，矩形![f](math9a/mat_09a_ud922/image79.png)中，![f](math9a/mat_09a_ud922/image104.png)，![f](math9a/mat_09a_ud922/image105.png)，动点P从点A出发向终点D运动，连接![f](math9a/mat_09a_ud922/image106.png)，并过点C作![f](math9a/mat_09a_ud922/image107.png)，垂足为H．有下列说法：\n\n![f](math9a/mat_09a_ud922/image108.png)\n\n①![f](math9a/mat_09a_ud922/image109.png)的最小值为![f](math9a/mat_09a_ud922/image110.png)；\n\n②在运动过程中，![f](math9a/mat_09a_ud922/image106.png)扫过的面积始终等于![f](math9a/mat_09a_ud922/image111.png)扫过的面积；\n\n③在运动过程中，点H的运动路径的长为![f](math9a/mat_09a_ud922/image112.png)．\n\n其中正确的有（   ）\n\nA．①② B．①③ C．①②③ D．②③",
+      "content": "如图，矩形![f](math9a/mat_09a_ud922/image79.png)中，$AB=2$，$AD=2$，动点P从点A出发向终点D运动，连接$BP$，并过点C作![f](math9a/mat_09a_ud922/image107.png)，垂足为H．有下列说法：\n\n![f](math9a/mat_09a_ud922/image108.png)\n\n①$AH$的最小值为![f](math9a/mat_09a_ud922/image110.png)；\n\n②在运动过程中，$BP$扫过的面积始终等于$CH$扫过的面积；\n\n③在运动过程中，点H的运动路径的长为![f](math9a/mat_09a_ud922/image112.png)．\n\n其中正确的有（   ）\n\nA．①② B．①③ C．①②③ D．②③",
       "solution": "",
       "tags": [
         "圆的概念",
@@ -9686,7 +9686,7 @@
       "source": "九创数学家庭作业20260922",
       "difficulty": "未评级",
       "link": "",
-      "content": "下列图形旋转![f](math9a/mat_09a_ud922/image9.png)后可以与原图形重合的是（    ）\n\nA．正六边形 B．正五边形 C．正方形 D．正三角形",
+      "content": "下列图形旋转$60$后可以与原图形重合的是（    ）\n\nA．正六边形 B．正五边形 C．正方形 D．正三角形",
       "solution": "",
       "tags": [
         "圆的概念",
@@ -9709,7 +9709,7 @@
       "source": "九创数学家庭作业20260922",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图是一个隧道的横截面，它的形状是以点![f](math9a/mat_09a_ud922/image13.png)为圆心的圆的一部分．如果![f](math9a/mat_09a_ud922/image14.png)是![f](math9a/mat_09a_ud922/image4.png)中弦![f](math9a/mat_09a_ud922/image15.png)的中点，![f](math9a/mat_09a_ud922/image16.png)经过圆心交![f](math9a/mat_09a_ud922/image4.png)于点![f](math9a/mat_09a_ud922/image17.png)，并且![f](math9a/mat_09a_ud922/image18.png)，![f](math9a/mat_09a_ud922/image19.png)．则![f](math9a/mat_09a_ud922/image4.png)的半径为（   ）\n\n![f](math9a/mat_09a_ud922/image12.png)\n\nA．![f](math9a/mat_09a_ud922/image20.png) B．![f](math9a/mat_09a_ud922/image21.png) C．![f](math9a/mat_09a_ud922/image22.png) D．![f](math9a/mat_09a_ud922/image23.png)",
+      "content": "如图是一个隧道的横截面，它的形状是以点$O$为圆心的圆的一部分．如果![f](math9a/mat_09a_ud922/image14.png)是![f](math9a/mat_09a_ud922/image4.png)中弦$CD$的中点，$EM$经过圆心交![f](math9a/mat_09a_ud922/image4.png)于点![f](math9a/mat_09a_ud922/image17.png)，并且$CD=4m$，![f](math9a/mat_09a_ud922/image19.png)．则![f](math9a/mat_09a_ud922/image4.png)的半径为（   ）\n\n![f](math9a/mat_09a_ud922/image12.png)\n\nA．![f](math9a/mat_09a_ud922/image20.png) B．![f](math9a/mat_09a_ud922/image21.png) C．![f](math9a/mat_09a_ud922/image22.png) D．![f](math9a/mat_09a_ud922/image23.png)",
       "solution": "",
       "tags": [
         "圆的概念",
@@ -9732,7 +9732,7 @@
       "source": "九创数学家庭作业20260922",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图，![f](math9a/mat_09a_ud922/image25.png)是![f](math9a/mat_09a_ud922/image4.png)的直径，弦![f](math9a/mat_09a_ud922/image26.png)是下半圆![f](math9a/mat_09a_ud922/image27.png)上一个动点，E为![f](math9a/mat_09a_ud922/image28.png)的中点，连接![f](math9a/mat_09a_ud922/image29.png)，则![f](math9a/mat_09a_ud922/image29.png)的最小值为（    ）\n\n![f](math9a/mat_09a_ud922/image24.png)\n\nA．![f](math9a/mat_09a_ud922/image30.png) B．![f](math9a/mat_09a_ud922/image31.png) C．![f](math9a/mat_09a_ud922/image32.png) D．![f](math9a/mat_09a_ud922/image33.png)",
+      "content": "如图，$BC$是![f](math9a/mat_09a_ud922/image4.png)的直径，弦![f](math9a/mat_09a_ud922/image26.png)是下半圆![f](math9a/mat_09a_ud922/image27.png)上一个动点，E为$AD$的中点，连接$BE$，则$BE$的最小值为（    ）\n\n![f](math9a/mat_09a_ud922/image24.png)\n\nA．![f](math9a/mat_09a_ud922/image30.png) B．$2$ C．$3$ D．$6$",
       "solution": "",
       "tags": [
         "圆的概念",
@@ -9757,7 +9757,7 @@
       "source": "九创数学家庭作业20260922",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图，![f](math9a/mat_09a_ud922/image28.png)是半圆![f](math9a/mat_09a_ud922/image13.png)的直径，点![f](math9a/mat_09a_ud922/image35.png)、![f](math9a/mat_09a_ud922/image36.png)在半圆上，且![f](math9a/mat_09a_ud922/image37.png)，点![f](math9a/mat_09a_ud922/image38.png)在![f](math9a/mat_09a_ud922/image39.png)上，若![f](math9a/mat_09a_ud922/image40.png)，则![f](math9a/mat_09a_ud922/image41.png)等于（   ）\n\n![f](math9a/mat_09a_ud922/image34.png)\n\nA．![f](math9a/mat_09a_ud922/image42.png) B．![f](math9a/mat_09a_ud922/image43.png) C．![f](math9a/mat_09a_ud922/image44.png) D．![f](math9a/mat_09a_ud922/image45.png)",
+      "content": "如图，$AD$是半圆$O$的直径，点![f](math9a/mat_09a_ud922/image35.png)、![f](math9a/mat_09a_ud922/image36.png)在半圆上，且![f](math9a/mat_09a_ud922/image37.png)，点$P$在$CD$上，若![f](math9a/mat_09a_ud922/image40.png)，则$POD$等于（   ）\n\n![f](math9a/mat_09a_ud922/image34.png)\n\nA．$15$ B．$20$ C．$25$ D．$30$",
       "solution": "",
       "tags": [
         "圆的概念"
@@ -9779,7 +9779,7 @@
       "source": "九创数学家庭作业20260922",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图，![f](math9a/mat_09a_ud922/image47.png)切![f](math9a/mat_09a_ud922/image4.png)于点![f](math9a/mat_09a_ud922/image35.png)，连结![f](math9a/mat_09a_ud922/image48.png)交![f](math9a/mat_09a_ud922/image4.png)于点![f](math9a/mat_09a_ud922/image49.png)交![f](math9a/mat_09a_ud922/image4.png)于点![f](math9a/mat_09a_ud922/image50.png)，连接![f](math9a/mat_09a_ud922/image15.png)，若![f](math9a/mat_09a_ud922/image51.png)，则![f](math9a/mat_09a_ud922/image52.png)的度数为（    ）\n\n![f](math9a/mat_09a_ud922/image46.png)\n\nA．![f](math9a/mat_09a_ud922/image44.png) B．![f](math9a/mat_09a_ud922/image8.png) C．![f](math9a/mat_09a_ud922/image53.png) D．![f](math9a/mat_09a_ud922/image54.png)",
+      "content": "如图，$AB$切![f](math9a/mat_09a_ud922/image4.png)于点![f](math9a/mat_09a_ud922/image35.png)，连结$OA$交![f](math9a/mat_09a_ud922/image4.png)于点![f](math9a/mat_09a_ud922/image49.png)交![f](math9a/mat_09a_ud922/image4.png)于点$D$，连接$CD$，若![f](math9a/mat_09a_ud922/image51.png)，则![f](math9a/mat_09a_ud922/image52.png)的度数为（    ）\n\n![f](math9a/mat_09a_ud922/image46.png)\n\nA．$25$ B．$35$ C．$40$ D．$50$",
       "solution": "",
       "tags": [
         "圆的概念"
@@ -9801,7 +9801,7 @@
       "source": "九创数学家庭作业20260922",
       "difficulty": "未评级",
       "link": "",
-      "content": "已知![f](math9a/mat_09a_ud922/image56.png)内接于![f](math9a/mat_09a_ud922/image4.png)，![f](math9a/mat_09a_ud922/image57.png)于点D，如果![f](math9a/mat_09a_ud922/image58.png)，那么![f](math9a/mat_09a_ud922/image59.png)的度数为（     ）\n\nA．![f](math9a/mat_09a_ud922/image60.png) B．![f](math9a/mat_09a_ud922/image61.png) C．![f](math9a/mat_09a_ud922/image60.png)或![f](math9a/mat_09a_ud922/image62.png) D．![f](math9a/mat_09a_ud922/image61.png)或![f](math9a/mat_09a_ud922/image63.png)\n\n二、填空题",
+      "content": "已知![f](math9a/mat_09a_ud922/image56.png)内接于![f](math9a/mat_09a_ud922/image4.png)，![f](math9a/mat_09a_ud922/image57.png)于点D，如果![f](math9a/mat_09a_ud922/image58.png)，那么![f](math9a/mat_09a_ud922/image59.png)的度数为（     ）\n\nA．$16$ B．$32$ C．$16$或$164$ D．$32$或$148$\n\n二、填空题",
       "solution": "",
       "tags": [
         "圆的概念"
@@ -9823,8 +9823,8 @@
       "source": "九创数学家庭作业20260922",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图，![f](math9a/mat_09a_ud922/image47.png)是![f](math9a/mat_09a_ud922/image4.png)的直径，点C是![f](math9a/mat_09a_ud922/image4.png)上一点，点D在![f](math9a/mat_09a_ud922/image113.png)的延长线上，![f](math9a/mat_09a_ud922/image15.png)与![f](math9a/mat_09a_ud922/image4.png)交于另一点E，![f](math9a/mat_09a_ud922/image114.png)，则![f](math9a/mat_09a_ud922/image27.png)的长度为________（结果保留π）．\n\n![f](math9a/mat_09a_ud922/image115.png)",
-      "solution": "![f](math9a/mat_09a_ud922/image129.png)",
+      "content": "如图，$AB$是![f](math9a/mat_09a_ud922/image4.png)的直径，点C是![f](math9a/mat_09a_ud922/image4.png)上一点，点D在$BA$的延长线上，$CD$与![f](math9a/mat_09a_ud922/image4.png)交于另一点E，![f](math9a/mat_09a_ud922/image114.png)，则![f](math9a/mat_09a_ud922/image27.png)的长度为________（结果保留π）．\n\n![f](math9a/mat_09a_ud922/image115.png)",
+      "solution": "$2$",
       "tags": [
         "圆的概念"
       ],
@@ -9841,7 +9841,7 @@
       "source": "九创数学家庭作业20260922",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图，![f](math9a/mat_09a_ud922/image56.png)中，![f](math9a/mat_09a_ud922/image64.png)是![f](math9a/mat_09a_ud922/image65.png)的平分线，![f](math9a/mat_09a_ud922/image66.png)是![f](math9a/mat_09a_ud922/image67.png)的垂直平分线，交![f](math9a/mat_09a_ud922/image28.png)于点O．若![f](math9a/mat_09a_ud922/image68.png)，则![f](math9a/mat_09a_ud922/image56.png)外接圆的半径为________．\n\n![f](math9a/mat_09a_ud922/image55.png)",
+      "content": "如图，![f](math9a/mat_09a_ud922/image56.png)中，$AB=ACAD$是![f](math9a/mat_09a_ud922/image65.png)的平分线，$EF$是$AC$的垂直平分线，交$AD$于点O．若![f](math9a/mat_09a_ud922/image68.png)，则![f](math9a/mat_09a_ud922/image56.png)外接圆的半径为________．\n\n![f](math9a/mat_09a_ud922/image55.png)",
       "solution": "3",
       "tags": [
         "圆的概念",
@@ -9878,8 +9878,8 @@
       "source": "九创数学家庭作业20260922",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图，在![f](math9a/mat_09a_ud922/image73.png)中，![f](math9a/mat_09a_ud922/image74.png)，以点A为圆心，![f](math9a/mat_09a_ud922/image67.png)长为半径作圆，交![f](math9a/mat_09a_ud922/image25.png)于点D，交![f](math9a/mat_09a_ud922/image47.png)于点E．连接![f](math9a/mat_09a_ud922/image75.png)，![f](math9a/mat_09a_ud922/image76.png)，则![f](math9a/mat_09a_ud922/image77.png)的度数为________．\n\n![f](math9a/mat_09a_ud922/image78.png)",
-      "solution": "![f](math9a/mat_09a_ud922/image10.png)",
+      "content": "如图，在![f](math9a/mat_09a_ud922/image73.png)中，![f](math9a/mat_09a_ud922/image74.png)，以点A为圆心，$AC$长为半径作圆，交$BC$于点D，交$AB$于点E．连接$DE$，![f](math9a/mat_09a_ud922/image76.png)，则![f](math9a/mat_09a_ud922/image77.png)的度数为________．\n\n![f](math9a/mat_09a_ud922/image78.png)",
+      "solution": "$65$",
       "tags": [
         "圆的概念"
       ],
@@ -9896,7 +9896,7 @@
       "source": "九创数学家庭作业20260922",
       "difficulty": "未评级",
       "link": "",
-      "content": "已知圆周角为![f](math9a/mat_09a_ud922/image54.png)，所对的弧长为![f](math9a/mat_09a_ud922/image116.png)，则这个圆的半径长为 _____．",
+      "content": "已知圆周角为$50$，所对的弧长为$5$，则这个圆的半径长为 _____．",
       "solution": "9",
       "tags": [
         "圆的概念",
@@ -9915,8 +9915,8 @@
       "source": "九创数学家庭作业20260922",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图，四边形![f](math9a/mat_09a_ud922/image79.png)是![f](math9a/mat_09a_ud922/image4.png)的内接四边形，![f](math9a/mat_09a_ud922/image29.png)是![f](math9a/mat_09a_ud922/image4.png)的直径，连接![f](math9a/mat_09a_ud922/image80.png)，若![f](math9a/mat_09a_ud922/image81.png)，![f](math9a/mat_09a_ud922/image82.png)________![f](math9a/mat_09a_ud922/image83.png)．\n\n![f](math9a/mat_09a_ud922/image72.png)\n\n三、解答题",
-      "solution": "解：∵四边形![f](math9a/mat_09a_ud922/image79.png)是![f](math9a/mat_09a_ud922/image4.png)的内接四边形，\n\n∴![f](math9a/mat_09a_ud922/image130.png)，\n\n又![f](math9a/mat_09a_ud922/image81.png)，\n\n∴![f](math9a/mat_09a_ud922/image131.png)，\n\n∵![f](math9a/mat_09a_ud922/image29.png)是![f](math9a/mat_09a_ud922/image4.png)的直径，\n\n∴![f](math9a/mat_09a_ud922/image132.png)，\n\n∴![f](math9a/mat_09a_ud922/image133.png).",
+      "content": "如图，四边形![f](math9a/mat_09a_ud922/image79.png)是![f](math9a/mat_09a_ud922/image4.png)的内接四边形，$BE$是![f](math9a/mat_09a_ud922/image4.png)的直径，连接$CE$，若![f](math9a/mat_09a_ud922/image81.png)，![f](math9a/mat_09a_ud922/image82.png)________![f](math9a/mat_09a_ud922/image83.png)．\n\n![f](math9a/mat_09a_ud922/image72.png)\n\n三、解答题",
+      "solution": "解：∵四边形![f](math9a/mat_09a_ud922/image79.png)是![f](math9a/mat_09a_ud922/image4.png)的内接四边形，\n\n∴![f](math9a/mat_09a_ud922/image130.png)，\n\n又![f](math9a/mat_09a_ud922/image81.png)，\n\n∴![f](math9a/mat_09a_ud922/image131.png)，\n\n∵$BE$是![f](math9a/mat_09a_ud922/image4.png)的直径，\n\n∴![f](math9a/mat_09a_ud922/image132.png)，\n\n∴![f](math9a/mat_09a_ud922/image133.png).",
       "tags": [
         "圆的概念",
         "圆内接四边形"
@@ -9934,8 +9934,8 @@
       "source": "九创数学家庭作业20260922",
       "difficulty": "未评级",
       "link": "",
-      "content": "如下图，在一个大圆盘中，镶嵌着四个大小一样的小圆盘．已知大、小圆盘的直径都是整厘米数，涂色部分的面积为![f](math9a/mat_09a_ud922/image84.png)，求大、小圆盘的半径．\n\n![f](math9a/mat_09a_ud922/image85.png)",
-      "solution": "解：设大圆盘的直径为![f](math9a/mat_09a_ud922/image134.png)，小圆盘的直径为![f](math9a/mat_09a_ud922/image135.png)，根据题意，得![f](math9a/mat_09a_ud922/image136.png)，即![f](math9a/mat_09a_ud922/image137.png)，\n\n分解因式，得![f](math9a/mat_09a_ud922/image138.png)．\n\n![f](math9a/mat_09a_ud922/image139.png)均为整数，\n\n![f](math9a/mat_09a_ud922/image140.png)均为整数．\n\n又![f](math9a/mat_09a_ud922/image141.png)和![f](math9a/mat_09a_ud922/image142.png)的奇偶性相同，\n\n![f](math9a/mat_09a_ud922/image143.png)解得![f](math9a/mat_09a_ud922/image144.png)\n\n![f](math9a/mat_09a_ud922/image145.png)，\n\n![f](math9a/mat_09a_ud922/image146.png)大、小圆盘的半径分别为4cm和1.5cm．",
+      "content": "如下图，在一个大圆盘中，镶嵌着四个大小一样的小圆盘．已知大、小圆盘的直径都是整厘米数，涂色部分的面积为$7m$，求大、小圆盘的半径．\n\n![f](math9a/mat_09a_ud922/image85.png)",
+      "solution": "解：设大圆盘的直径为$d$，小圆盘的直径为$d$，根据题意，得![f](math9a/mat_09a_ud922/image136.png)，即$d$，\n\n分解因式，得$d$．\n\n![f](math9a/mat_09a_ud922/image139.png)均为整数，\n\n![f](math9a/mat_09a_ud922/image140.png)均为整数．\n\n又![f](math9a/mat_09a_ud922/image141.png)和$d$的奇偶性相同，\n\n![f](math9a/mat_09a_ud922/image143.png)解得$d$\n\n![f](math9a/mat_09a_ud922/image145.png)，\n\n![f](math9a/mat_09a_ud922/image146.png)大、小圆盘的半径分别为4cm和1.5cm．",
       "tags": [
         "圆的概念"
       ],
@@ -9952,8 +9952,8 @@
       "source": "九创数学家庭作业20260922",
       "difficulty": "未评级",
       "link": "",
-      "content": "小张要给一个圆锥模型贴上保护膜．他用半径为![f](math9a/mat_09a_ud922/image117.png)、圆心角为![f](math9a/mat_09a_ud922/image118.png)的扇形薄膜片恰好贴满了这个圆锥的侧面，那么他还要用半径为多少厘米的圆形薄膜片才能刚好贴满圆锥的底面？",
-      "solution": "解：圆锥的底面周长为![f](math9a/mat_09a_ud922/image147.png)，\n\n设圆形薄膜片的半径为![f](math9a/mat_09a_ud922/image148.png)，\n\n∴![f](math9a/mat_09a_ud922/image149.png)，\n\n解得![f](math9a/mat_09a_ud922/image150.png)，\n\n∴他还要用半径为![f](math9a/mat_09a_ud922/image151.png)的圆形薄膜片才能刚好贴满圆锥的底面．",
+      "content": "小张要给一个圆锥模型贴上保护膜．他用半径为$20cm$、圆心角为$108$的扇形薄膜片恰好贴满了这个圆锥的侧面，那么他还要用半径为多少厘米的圆形薄膜片才能刚好贴满圆锥的底面？",
+      "solution": "解：圆锥的底面周长为![f](math9a/mat_09a_ud922/image147.png)，\n\n设圆形薄膜片的半径为$rcm$，\n\n∴![f](math9a/mat_09a_ud922/image149.png)，\n\n解得$r=6$，\n\n∴他还要用半径为$6cm$的圆形薄膜片才能刚好贴满圆锥的底面．",
       "tags": [
         "圆的概念",
         "圆心角",
@@ -9973,8 +9973,8 @@
       "source": "九创数学家庭作业20260922",
       "difficulty": "未评级",
       "link": "",
-      "content": "圆管涵是公路路基排水中常用的涵洞结构类型，它不仅力学性能好，而且构造简单、施工方便．某水平放置的圆管涵圆柱形排水管道的截面是直径为![f](math9a/mat_09a_ud922/image119.png)的圆，如图所示，若水面宽![f](math9a/mat_09a_ud922/image120.png)，求水的最大深度．（精确到0.1）\n\n![f](math9a/mat_09a_ud922/image121.png)",
-      "solution": "解：如图，过点![f](math9a/mat_09a_ud922/image13.png)作![f](math9a/mat_09a_ud922/image152.png)于点![f](math9a/mat_09a_ud922/image36.png)，连接![f](math9a/mat_09a_ud922/image48.png)，\n\n![f](math9a/mat_09a_ud922/image153.png)\n\n∴![f](math9a/mat_09a_ud922/image154.png)，![f](math9a/mat_09a_ud922/image155.png)，\n\n∵![f](math9a/mat_09a_ud922/image120.png)，\n\n∴![f](math9a/mat_09a_ud922/image156.png)，\n\n∵直径为![f](math9a/mat_09a_ud922/image119.png)，\n\n∴![f](math9a/mat_09a_ud922/image157.png)，\n\n在![f](math9a/mat_09a_ud922/image158.png)中，根据勾股定理，\n\n可得![f](math9a/mat_09a_ud922/image159.png)，\n\n∴![f](math9a/mat_09a_ud922/image160.png)，\n\n∴水的最大深度为![f](math9a/mat_09a_ud922/image161.png)．",
+      "content": "圆管涵是公路路基排水中常用的涵洞结构类型，它不仅力学性能好，而且构造简单、施工方便．某水平放置的圆管涵圆柱形排水管道的截面是直径为$1.2m$的圆，如图所示，若水面宽![f](math9a/mat_09a_ud922/image120.png)，求水的最大深度．（精确到0.1）\n\n![f](math9a/mat_09a_ud922/image121.png)",
+      "solution": "解：如图，过点$O$作![f](math9a/mat_09a_ud922/image152.png)于点![f](math9a/mat_09a_ud922/image36.png)，连接$OA$，\n\n![f](math9a/mat_09a_ud922/image153.png)\n\n∴![f](math9a/mat_09a_ud922/image154.png)，![f](math9a/mat_09a_ud922/image155.png)，\n\n∵![f](math9a/mat_09a_ud922/image120.png)，\n\n∴![f](math9a/mat_09a_ud922/image156.png)，\n\n∵直径为$1.2m$，\n\n∴![f](math9a/mat_09a_ud922/image157.png)，\n\n在![f](math9a/mat_09a_ud922/image158.png)中，根据勾股定理，\n\n可得![f](math9a/mat_09a_ud922/image159.png)，\n\n∴![f](math9a/mat_09a_ud922/image160.png)，\n\n∴水的最大深度为![f](math9a/mat_09a_ud922/image161.png)．",
       "tags": [
         "圆的概念"
       ],
@@ -9991,8 +9991,8 @@
       "source": "九创数学家庭作业20260922",
       "difficulty": "未评级",
       "link": "",
-      "content": "综合探究\n\n如图，在扇形![f](math9a/mat_09a_ud922/image86.png)中，![f](math9a/mat_09a_ud922/image87.png)是![f](math9a/mat_09a_ud922/image88.png)上异于![f](math9a/mat_09a_ud922/image89.png)的动点，过点![f](math9a/mat_09a_ud922/image69.png)作![f](math9a/mat_09a_ud922/image90.png)于点![f](math9a/mat_09a_ud922/image35.png)，作![f](math9a/mat_09a_ud922/image91.png)于点![f](math9a/mat_09a_ud922/image36.png)，连接![f](math9a/mat_09a_ud922/image25.png)，点![f](math9a/mat_09a_ud922/image92.png)在线段![f](math9a/mat_09a_ud922/image25.png)上，且![f](math9a/mat_09a_ud922/image93.png)．\n\n![f](math9a/mat_09a_ud922/image95.png)\n\n(1)求证：四边形![f](math9a/mat_09a_ud922/image94.png)是平行四边形．\n\n(2)当点![f](math9a/mat_09a_ud922/image69.png)在![f](math9a/mat_09a_ud922/image88.png)上运动时，在![f](math9a/mat_09a_ud922/image96.png)中，是否存在长度不变的线段？若存在，请求出该线段的长度；若不存在，请说明理由．\n\n(3)求证：![f](math9a/mat_09a_ud922/image97.png)是定值．",
-      "solution": "(1)证明：如图，连接![f](math9a/mat_09a_ud922/image48.png)交![f](math9a/mat_09a_ud922/image25.png)于点![f](math9a/mat_09a_ud922/image162.png)．\n\n![f](math9a/mat_09a_ud922/image163.png)![f](math9a/mat_09a_ud922/image164.png)，\n\n![f](math9a/mat_09a_ud922/image165.png)，\n\n![f](math9a/mat_09a_ud922/image146.png)四边形![f](math9a/mat_09a_ud922/image166.png)是矩形，\n\n![f](math9a/mat_09a_ud922/image167.png)．\n\n![f](math9a/mat_09a_ud922/image168.png)，\n\n![f](math9a/mat_09a_ud922/image169.png)，\n\n![f](math9a/mat_09a_ud922/image170.png)，\n\n![f](math9a/mat_09a_ud922/image146.png)四边形![f](math9a/mat_09a_ud922/image94.png)是平行四边形．\n\n(2)存在，1；\n\n(3)证明：如图，过点﻿A﻿作﻿AH⊥BC﻿于点﻿H﻿．\n\n![f](math9a/mat_09a_ud922/image171.png)\n\n设![f](math9a/mat_09a_ud922/image172.png)，则![f](math9a/mat_09a_ud922/image173.png)．\n\n由![f](math9a/mat_09a_ud922/image174.png)，得![f](math9a/mat_09a_ud922/image175.png)，\n\n![f](math9a/mat_09a_ud922/image176.png)．\n\n![f](math9a/mat_09a_ud922/image177.png)，\n\n![f](math9a/mat_09a_ud922/image178.png)，\n\n![f](math9a/mat_09a_ud922/image179.png)，\n\n![f](math9a/mat_09a_ud922/image180.png)是定值．",
+      "content": "综合探究\n\n如图，在扇形$OMN$中，![f](math9a/mat_09a_ud922/image87.png)是![f](math9a/mat_09a_ud922/image88.png)上异于![f](math9a/mat_09a_ud922/image89.png)的动点，过点![f](math9a/mat_09a_ud922/image69.png)作![f](math9a/mat_09a_ud922/image90.png)于点![f](math9a/mat_09a_ud922/image35.png)，作![f](math9a/mat_09a_ud922/image91.png)于点![f](math9a/mat_09a_ud922/image36.png)，连接$BC$，点![f](math9a/mat_09a_ud922/image92.png)在线段$BC$上，且![f](math9a/mat_09a_ud922/image93.png)．\n\n![f](math9a/mat_09a_ud922/image95.png)\n\n(1)求证：四边形![f](math9a/mat_09a_ud922/image94.png)是平行四边形．\n\n(2)当点![f](math9a/mat_09a_ud922/image69.png)在![f](math9a/mat_09a_ud922/image88.png)上运动时，在![f](math9a/mat_09a_ud922/image96.png)中，是否存在长度不变的线段？若存在，请求出该线段的长度；若不存在，请说明理由．\n\n(3)求证：![f](math9a/mat_09a_ud922/image97.png)是定值．",
+      "solution": "(1)证明：如图，连接$OA$交$BC$于点$F$．\n\n![f](math9a/mat_09a_ud922/image163.png)![f](math9a/mat_09a_ud922/image164.png)，\n\n![f](math9a/mat_09a_ud922/image165.png)，\n\n![f](math9a/mat_09a_ud922/image146.png)四边形![f](math9a/mat_09a_ud922/image166.png)是矩形，\n\n![f](math9a/mat_09a_ud922/image167.png)．\n\n![f](math9a/mat_09a_ud922/image168.png)，\n\n![f](math9a/mat_09a_ud922/image169.png)，\n\n![f](math9a/mat_09a_ud922/image170.png)，\n\n![f](math9a/mat_09a_ud922/image146.png)四边形![f](math9a/mat_09a_ud922/image94.png)是平行四边形．\n\n(2)存在，1；\n\n(3)证明：如图，过点﻿A﻿作﻿AH⊥BC﻿于点﻿H﻿．\n\n![f](math9a/mat_09a_ud922/image171.png)\n\n设![f](math9a/mat_09a_ud922/image172.png)，则![f](math9a/mat_09a_ud922/image173.png)．\n\n由![f](math9a/mat_09a_ud922/image174.png)，得![f](math9a/mat_09a_ud922/image175.png)，\n\n![f](math9a/mat_09a_ud922/image176.png)．\n\n![f](math9a/mat_09a_ud922/image177.png)，\n\n![f](math9a/mat_09a_ud922/image178.png)，\n\n![f](math9a/mat_09a_ud922/image179.png)，\n\n![f](math9a/mat_09a_ud922/image180.png)是定值．",
       "tags": [
         "圆的概念",
         "扇形面积",
@@ -10011,8 +10011,8 @@
       "source": "九创数学家庭作业20260922",
       "difficulty": "未评级",
       "link": "",
-      "content": "如图，在![f](math9a/mat_09a_ud922/image56.png)中，![f](math9a/mat_09a_ud922/image122.png)，![f](math9a/mat_09a_ud922/image123.png)，O为![f](math9a/mat_09a_ud922/image56.png)的外心，![f](math9a/mat_09a_ud922/image124.png)为等边三角形，![f](math9a/mat_09a_ud922/image125.png)与![f](math9a/mat_09a_ud922/image67.png)相交于D点，连接![f](math9a/mat_09a_ud922/image48.png)．\n\n![f](math9a/mat_09a_ud922/image126.png)\n\n(1)求![f](math9a/mat_09a_ud922/image127.png)的度数；\n\n(2)求![f](math9a/mat_09a_ud922/image128.png)的度数．",
-      "solution": "（1）解：连接![f](math9a/mat_09a_ud922/image181.png)，\n\n∵O为![f](math9a/mat_09a_ud922/image56.png)的外心，\n\n![f](math9a/mat_09a_ud922/image182.png)，\n\n![f](math9a/mat_09a_ud922/image183.png)，\n\n![f](math9a/mat_09a_ud922/image184.png)，\n\n![f](math9a/mat_09a_ud922/image185.png)，\n\n![f](math9a/mat_09a_ud922/image186.png)，\n\n![f](math9a/mat_09a_ud922/image187.png)\n\n（2）解：∵由（1）得，![f](math9a/mat_09a_ud922/image188.png)，\n\n![f](math9a/mat_09a_ud922/image189.png)，\n\n∴![f](math9a/mat_09a_ud922/image190.png)\n\n![f](math9a/mat_09a_ud922/image191.png)为正三角形，\n\n![f](math9a/mat_09a_ud922/image192.png)，\n\n![f](math9a/mat_09a_ud922/image193.png)．",
+      "content": "如图，在$\\triangle ABC$中，$\\angle BAC=70^\\circ$，$AB=AC$，O为$\\triangle ABC$的外心，$\\triangle OCP$为等边三角形，$OP$与$AC$相交于D点，连接$OA$．\n\n![f](math9a/mat_09a_ud922/image126.png)\n\n(1)求$\\angle OAC$的度数；\n\n(2)求$\\angle AOP$的度数．",
+      "solution": "（1）解：连接$OB$，\n\n∵O为![f](math9a/mat_09a_ud922/image56.png)的外心，\n\n![f](math9a/mat_09a_ud922/image182.png)，\n\n![f](math9a/mat_09a_ud922/image183.png)，\n\n![f](math9a/mat_09a_ud922/image184.png)，\n\n![f](math9a/mat_09a_ud922/image185.png)，\n\n![f](math9a/mat_09a_ud922/image186.png)，\n\n![f](math9a/mat_09a_ud922/image187.png)\n\n（2）解：∵由（1）得，$AO=CO$，\n\n![f](math9a/mat_09a_ud922/image189.png)，\n\n∴![f](math9a/mat_09a_ud922/image190.png)\n\n![f](math9a/mat_09a_ud922/image191.png)为正三角形，\n\n![f](math9a/mat_09a_ud922/image192.png)，\n\n![f](math9a/mat_09a_ud922/image193.png)．",
       "tags": [
         "圆的概念",
         "三角形外接圆"
