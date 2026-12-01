@@ -12,6 +12,12 @@
   --line: #e9edf1;
   --shadow: 0 1px 3px rgba(30, 60, 90, 0.06);
   --radius: 12px;
+  --chart-grid: #eef1f3;
+  --chart-axis: #dde3e8;
+  --chart-label: #a1adb6;
+  --chart-bar: #6fb1e2;
+  --chart-line: #c25cc9;
+  color-scheme: light;
 }
 
 * { box-sizing: border-box; }
@@ -688,6 +694,18 @@ kbd { font-size: 10px; border: 1px solid #d2dde5; border-bottom-width: 2px; bord
   display: block; max-width: 100%; margin: 16px auto; border-radius: 8px;
   border: 1px solid #e3eaf0; box-shadow: 0 4px 16px rgba(32, 58, 82, .08); cursor: zoom-in;
 }
+/* PDF 单题配图：多张并排，白底纸张感，可点开放大 */
+.md-body .fig-row {
+  display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-start;
+  margin: 12px 0 16px;
+}
+.md-body .fig-row img {
+  display: block; margin: 0; max-width: 100%; max-height: 340px;
+  border: 1px solid #d8e2ea; border-radius: 6px; background: #fff;
+  box-shadow: 0 2px 10px rgba(32, 58, 82, .08); cursor: zoom-in;
+  object-fit: contain;
+}
+[data-theme="dark"] .md-body .fig-row img { border-color: #3a4a59; background: #fff; }
 /* 行内公式图（docx 转来的公式只能是图片）：跟着文字走，不占整行 */
 .md-body img.eq-img {
   display: inline-block; margin: 0 2px; vertical-align: -0.32em; max-height: 1.6em;
@@ -1128,3 +1146,325 @@ kbd { font-size: 10px; border: 1px solid #d2dde5; border-bottom-width: 2px; bord
   .page-foot { padding-bottom: 18px; font-size: 11px; }
   .toast { max-width: 90vw; text-align: center; }
 }
+
+/* ==================== 暗色主题 ==================== */
+.theme-toggle {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 34px; padding: 0; flex: none;
+}
+.theme-toggle svg { width: 17px; height: 17px; }
+.theme-toggle .ico-moon { display: none; }
+[data-theme="dark"] .theme-toggle .ico-sun { display: none; }
+[data-theme="dark"] .theme-toggle .ico-moon { display: block; }
+.top-actions .theme-toggle { flex: 0 0 34px; }
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --blue: #5cb0f5;
+  --blue-dark: #8ccbff;
+  --blue-soft: #173047;
+  --teal: #4ec5b6;
+  --teal-soft: #153835;
+  --green: #57c98b;
+  --amber: #e0a94d;
+  --ink: #dce6ef;
+  --ink-soft: #a9bac8;
+  --line: #2d3a47;
+  --shadow: 0 1px 3px rgba(0, 0, 0, .34);
+  --chart-grid: #27333f;
+  --chart-axis: #354452;
+  --chart-label: #8798a8;
+  --chart-bar: #4e9fd8;
+  --chart-line: #d07ad8;
+}
+[data-theme="dark"] body { background: linear-gradient(180deg, #101a1d 0, #111a22 160px, #0f151d 100%); }
+
+/* 通用表面 */
+[data-theme="dark"] .sidebar,
+[data-theme="dark"] .card,
+[data-theme="dark"] .list-card,
+[data-theme="dark"] .modal,
+[data-theme="dark"] .tag-picker-card,
+[data-theme="dark"] .problem-page,
+[data-theme="dark"] .mini-item,
+[data-theme="dark"] .info-card,
+[data-theme="dark"] .problem-section-card,
+[data-theme="dark"] .problem-hero-inner,
+[data-theme="dark"] .contest-row,
+[data-theme="dark"] .contest-problem-bar,
+[data-theme="dark"] .answer-choice,
+[data-theme="dark"] .answer-fill,
+[data-theme="dark"] .my-tag-input,
+[data-theme="dark"] .control,
+[data-theme="dark"] .md-textarea,
+[data-theme="dark"] .tag-editor,
+[data-theme="dark"] .picker,
+[data-theme="dark"] .form-item input,
+[data-theme="dark"] .form-item select,
+[data-theme="dark"] .code-builder input,
+[data-theme="dark"] .jump-row input,
+[data-theme="dark"] .tag-picker-search input,
+[data-theme="dark"] .state-btn {
+  background: #1a2530; color: var(--ink); border-color: #2d3a47;
+}
+[data-theme="dark"] .topbar { background: rgba(19, 28, 38, .9); border-bottom-color: #25313d; }
+[data-theme="dark"] .sidebar { background: #151e28; border-right-color: #25313d; }
+[data-theme="dark"] .side-brand { color: #d99ce0; border-bottom-color: #25313d; }
+[data-theme="dark"] .side-brand:hover { background: #1d2935; }
+[data-theme="dark"] .nav-item { color: #9aabb9; }
+[data-theme="dark"] .nav-item:hover { background: #1d2935; color: #7cc2ff; }
+[data-theme="dark"] .nav-item.active { background: #25203a; color: #d99ce0; border-left-color: #a45cb0; }
+[data-theme="dark"] .nav-divider { background: #25313d; }
+[data-theme="dark"] .side-foot { border-top-color: #25313d; color: #6f8090; }
+[data-theme="dark"] .top-title { color: #e2ebf3; }
+[data-theme="dark"] .admin-badge { color: #d99ce0; background: #2a1f33; border-color: #46304e; }
+[data-theme="dark"] .mode-viewer .admin-badge { color: #8fa6b6; background: #1d2935; border-color: #2d3a47; }
+[data-theme="dark"] .btn.ghost { background: #1a2530; color: #b9c9d6; border-color: #2d3a47; }
+[data-theme="dark"] .btn.ghost:hover { background: #213241; border-color: #3d6079; color: var(--blue); }
+[data-theme="dark"] .btn.danger { background: #2a1d1d; color: #f08d80; border-color: #5a3130; }
+[data-theme="dark"] .btn.danger:hover { background: #3a2424; }
+[data-theme="dark"] kbd,
+[data-theme="dark"] .md-body kbd { background: #1c2732; border-color: #33414f; color: #93a5b5; }
+[data-theme="dark"] ::placeholder { color: #728597; }
+[data-theme="dark"] .inline-check { color: var(--ink-soft); }
+
+/* 首页 */
+[data-theme="dark"] .card-title { color: #dce6ef; }
+[data-theme="dark"] .card-sub,
+[data-theme="dark"] .card-hint { color: #8395a5; }
+[data-theme="dark"] .zf-entry {
+  background: linear-gradient(100deg, #27203b 0%, #1d2b45 55%, #17332e 100%);
+  border-color: #3a3556; color: var(--ink);
+}
+[data-theme="dark"] .zf-entry-title { color: #cfb6ee; }
+[data-theme="dark"] .zf-entry-desc { color: #9aabc4; }
+[data-theme="dark"] .zf-entry-cta { color: #a68bf0; }
+[data-theme="dark"] .banner-slide { filter: brightness(.82); }
+[data-theme="dark"] .fortune-head,
+[data-theme="dark"] .fortune-streak { color: #8fa1b0; }
+[data-theme="dark"] .fortune-tag,
+[data-theme="dark"] .fortune-streak b { color: #d99ce0; }
+[data-theme="dark"] .fortune-big { color: #ff8272; }
+[data-theme="dark"] .fortune-row { color: #e88f7e; }
+[data-theme="dark"] .stats-legend { color: #8395a5; }
+[data-theme="dark"] .legend-bar { background: #4e9fd8; }
+[data-theme="dark"] .legend-line { background: #d07ad8; }
+[data-theme="dark"] .mini-code,
+[data-theme="dark"] .mini-empty,
+[data-theme="dark"] .empty-note { color: #7f91a1; }
+[data-theme="dark"] .mini-title,
+[data-theme="dark"] .notice-item { color: #6cbaf5; }
+[data-theme="dark"] .mini-item:hover { background: #202e3b; border-color: #35556b; }
+
+/* 筛选区 */
+[data-theme="dark"] .filter-panel {
+  background: linear-gradient(110deg, #1b2c2b 0%, #222c25 46%, #2c2a1e 100%);
+  border-color: #33423f;
+}
+[data-theme="dark"] .filter-label,
+[data-theme="dark"] .result-text { color: #a7b8c6; }
+[data-theme="dark"] .subject-chip { background: #202d39; color: #a9bbc9; }
+[data-theme="dark"] .subject-chip:hover { background: #283847; border-color: #3b586b; }
+[data-theme="dark"] .search-icon { color: #728597; }
+[data-theme="dark"] .selected-chip { background: #202d39; border-color: #33414f; color: #b9c9d6; }
+[data-theme="dark"] .result-line { border-top-color: #39473f; }
+[data-theme="dark"] .empty-hint,
+[data-theme="dark"] .or-hint { color: #7f91a1; }
+
+/* 标签选择弹窗 */
+[data-theme="dark"] .tag-picker-mask,
+[data-theme="dark"] .modal-mask,
+[data-theme="dark"] .problem-mask { background: rgba(5, 10, 16, .72); }
+[data-theme="dark"] .tag-picker-x,
+[data-theme="dark"] .modal-x { background: #24313e; color: #9cafbe; }
+[data-theme="dark"] .tag-picker-x:hover,
+[data-theme="dark"] .modal-x:hover { background: #3a2a2a; color: #ff8b7d; }
+[data-theme="dark"] .tag-picker-tab,
+[data-theme="dark"] .editor-tab,
+[data-theme="dark"] .list-tab,
+[data-theme="dark"] .problem-tab { color: #9cafbe; }
+[data-theme="dark"] .tag-picker-tab.active,
+[data-theme="dark"] .editor-tab.active,
+[data-theme="dark"] .list-tab.active,
+[data-theme="dark"] .problem-tab.active { color: var(--blue); border-bottom-color: var(--blue); }
+[data-theme="dark"] .tag-picker-selected-label,
+[data-theme="dark"] .tag-picker-tip,
+[data-theme="dark"] .tag-picker-empty,
+[data-theme="dark"] .tag-picker-none { color: #8497a7; }
+[data-theme="dark"] .tag-selected { background: #16374f; border-color: #2c6288; color: #8fd0fa; }
+[data-theme="dark"] .tag-selected-x { color: #6fa8cc; }
+[data-theme="dark"] .tag-group-title { color: #c2d1de; border-bottom-color: #2b3845; }
+[data-theme="dark"] .tag-group-count,
+[data-theme="dark"] .tag-opt-count { color: #75889a; }
+[data-theme="dark"] .tag-opt { background: #202c38; border-color: #33414f; color: #a9bbc9; }
+[data-theme="dark"] .tag-opt:hover { background: #283b4a; border-color: #477a99; color: var(--blue); }
+[data-theme="dark"] .tag-group[data-cat="章节"] .tag-opt:not(.active) { background: #1a2e3c; border-color: #2a4c63; color: #79b9e0; }
+[data-theme="dark"] .tag-group[data-cat="来源"] .tag-opt:not(.active) { background: #23243a; border-color: #3b3d63; color: #a6a9e4; }
+[data-theme="dark"] .tag-opt.active { background: var(--blue); border-color: var(--blue); color: #0e1a24; }
+[data-theme="dark"] .tag-picker-foot { background: #18232e; border-top-color: #2d3a47; }
+[data-theme="dark"] .list-problem-search { background: #17222d; border-bottom-color: #2d3a47; }
+
+/* 题目列表 */
+[data-theme="dark"] .problem-table th { background: #1d2935; color: #9dafbe; border-bottom-color: #2d3a47; }
+[data-theme="dark"] .problem-table td { border-bottom-color: #27333f; }
+[data-theme="dark"] .problem-table tbody tr:hover { background: #202f3d; }
+[data-theme="dark"] .sort-mark,
+[data-theme="dark"] .updated,
+[data-theme="dark"] .solution-no,
+[data-theme="dark"] .out-link,
+[data-theme="dark"] .page-ellipsis,
+[data-theme="dark"] .page-foot { color: #728597; }
+[data-theme="dark"] .state-none,
+[data-theme="dark"] .mark-none { color: #6e8090; }
+[data-theme="dark"] .num,
+[data-theme="dark"] .td-code { color: #93a5b5; }
+[data-theme="dark"] .tag-chip { background: #153a38; color: #6fd8c8; }
+[data-theme="dark"] .tag-chip:hover { background: #1d4c48; }
+[data-theme="dark"] .tag-chip.tag-source { background: #262745; color: #a9adf0; }
+[data-theme="dark"] .tag-chip.tag-chapter { background: #1a3245; color: #7fc0ec; }
+[data-theme="dark"] .tag-more { background: #25313e; color: #8fa1b1; }
+[data-theme="dark"] .empty-row,
+[data-theme="dark"] .empty-row .empty-title { color: #8497a7; }
+[data-theme="dark"] .list-footer { background: #17222d; border-top-color: #2d3a47; }
+[data-theme="dark"] .page-info { color: #8fa1b1; }
+[data-theme="dark"] .page-btn { background: #1a2530; border-color: #2d3a47; color: #a9bbc9; }
+[data-theme="dark"] .page-btn.active { background: var(--blue); color: #0e1a24; border-color: var(--blue); }
+
+/* 弹窗与题目详情 */
+[data-theme="dark"] .modal-head h2,
+[data-theme="dark"] .problem-section-head h3,
+[data-theme="dark"] .info-card-title,
+[data-theme="dark"] .contest-problem-title { color: #e2ebf3; }
+[data-theme="dark"] .modal-head .num-id { color: #7f91a1; }
+[data-theme="dark"] .modal-foot { background: #17222d; border-top-color: #2d3a47; }
+[data-theme="dark"] .problem-crumb { background: #18232e; border-bottom-color: #2d3a47; color: #8fa1b1; }
+[data-theme="dark"] .crumb-code { color: #b9c9d6; }
+[data-theme="dark"] .crumb-sep { color: #4d5d6b; }
+[data-theme="dark"] .problem-hero { background: linear-gradient(115deg, #3b2436 0%, #292344 30%, #1c303f 62%, #1d3529 100%); }
+[data-theme="dark"] .problem-title { color: #e8f0f7; }
+[data-theme="dark"] .problem-code,
+[data-theme="dark"] .info-code,
+[data-theme="dark"] .list-card-num { color: #e28ec5; }
+[data-theme="dark"] .stat-cell span,
+[data-theme="dark"] .section-note,
+[data-theme="dark"] .muted,
+[data-theme="dark"] .solution-empty,
+[data-theme="dark"] .solution-hidden,
+[data-theme="dark"] .link-host { color: #8497a7; }
+[data-theme="dark"] .stat-cell b,
+[data-theme="dark"] .info-row b,
+[data-theme="dark"] .progress-line b { color: #d6e3ee; }
+[data-theme="dark"] .problem-nav { border-top-color: #2d3a47; }
+[data-theme="dark"] .problem-section-head { background: #1d2935; border-bottom-color: #2d3a47; }
+[data-theme="dark"] .answer-card .problem-section-head { background: linear-gradient(90deg, #1a2b3d, #1c2a38); }
+[data-theme="dark"] .answer-choice:hover { background: #243849; border-color: #4d87b5; }
+[data-theme="dark"] .answer-choice.selected { background: #1b3b55; border-color: var(--blue); color: #9bd4ff; }
+[data-theme="dark"] .answer-fill { color: #e4edf5; }
+[data-theme="dark"] .answer-fill-no,
+[data-theme="dark"] .answer-hint,
+[data-theme="dark"] .answer-type-hint { color: #8fa1b1; }
+[data-theme="dark"] .answer-type-hint code { background: #25313e; color: #a9bbc9; }
+[data-theme="dark"] .answer-verdict.ok { background: #163428; color: #79d9a6; border-color: #2d6149; }
+[data-theme="dark"] .answer-verdict.bad { background: #3a2b18; color: #eec078; border-color: #6b5228; }
+[data-theme="dark"] .detail-link { background: #183047; color: #8ccdfa; border-color: #2b5876; }
+[data-theme="dark"] .detail-link:hover { background: #203d57; }
+[data-theme="dark"] .info-row { color: #8fa1b1; }
+[data-theme="dark"] .status-text.none { color: #8497a7; }
+[data-theme="dark"] .status-pill { background: #202c38; border-color: #33414f; color: #8497a7; }
+[data-theme="dark"] .status-pill.none.active { background: #2b3845; border-color: #4c5c6b; color: #c2d1de; }
+[data-theme="dark"] .status-pill.failed.active { background: #3a2b18; border-color: #6b5228; color: #eec078; }
+[data-theme="dark"] .status-pill.passed.active { background: #163428; border-color: #2d6149; color: #79d9a6; }
+[data-theme="dark"] .info-actions { border-top-color: #2d3a47; }
+[data-theme="dark"] .problem-tag { background: #153a38; color: #6fd8c8; }
+[data-theme="dark"] .problem-tag:hover { background: #1d4c48; }
+[data-theme="dark"] .my-tag-chip { background: #36290f; color: #e9b45c; border-color: #5c4620; }
+[data-theme="dark"] .my-tag-del { color: #b48b46; }
+[data-theme="dark"] .state-btn.active-pass { background: #163428; border-color: #2d6149; color: #79d9a6; }
+[data-theme="dark"] .state-btn.active-fail { background: #3a2b18; border-color: #6b5228; color: #eec078; }
+
+/* Markdown / 公式 / 代码 */
+[data-theme="dark"] .md-body { color: #cfdae4; }
+[data-theme="dark"] .md-body h1,
+[data-theme="dark"] .md-body h2,
+[data-theme="dark"] .md-body h3,
+[data-theme="dark"] .md-body h4 { color: #e8f0f7; }
+[data-theme="dark"] .md-body strong { color: #f2f7fb; }
+[data-theme="dark"] .md-body li::marker { color: #6cbaf5; }
+[data-theme="dark"] .md-body hr { border-top-color: #33414f; }
+[data-theme="dark"] .md-body code { background: #24323f; border-color: #354452; color: #f09a8a; }
+[data-theme="dark"] .md-body pre { background: #151e28; border-color: #2b3845; box-shadow: none; }
+[data-theme="dark"] .md-body pre code { color: #cbd8e4; }
+[data-theme="dark"] .md-body blockquote { background: #182733; border-left-color: #4d8fbd; color: #a9c2d4; }
+[data-theme="dark"] .md-body table { border-color: #2e3b48; }
+[data-theme="dark"] .md-body th,
+[data-theme="dark"] .md-body td { border-bottom-color: #2e3b48; }
+[data-theme="dark"] .md-body th { background: #202d3a; color: #d3e0eb; }
+[data-theme="dark"] .md-body tbody tr:nth-child(even) { background: #1d2834; }
+[data-theme="dark"] .md-body img { border-color: #31404d; background: #fff; }
+[data-theme="dark"] .md-body .katex-display { background: linear-gradient(135deg, #1b2733, #1a2530); border-color: #2b3b48; }
+[data-theme="dark"] .md-body .katex-display > .katex { color: #e8f0f7; }
+[data-theme="dark"] .md-body details { background: #18232e; border-color: #2e3c49; }
+[data-theme="dark"] .md-body details > summary { background: #1d2c39; color: #7cc0f0; }
+[data-theme="dark"] .md-body details > summary:hover { background: #25394a; }
+[data-theme="dark"] .hljs { color: #d6e0e9; background: transparent; }
+[data-theme="dark"] .hljs-keyword,
+[data-theme="dark"] .hljs-selector-tag,
+[data-theme="dark"] .hljs-literal,
+[data-theme="dark"] .hljs-type { color: #ff7b72; }
+[data-theme="dark"] .hljs-string,
+[data-theme="dark"] .hljs-doctag,
+[data-theme="dark"] .hljs-regexp { color: #a5d6ff; }
+[data-theme="dark"] .hljs-title,
+[data-theme="dark"] .hljs-title.function_,
+[data-theme="dark"] .hljs-section { color: #d2a8ff; }
+[data-theme="dark"] .hljs-number,
+[data-theme="dark"] .hljs-symbol,
+[data-theme="dark"] .hljs-attr { color: #79c0ff; }
+[data-theme="dark"] .hljs-comment,
+[data-theme="dark"] .hljs-quote { color: #7d8f9e; font-style: italic; }
+[data-theme="dark"] .hljs-variable,
+[data-theme="dark"] .hljs-template-variable { color: #ffa657; }
+
+/* 编辑器 */
+[data-theme="dark"] .form-label,
+[data-theme="dark"] .attachment-title,
+[data-theme="dark"] .attach-hint,
+[data-theme="dark"] .editor-help { color: #8fa1b1; }
+[data-theme="dark"] .form-label .req { color: #f08d80; }
+[data-theme="dark"] .md-textarea { color: #d6e2ec; }
+[data-theme="dark"] .tool-btn { background: #202c38; border-color: #33414f; color: #a9bbc9; }
+[data-theme="dark"] .tool-btn:hover { background: #283b4a; border-color: #477a99; color: var(--blue); }
+[data-theme="dark"] .tag-edit-chip { background: #153a38; color: #6fd8c8; }
+[data-theme="dark"] .attachment-item { background: #202c38; border-color: #33414f; }
+
+/* 题单广场 / 比赛 */
+[data-theme="dark"] .plaza-cat { background: #1a2d3a; border-color: #2c4a5d; color: #9dcbee; }
+[data-theme="dark"] .plaza-cat span { color: #7f9cb0; }
+[data-theme="dark"] .plaza-cat.teal { background: #17332f; border-color: #2c544d; color: #7bd4c2; }
+[data-theme="dark"] .plaza-cat.green { background: #1b3326; border-color: #315140; color: #8fd6a4; }
+[data-theme="dark"] .plaza-cat.amber { background: #332a1b; border-color: #54472d; color: #e0bd7c; }
+[data-theme="dark"] .list-card-title { color: #74bdf3; }
+[data-theme="dark"] .list-card-foot,
+[data-theme="dark"] .list-card-ring span { color: #7f91a1; }
+[data-theme="dark"] .list-card:hover { border-color: #3a6d8e; }
+[data-theme="dark"] .page-crumb { color: #8fa1b1; }
+[data-theme="dark"] .table-link { color: #6cbaf5; }
+[data-theme="dark"] .mini-bar,
+[data-theme="dark"] .wide-bar { background: #2b3845; }
+[data-theme="dark"] .progress-line { color: #8fa1b1; }
+[data-theme="dark"] .contest-row:hover { background: #1e2b37; }
+[data-theme="dark"] .contest-dot { background: #4a5b69; }
+[data-theme="dark"] .contest-row-main b { color: #7cbdf0; }
+[data-theme="dark"] .contest-row-time,
+[data-theme="dark"] .contest-row-num,
+[data-theme="dark"] .contest-row-organizer { color: #7f91a1; }
+[data-theme="dark"] .contest-badge.cat { background: #24313e; color: #a9bbc9; }
+[data-theme="dark"] .contest-state { color: #8497a7; }
+[data-theme="dark"] .countdown { color: #8fa1b1; }
+[data-theme="dark"] .contest-letter { background: #202c38; border-color: #33414f; color: #6cbaf5; }
+[data-theme="dark"] .contest-mode-note { background: #332a1b; border-color: #54472d; color: #d6b372; }
+[data-theme="dark"] .contest-mode-note b { color: #eec078; }
+[data-theme="dark"] .picker-item { color: #a9bbc9; }
+[data-theme="dark"] .picker-code { color: #7f91a1; }
+[data-theme="dark"] .mark-pass { color: #57c98b; }
+[data-theme="dark"] .mark-fail { color: #f08d80; }

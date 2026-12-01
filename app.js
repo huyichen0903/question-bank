@@ -915,8 +915,9 @@
       img.setAttribute('title', '点击放大');
       // 行内公式图：段落里还有别的文字时按行内小图显示，否则当作题图块级显示
       var p = img.parentElement;
-      var solo = p && p.tagName === 'P' && p.childElementCount === 1 &&
-        !(p.textContent || '').replace(/\s/g, '');
+      var inFigRow = !!(img.closest && img.closest('.fig-row'));
+      var solo = inFigRow || (p && p.tagName === 'P' && p.childElementCount === 1 &&
+        !(p.textContent || '').replace(/\s/g, ''));
       if (!solo) {
         img.classList.add('eq-img');
         img.removeAttribute('title');
@@ -1381,11 +1382,11 @@
     var plotLeft = 26, plotTop = 12, plotH = 116, plotW = 582, step = plotW / days.length;
     var bw = Math.max(4, step * 0.5);
     var svg = '<svg viewBox="0 0 620 150" xmlns="http://www.w3.org/2000/svg">';
-    svg += '<line x1="26" y1="12" x2="608" y2="12" stroke="#eef1f3"/>' +
-      '<line x1="26" y1="70" x2="608" y2="70" stroke="#eef1f3"/>' +
-      '<line x1="26" y1="128" x2="608" y2="128" stroke="#dde3e8"/>' +
-      '<text x="2" y="17" font-size="10" fill="#a1adb6">' + max + '</text>' +
-      '<text x="10" y="132" font-size="10" fill="#a1adb6">0</text>';
+    svg += '<line x1="26" y1="12" x2="608" y2="12" style="stroke:var(--chart-grid)"/>' +
+      '<line x1="26" y1="70" x2="608" y2="70" style="stroke:var(--chart-grid)"/>' +
+      '<line x1="26" y1="128" x2="608" y2="128" style="stroke:var(--chart-axis)"/>' +
+      '<text x="2" y="17" font-size="10" style="fill:var(--chart-label)">' + max + '</text>' +
+      '<text x="10" y="132" font-size="10" style="fill:var(--chart-label)">0</text>';
     var cum = 0, pts = [];
     days.forEach(function (k, i) {
       var c = counts[k];
@@ -1393,14 +1394,14 @@
       var x = plotLeft + i * step + (step - bw) / 2;
       var h = Math.max(1, c / max * plotH);
       svg += '<rect x="' + x.toFixed(1) + '" y="' + (plotTop + plotH - h).toFixed(1) +
-        '" width="' + bw.toFixed(1) + '" height="' + h.toFixed(1) + '" rx="2" fill="#6fb1e2"/>';
+        '" width="' + bw.toFixed(1) + '" height="' + h.toFixed(1) + '" rx="2" style="fill:var(--chart-bar)"/>';
       pts.push((x + bw / 2).toFixed(1) + ',' + (plotTop + plotH - (total ? cum / total * plotH : 0)).toFixed(1));
       if (i % 3 === 0 || i === 13) {
-        svg += '<text x="' + (x + bw / 2).toFixed(1) + '" y="144" font-size="9" fill="#a1adb6" text-anchor="middle">' + k.slice(5) + '</text>';
+        svg += '<text x="' + (x + bw / 2).toFixed(1) + '" y="144" font-size="9" style="fill:var(--chart-label)" text-anchor="middle">' + k.slice(5) + '</text>';
       }
     });
-    svg += '<polyline points="' + pts.join(' ') + '" fill="none" stroke="#c25cc9" stroke-width="2"/>';
-    if (!total) svg += '<text x="316" y="72" font-size="12" fill="#b7c1c9" text-anchor="middle">暂无练习记录，去题库刷几道题吧</text>';
+    svg += '<polyline points="' + pts.join(' ') + '" fill="none" style="stroke:var(--chart-line)" stroke-width="2"/>';
+    if (!total) svg += '<text x="316" y="72" font-size="12" style="fill:var(--chart-label)" text-anchor="middle">暂无练习记录，去题库刷几道题吧</text>';
     svg += '</svg>';
     $('#statsChart').innerHTML = svg;
   }
@@ -2747,6 +2748,13 @@
   }
 
   function bindEvents() {
+    $('#btnTheme').addEventListener('click', function () {
+      var cur = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
+      var next = cur === 'dark' ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', next);
+      try { localStorage.setItem('qb_theme', next); } catch (e) { /* ignore */ }
+      toast(next === 'dark' ? '已切换到深色模式' : '已切换到浅色模式');
+    });
     $('#btnHome').addEventListener('click', function () {
       closeModal();
       switchView('home');
