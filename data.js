@@ -9573,7 +9573,7 @@
       "source": "九创数学家庭作业20260922",
       "difficulty": "未评级",
       "link": "",
-      "content": "综合探究\n\n如图，在扇形$OMN$中，![f](math9a/mat_09a_ud922/image87.png)是![f](math9a/mat_09a_ud922/image88.png)上异于![f](math9a/mat_09a_ud922/image89.png)的动点，过点![f](math9a/mat_09a_ud922/image69.png)作![f](math9a/mat_09a_ud922/image90.png)于点![f](math9a/mat_09a_ud922/image35.png)，作![f](math9a/mat_09a_ud922/image91.png)于点![f](math9a/mat_09a_ud922/image36.png)，连接$BC$，点![f](math9a/mat_09a_ud922/image92.png)在线段$BC$上，且![f](math9a/mat_09a_ud922/image93.png)．\n\n(1)求证：四边形![f](math9a/mat_09a_ud922/image94.png)是平行四边形．\n\n![f](math9a/mat_09a_ud922/image95.png)(2)当点![f](math9a/mat_09a_ud922/image69.png)在![f](math9a/mat_09a_ud922/image88.png)上运动时，在![f](math9a/mat_09a_ud922/image96.png)中，是否存在长度不变的线段？若存在，请求出该线段的长度；若不存在，请说明理由．\n\n(3)求证：![f](math9a/mat_09a_ud922/image97.png)是定值．\n\n![f](math9a/mat_09a_ud922/image98.png)第3章圆\n\n一、单选题",
+      "content": "综合探究\n\n如图，在扇形$OMN$中，![f](math9a/mat_09a_ud922/image87.png)是![f](math9a/mat_09a_ud922/image88.png)上异于![f](math9a/mat_09a_ud922/image89.png)的动点，过点![f](math9a/mat_09a_ud922/image69.png)作![f](math9a/mat_09a_ud922/image90.png)于点![f](math9a/mat_09a_ud922/image35.png)，作![f](math9a/mat_09a_ud922/image91.png)于点![f](math9a/mat_09a_ud922/image36.png)，连接$BC$，点![f](math9a/mat_09a_ud922/image92.png)在线段$BC$上，且![f](math9a/mat_09a_ud922/image93.png)．\n\n(1)求证：四边形![f](math9a/mat_09a_ud922/image94.png)是平行四边形．\n\n![f](math9a/mat_09a_ud922/image95.png)(2)当点![f](math9a/mat_09a_ud922/image69.png)在![f](math9a/mat_09a_ud922/image88.png)上运动时，在![f](math9a/mat_09a_ud922/image96.png)中，是否存在长度不变的线段？若存在，请求出该线段的长度；若不存在，请说明理由．\n\n(3)求证：![f](math9a/mat_09a_ud922/image97.png)是定值．",
       "solution": "140或60",
       "tags": [
         "圆的概念",
@@ -9801,7 +9801,7 @@
       "source": "九创数学家庭作业20260922",
       "difficulty": "未评级",
       "link": "",
-      "content": "已知![f](math9a/mat_09a_ud922/image56.png)内接于![f](math9a/mat_09a_ud922/image4.png)，![f](math9a/mat_09a_ud922/image57.png)于点D，如果![f](math9a/mat_09a_ud922/image58.png)，那么![f](math9a/mat_09a_ud922/image59.png)的度数为（     ）\n\nA．$16$ B．$32$ C．$16$或$164$ D．$32$或$148$\n\n二、填空题",
+      "content": "已知![f](math9a/mat_09a_ud922/image56.png)内接于![f](math9a/mat_09a_ud922/image4.png)，![f](math9a/mat_09a_ud922/image57.png)于点D，如果![f](math9a/mat_09a_ud922/image58.png)，那么![f](math9a/mat_09a_ud922/image59.png)的度数为（     ）\n\nA．$16$ B．$32$ C．$16$或$164$ D．$32$或$148$",
       "solution": "",
       "tags": [
         "圆的概念"
@@ -9935,7 +9935,7 @@
       "difficulty": "未评级",
       "link": "",
       "content": "如下图，在一个大圆盘中，镶嵌着四个大小一样的小圆盘．已知大、小圆盘的直径都是整厘米数，涂色部分的面积为$7m$，求大、小圆盘的半径．\n\n![f](math9a/mat_09a_ud922/image85.png)",
-      "solution": "解：设大圆盘的直径为$d$，小圆盘的直径为$d$，根据题意，得![f](math9a/mat_09a_ud922/image136.png)，即$d$，\n\n分解因式，得$d$．\n\n![f](math9a/mat_09a_ud922/image139.png)均为整数，\n\n![f](math9a/mat_09a_ud922/image140.png)均为整数．\n\n又![f](math9a/mat_09a_ud922/image141.png)和$d$的奇偶性相同，\n\n![f](math9a/mat_09a_ud922/image143.png)解得$d$\n\n![f](math9a/mat_09a_ud922/image145.png)，\n\n![f](math9a/mat_09a_ud922/image146.png)大、小圆盘的半径分别为4cm和1.5cm．",
+      "solution": "解：设大圆盘的直径为$d$，小圆盘的直径为$d$，根据题意，得![f](math9a/mat_09a_ud922/image136.png)，即$d$，\n\n分解因式，得$d$．\n\n![f](math9a/mat_09a_ud922/image139.png)均为整数，\n\n![f](math9a/mat_09a_ud922/image140.png)均为整数．\n\n又![f](math9a/mat_09a_ud922/image141.png)和$d$的奇偶性相同，\n\n![f](math9a/mat_09a_ud922/image143.png)解得$d$\n\n![f](math9a/mat_09a_ud922/image145.png)，\n\n∴大、小圆盘的半径分别为4cm和1.5cm．",
       "tags": [
         "圆的概念"
       ],
@@ -9992,7 +9992,7 @@
       "difficulty": "未评级",
       "link": "",
       "content": "综合探究\n\n如图，在扇形$OMN$中，![f](math9a/mat_09a_ud922/image87.png)是![f](math9a/mat_09a_ud922/image88.png)上异于![f](math9a/mat_09a_ud922/image89.png)的动点，过点![f](math9a/mat_09a_ud922/image69.png)作![f](math9a/mat_09a_ud922/image90.png)于点![f](math9a/mat_09a_ud922/image35.png)，作![f](math9a/mat_09a_ud922/image91.png)于点![f](math9a/mat_09a_ud922/image36.png)，连接$BC$，点![f](math9a/mat_09a_ud922/image92.png)在线段$BC$上，且![f](math9a/mat_09a_ud922/image93.png)．\n\n![f](math9a/mat_09a_ud922/image95.png)\n\n(1)求证：四边形![f](math9a/mat_09a_ud922/image94.png)是平行四边形．\n\n(2)当点![f](math9a/mat_09a_ud922/image69.png)在![f](math9a/mat_09a_ud922/image88.png)上运动时，在![f](math9a/mat_09a_ud922/image96.png)中，是否存在长度不变的线段？若存在，请求出该线段的长度；若不存在，请说明理由．\n\n(3)求证：![f](math9a/mat_09a_ud922/image97.png)是定值．",
-      "solution": "(1)证明：如图，连接$OA$交$BC$于点$F$．\n\n![f](math9a/mat_09a_ud922/image163.png)![f](math9a/mat_09a_ud922/image164.png)，\n\n![f](math9a/mat_09a_ud922/image165.png)，\n\n![f](math9a/mat_09a_ud922/image146.png)四边形![f](math9a/mat_09a_ud922/image166.png)是矩形，\n\n![f](math9a/mat_09a_ud922/image167.png)．\n\n![f](math9a/mat_09a_ud922/image168.png)，\n\n![f](math9a/mat_09a_ud922/image169.png)，\n\n![f](math9a/mat_09a_ud922/image170.png)，\n\n![f](math9a/mat_09a_ud922/image146.png)四边形![f](math9a/mat_09a_ud922/image94.png)是平行四边形．\n\n(2)存在，1；\n\n(3)证明：如图，过点﻿A﻿作﻿AH⊥BC﻿于点﻿H﻿．\n\n![f](math9a/mat_09a_ud922/image171.png)\n\n设![f](math9a/mat_09a_ud922/image172.png)，则![f](math9a/mat_09a_ud922/image173.png)．\n\n由![f](math9a/mat_09a_ud922/image174.png)，得![f](math9a/mat_09a_ud922/image175.png)，\n\n![f](math9a/mat_09a_ud922/image176.png)．\n\n![f](math9a/mat_09a_ud922/image177.png)，\n\n![f](math9a/mat_09a_ud922/image178.png)，\n\n![f](math9a/mat_09a_ud922/image179.png)，\n\n![f](math9a/mat_09a_ud922/image180.png)是定值．",
+      "solution": "(1)证明：如图，连接$OA$交$BC$于点$F$．\n\n![f](math9a/mat_09a_ud922/image163.png)![f](math9a/mat_09a_ud922/image164.png)，\n\n![f](math9a/mat_09a_ud922/image165.png)，\n\n∴四边形![f](math9a/mat_09a_ud922/image166.png)是矩形，\n\n![f](math9a/mat_09a_ud922/image167.png)．\n\n![f](math9a/mat_09a_ud922/image168.png)，\n\n![f](math9a/mat_09a_ud922/image169.png)，\n\n![f](math9a/mat_09a_ud922/image170.png)，\n\n∴四边形![f](math9a/mat_09a_ud922/image94.png)是平行四边形．\n\n(2)存在，1；\n\n(3)证明：如图，过点﻿A﻿作﻿AH⊥BC﻿于点﻿H﻿．\n\n![f](math9a/mat_09a_ud922/image171.png)\n\n设![f](math9a/mat_09a_ud922/image172.png)，则![f](math9a/mat_09a_ud922/image173.png)．\n\n由![f](math9a/mat_09a_ud922/image174.png)，得![f](math9a/mat_09a_ud922/image175.png)，\n\n![f](math9a/mat_09a_ud922/image176.png)．\n\n![f](math9a/mat_09a_ud922/image177.png)，\n\n![f](math9a/mat_09a_ud922/image178.png)，\n\n![f](math9a/mat_09a_ud922/image179.png)，\n\n![f](math9a/mat_09a_ud922/image180.png)是定值．",
       "tags": [
         "圆的概念",
         "扇形面积",
