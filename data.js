@@ -2,8 +2,8 @@
 /* 九创数学九上二次函数作业题库，题号规范见 README.txt */
 (function () {
   window.QUESTION_BANK = {
-  "version": 6,
-  "exportedAt": "2026-11-30T12:58:50.787Z",
+  "version": 7,
+  "exportedAt": "2026-12-05T07:32:44.556Z",
   "questions": [
     {
       "id": "MAT_09A_U35_001",
@@ -13134,6 +13134,2067 @@
       "images": [],
       "createdAt": "2026-11-30T12:05:31.126Z",
       "updatedAt": "2026-11-30T12:05:31.126Z"
+    },
+    {
+      "id": "MAT_09A_U37HW_001",
+      "code": "MAT_09A_U37HW_001",
+      "subject": "数学",
+      "kind": "text",
+      "title": "选择题",
+      "source": "九创数学第37课时 二次函数的图象与性质2 家庭作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "函数 $y=2x^2+2$ 与 $y=2x^2$ 的图象的不同之处是\n\nA．对称轴　　B．开口方向　　C．顶点　　D．形状\n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u37hw/p01.jpg)\n\n</details>",
+      "solution": "【官方解析】\n\n<details><summary>展开查看</summary>\n\n【解答】解：y＝2x2+2 与y＝2x2，\na＝2，b＝0，\n对称轴都是y 轴，开口方向都向上，形状相同，\ny＝2x2+2 的顶点坐标是（0，2），\ny＝2x2 的顶点坐标是（0，0），\n故选：C．\n\n</details>",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质2"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z",
+      "qtype": "choice",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "id": "MAT_09A_U37HW_002",
+      "code": "MAT_09A_U37HW_002",
+      "subject": "数学",
+      "kind": "text",
+      "title": "选择题",
+      "source": "九创数学第37课时 二次函数的图象与性质2 家庭作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "在同一平面直角坐标系中，一次函数 $y=kx-1$ 与二次函数 $y=kx^2+3$ 的大致图象可以是\n\nA．抛物线开口向下，顶点在 $y$ 轴正半轴；直线上升，与 $y$ 轴交于负半轴　　B．抛物线开口向上，顶点在 $y$ 轴负半轴；直线上升，与 $y$ 轴交于负半轴　　C．抛物线开口向下，顶点在 $y$ 轴正半轴；直线下降，与 $y$ 轴交于负半轴　　D．抛物线开口向下，顶点在 $y$ 轴正半轴；直线下降，与 $y$ 轴交于正半轴\n\n<div class=\"fig-row\"><img src=\"math9a/mat_09a_u37hw/figs/p01_q02_x29.jpg\" alt=\"本题配图\"><img src=\"math9a/mat_09a_u37hw/figs/p01_q02_x30.jpg\" alt=\"本题配图\"><img src=\"math9a/mat_09a_u37hw/figs/p01_q02_x31.jpg\" alt=\"本题配图\"><img src=\"math9a/mat_09a_u37hw/figs/p01_q02_x32.jpg\" alt=\"本题配图\"></div>\n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u37hw/p01.jpg)\n\n</details>",
+      "solution": "【官方解析】\n\n<details><summary>展开查看</summary>\n\n【解答】解：由一次函数y＝kx﹣1 可知，直线与y 轴的交点为（0，﹣1），由二次函数y＝kx2+3 可知，抛物线与\ny 轴的交点为（0，3），\n故选项B、D 不可能；\nA、由抛物线可知，k＜0，由直线可知，k＞0，故选项A 不可能；\nC、由抛物线可知，k＜0，由直线可知，k＜0，故选项C 有可能；\n故选：C．\n\n</details>",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质2"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z",
+      "qtype": "choice",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "id": "MAT_09A_U37HW_003",
+      "code": "MAT_09A_U37HW_003",
+      "subject": "数学",
+      "kind": "text",
+      "title": "选择题",
+      "source": "九创数学第37课时 二次函数的图象与性质2 家庭作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "已知坐标平面上有一直线 $L$，其方程为 $y+2=0$，且 $L$ 与二次函数 $y=3x^2+a$ 的图形相交于 $A$、$B$ 两点，与二次函数 $y=-2x^2+b$ 的图形相交于 $C$、$D$ 两点，其中 $a$、$b$ 为整数。若 $AB=2$，$CD=4$，则 $a+b$ 之值为何？\n\nA．1　　B．9　　C．16　　D．24\n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u37hw/p01.jpg)\n\n</details>",
+      "solution": "【官方解析】\n\n<details><summary>展开查看</summary>\n\n【解答】解：如图，\n∵AB＝2，CD＝4，抛物线关于y 轴对称，\n可得A（1，﹣2），C（2，﹣2），\n分别代入y＝3x2+a，y＝﹣2x2+b 可得a＝﹣5，b＝6，\n∴a+b＝1，\n故选：A．\n\n</details>",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质2"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z",
+      "qtype": "choice",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "id": "MAT_09A_U37HW_004",
+      "code": "MAT_09A_U37HW_004",
+      "subject": "数学",
+      "kind": "text",
+      "title": "选择题",
+      "source": "九创数学第37课时 二次函数的图象与性质2 家庭作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "已知二次函数 $y=-2x^2+c$，如果当 $m \\leq x \\leq m+2 \\leq 0$ 时，$p \\leq y \\leq q$，则下列说法正确的是\n\nA．$q-p$ 有最大值，也有最小值　　B．$q-p$ 有最大值，没有最小值　　C．$q-p$ 没有最大值，有最小值　　D．$q-p$ 没有最大值，也没有最小值\n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u37hw/p01.jpg)\n\n</details>",
+      "solution": "【官方解析】\n\n<details><summary>展开查看</summary>\n\n【解答】解：∵二次函数y＝﹣2x2+c．\n∴开口向下，对称轴为x＝0，\n当x≤0 时，y 随x 增大而增大．\n∴q﹣p＝y＝﹣2（m+2）2+c+2m2﹣c＝﹣4m﹣4．\n∵a＝﹣4＜0，\n∴一次函数下降趋势．\n∵m+2≤0．\n∴q﹣p 有最小值，没有最大值．\n\n故选：C．\n二．填空题（共3 小题）\n\n</details>",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质2"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z",
+      "qtype": "choice",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "id": "MAT_09A_U37HW_005",
+      "code": "MAT_09A_U37HW_005",
+      "subject": "数学",
+      "kind": "text",
+      "title": "填空题",
+      "source": "九创数学第37课时 二次函数的图象与性质2 家庭作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "抛物线 $y=-3x^2+6$ 的对称轴是______。\n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u37hw/p01.jpg)\n\n</details>",
+      "solution": "【官方解析】\n\n<details><summary>展开查看</summary>\n\n【解答】解：∵抛物线y＝﹣3x2+6，\n∴对称轴为直线x＝0，\n∴对称轴为y 轴\n故答案为：y 轴．\n\n</details>",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质2"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z",
+      "qtype": "fill",
+      "answer": [
+        "y 轴"
+      ]
+    },
+    {
+      "id": "MAT_09A_U37HW_006",
+      "code": "MAT_09A_U37HW_006",
+      "subject": "数学",
+      "kind": "text",
+      "title": "填空题",
+      "source": "九创数学第37课时 二次函数的图象与性质2 家庭作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "对于二次函数 $y=-2x^2+5$，当 $-2<x \\leq 1$ 时，$y$ 的取值范围是______。\n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u37hw/p01.jpg)\n\n</details>",
+      "solution": "【官方解析】\n\n<details><summary>展开查看</summary>\n\n【解答】解：∵二次函数y＝﹣2x2+5，\n∴该函数图象开口向下，当x＞0 时，y 随x 的增大而减小，当x＜0 时，y 随x 的增大而增大，当x＝0 时，取得\n最大值5，\n∴当x＝﹣2 时，y＝﹣3，当x＝0 时，y＝5，当x＝1 时，y＝3，\n∴当﹣2＜x≤1 时，y 的取值范围是﹣3＜y≤5，\n故答案为：﹣3＜y≤5．\n\n</details>",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质2"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z",
+      "qtype": "fill",
+      "answer": [
+        "﹣3＜y≤5"
+      ]
+    },
+    {
+      "id": "MAT_09A_U37HW_007",
+      "code": "MAT_09A_U37HW_007",
+      "subject": "数学",
+      "kind": "text",
+      "title": "填空题",
+      "source": "九创数学第37课时 二次函数的图象与性质2 家庭作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "已知抛物线 $y=\\frac{1}{4}x^2+1$ 具有如下性质：该抛物线上任意一点到定点 $F(0,2)$ 的距离与到 $x$ 轴的距离始终相等。如图，点 $M$ 的坐标为 $(\\sqrt{3},3)$，$P$ 是抛物线 $y=\\frac{1}{4}x^2+1$ 上一个动点，则 $\\triangle PMF$ 周长的最小值是______。\n\n<div class=\"fig-row\"><img src=\"math9a/mat_09a_u37hw/figs/p01_q07_x33.jpg\" alt=\"本题配图\"></div>\n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u37hw/p01.jpg)\n\n</details>",
+      "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质2"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z"
+    },
+    {
+      "id": "MAT_09A_U37HW_008",
+      "code": "MAT_09A_U37HW_008",
+      "subject": "数学",
+      "kind": "text",
+      "title": "解答题",
+      "source": "九创数学第37课时 二次函数的图象与性质2 家庭作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "如图，在平面直角坐标系 $xOy$ 中，一抛物线的顶点坐标是 $(0,1)$，且过点 $(-2,2)$，平行四边形 $OABC$ 的顶点 $A$、$B$ 在此抛物线上，$AB$ 与 $y$ 轴相交于点 $M$。已知点 $C$ 的坐标是 $(-4,0)$，点 $Q(x,y)$ 是抛物线上任意一点。\n(1) 求此抛物线的解析式及点 $M$ 的坐标；\n(2) 在 $x$ 轴上有一点 $P(t,0)$，若 $PQ \\parallel CM$，试用 $x$ 的代数式表示 $t$；\n(3) 在抛物线上是否存在点 $Q$，使得 $\\triangle BAQ$ 的面积是 $\\triangle BMC$ 的面积的 $2$ 倍？若存在，求此时点 $Q$ 的坐标。\n\n<div class=\"fig-row\"><img src=\"math9a/mat_09a_u37hw/figs/p01_q08_x34.jpg\" alt=\"本题配图\"></div>\n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u37hw/p01.jpg)\n\n</details>",
+      "solution": "【官方解析】\n\n<details><summary>展开查看</summary>\n\n【解答】解：（1）∵抛物线的顶点坐标是（0，1），且过点（﹣2，2），\n故设其解析式为y＝ax2+1，\n则有：2＝（﹣2）2×a+1，\n得a＝\n，\n∴此抛物线的解析式为：y＝\nx2+1，\n∵四边形OABC 是平行四边形，\n∴AB＝OC＝4，AB∥OC，\n又∵y 轴是抛物线的对称轴，\n∴点A 与B 是抛物线上关于y 轴的对称点，\n则MA＝MB＝2，\n即点A 的横坐标是2，\n则其纵坐标y＝\n×22+1＝2，\n即点A（2，2），\n故点M（0，2）．\n（2）作QH⊥x 轴，交x 轴于点H．\n则∠QHP＝∠MOC＝90°，\n∵PQ∥CM，\n∴∠QPH＝∠MCO，\n∴△PQH∽△CMO，\n∴\n，\n即\n，\n而y＝\nx2+1，\n∴\n（\nx2+1），\n∴t＝﹣\nx2+x﹣2；\n（3）设△ABQ 的边AB 上的高为h，\n∵S△BCM＝\nBM•OM＝2，\n∴S△ABQ＝2S△BCM＝\nAB×h＝4，\n∴h＝2，\n∴点Q 的纵坐标为4，代入y＝\nx2+1，\n得x＝±2\n，\n∴存在符合条件的点Q，其坐标为（2\n，4），（﹣2\n，4）．\n\n</details>",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质2"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z"
+    },
+    {
+      "id": "MAT_09A_U37HW_009",
+      "code": "MAT_09A_U37HW_009",
+      "subject": "数学",
+      "kind": "text",
+      "title": "解答题",
+      "source": "九创数学第37课时 二次函数的图象与性质2 家庭作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "直线 $l$ 经过 $A(3,0)$、$B(0,3)$ 两点，且与二次函数 $y=x^2+1$ 的图象在第一、二象限内相交于点 $C$、$D$，求：\n(1) 直线 $AB$ 的解析式；\n(2) 抛物线与直线 $AB$ 的交点 $C$、$D$ 坐标；\n(3) $\\triangle AOC$ 的面积；\n(4) 在直线 $CD$ 的下方的抛物线图象上找一点 $P$，使点 $P$、$C$、$D$ 围成的三角形的面积有最大值，并求最大值。\n\n<details><summary>查看原题扫描图（第 2 页）</summary>\n\n![原题第2页](math9a/mat_09a_u37hw/p02.jpg)\n\n</details>",
+      "solution": "【官方解析】\n\n<details><summary>展开查看</summary>\n\n【解答】解：（1）设直线AB 的解析式y＝kx+b，代入A（3，0），B（0，3）得\n，解得\n，\n因此直线AB 的解析式y＝﹣x+3；\n（2）由题意得\n，\n解得：\n，\n，\n因此C 点坐标为（1，2），D 点坐标为（﹣2，5）；\n（3）如图，\n△AOC 的面积＝\n×3×2＝3；\n（4）如图，\n过P 点的直线与直线CD 平行，且与抛物线只有一个交点时，△PCD 的面积最大，\n∵直线BC 为y＝﹣x+3，\n∴设过D 点的直线为y＝﹣x+b，\n则x2+1＝﹣x+b，x2+x+1﹣b＝0，\n△＝1﹣4（1﹣b）＝0，\n解得：b＝\n，y＝﹣x+\n，\n∴x2+x+1﹣\n＝0，\n解得：x＝﹣\n，\n则y＝\n，\n点P 坐标为（﹣\n，\n）；\n∵CD＝\n＝3\n，CD 上的高为（3﹣\n）×\n＝\n，\n∴△PCD 的面积最大为\n×3\n×\n＝\n．\n\n</details>",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质2"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z"
+    },
+    {
+      "id": "MAT_09A_U37HW_010",
+      "code": "MAT_09A_U37HW_010",
+      "subject": "数学",
+      "kind": "text",
+      "title": "解答题",
+      "source": "九创数学第37课时 二次函数的图象与性质2 家庭作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "如图1，$P(m,n)$ 是抛物线 $y=\\frac{x^2}{4}-1$ 上任意一点，$l$ 是过点 $(0,-2)$ 且与 $x$ 轴平行的直线，过点 $P$ 作直线 $PH \\perp l$，垂足为 $H$。\n【探究】\n(1) 填空：当 $m=0$ 时，$OP=$______，$PH=$______；当 $m=4$ 时，$OP=$______，$PH=$______；\n【证明】\n(2) 对任意 $m$、$n$，猜想 $OP$ 与 $PH$ 的大小关系，并证明你的猜想。\n【应用】\n(3) 如图2，已知线段 $AB=6$，端点 $A$、$B$ 在抛物线 $y=\\frac{x^2}{4}-1$ 上滑动，求 $A$、$B$ 两点到直线 $l$ 的距离之和的最小值。\n\n<div class=\"fig-row\"><img src=\"math9a/mat_09a_u37hw/figs/p02_q10_x37.png\" alt=\"本题配图\"></div>\n\n<details><summary>查看原题扫描图（第 2 页）</summary>\n\n![原题第2页](math9a/mat_09a_u37hw/p02.jpg)\n\n</details>",
+      "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质2"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z"
+    },
+    {
+      "id": "MAT_09A_U38CL_001",
+      "code": "MAT_09A_U38CL_001",
+      "subject": "数学",
+      "kind": "text",
+      "title": "选择题",
+      "source": "九创数学第38课时 二次函数的图象与性质3 课堂作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "抛物线 $y=(x-5)^2$ 的顶点坐标是\n\nA．$(0,-5)$　　B．$(-5,0)$　　C．$(5,0)$　　D．$(0,5)$\n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u38cl/p01.jpg)\n\n</details>",
+      "solution": "【官方解析】\n\n<details><summary>展开查看</summary>\n\n【解答】解：∵y＝（x﹣5）2，\n∴抛物线顶点坐标（5，0），\n故选：C．\n\n</details>",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质3"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z",
+      "qtype": "choice",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "id": "MAT_09A_U38CL_002",
+      "code": "MAT_09A_U38CL_002",
+      "subject": "数学",
+      "kind": "text",
+      "title": "选择题",
+      "source": "九创数学第38课时 二次函数的图象与性质3 课堂作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "在平面直角坐标系中，二次函数 $y=a(x-h)^2$（$a\\neq0$）的图象可能是\n\nA．图A　　B．图B　　C．图C　　D．图D\n\n<div class=\"fig-row\"><img src=\"math9a/mat_09a_u38cl/figs/p01_q02_x29.jpg\" alt=\"本题配图\"><img src=\"math9a/mat_09a_u38cl/figs/p01_q02_x30.jpg\" alt=\"本题配图\"><img src=\"math9a/mat_09a_u38cl/figs/p01_q02_x31.jpg\" alt=\"本题配图\"><img src=\"math9a/mat_09a_u38cl/figs/p01_q02_x32.jpg\" alt=\"本题配图\"></div>\n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u38cl/p01.jpg)\n\n</details>",
+      "solution": "【官方解析】\n\n<details><summary>展开查看</summary>\n\n【解答】解：二次函数y＝a（x﹣h）2（a≠0）的顶点坐标为（h，0），它的顶点坐标在x 轴上，\n故选：D．\n\n</details>",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质3"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z",
+      "qtype": "choice",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "id": "MAT_09A_U38CL_003",
+      "code": "MAT_09A_U38CL_003",
+      "subject": "数学",
+      "kind": "text",
+      "title": "选择题",
+      "source": "九创数学第38课时 二次函数的图象与性质3 课堂作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "将抛物线 $y=x^2$ 通过一次平移可得到抛物线 $y=(x+5)^2$，对这一平移过程描述正确的是\n\nA．向上平移5个单位长度　　B．向下平移5个单位长度　　C．向左平移5个单位长度　　D．向右平移5个单位长度\n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u38cl/p01.jpg)\n\n</details>",
+      "solution": "【官方解析】\n\n<details><summary>展开查看</summary>\n\n【解答】解：将抛物线y＝x2 平移得到抛物线y＝（x+5）2，则这个平移过程正确的是向左平移了5 个单位，\n故选：C．\n\n</details>",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质3"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z",
+      "qtype": "choice",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "id": "MAT_09A_U38CL_004",
+      "code": "MAT_09A_U38CL_004",
+      "subject": "数学",
+      "kind": "text",
+      "title": "选择题",
+      "source": "九创数学第38课时 二次函数的图象与性质3 课堂作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "已知二次函数 $y=-(x+h)^2$，当 $x<-3$ 时，$y$ 随 $x$ 增大而增大，当 $x>0$ 时，$y$ 随 $x$ 增大而减小，且 $h$ 满足 $h^2-2h-3=0$，则当 $x=0$ 时，$y$ 的值为\n\nA．$-1$　　B．$1$　　C．$-9$　　D．$9$\n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u38cl/p01.jpg)\n\n</details>",
+      "solution": "【官方解析】\n\n<details><summary>展开查看</summary>\n\n【解答】解：∵h2﹣2h﹣3＝0，\n∴h＝3 或﹣1，\n∵二次函数y＝﹣（x+h）2 的对称轴为x＝﹣h，且二次函数图象开口向下，\n又∵当x＜﹣3 时，y 随x 增大而增大，当x＞0 时，y 随x 增大而减小，\n∴﹣3≤﹣h≤0\n∴h＝3 符合题意，\n∴二次函数为y＝﹣（x+3）2，\n当x＝0 时，y＝﹣9．\n故选：C．\n二．填空题（共3 小题）\n\n</details>",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质3"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z",
+      "qtype": "choice",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "id": "MAT_09A_U38CL_005",
+      "code": "MAT_09A_U38CL_005",
+      "subject": "数学",
+      "kind": "text",
+      "title": "填空题",
+      "source": "九创数学第38课时 二次函数的图象与性质3 课堂作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "已知函数 $y=-(x-1)^2$ 图象上两点 $A(2,y_1)$，$B(a,y_2)$，其中 $a>2$，则 $y_1$ 与 $y_2$ 的大小关系是 $y_1$____$y_2$（填“$<$”、“$>$”或“$=$”）\n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u38cl/p01.jpg)\n\n</details>",
+      "solution": "【官方解析】\n\n<details><summary>展开查看</summary>\n\n【解答】解：∵函数y＝﹣（x﹣1）2，\n∴函数的对称轴是直线x＝1，开口向下，\n∵函数图象上两点A（2，y1），B（a，y2），a＞2，\n∴y1＞y2，\n故答案为：＞．\n\n</details>",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质3"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z"
+    },
+    {
+      "id": "MAT_09A_U38CL_006",
+      "code": "MAT_09A_U38CL_006",
+      "subject": "数学",
+      "kind": "text",
+      "title": "填空题",
+      "source": "九创数学第38课时 二次函数的图象与性质3 课堂作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "已知 $A(-1,y_1)$，$B(-2,y_2)$，$C(3,y_3)$ 三点都在二次函数 $y=-2(x+2)^2$ 的图象上，则 $y_1$，$y_2$，$y_3$ 的大小关系为____\n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u38cl/p01.jpg)\n\n</details>",
+      "solution": "【官方解析】\n\n<details><summary>展开查看</summary>\n\n【解答】解：∵二次函数的解析式为y＝﹣2（x+2）2，\n∴抛物线的对称轴为直线x＝﹣2，\n∵A（﹣1，y1），B（﹣2，y2），C（3，y3），\n∴点B 在直线x＝﹣2 上，点C 离直线x＝﹣2 最远，\n而抛物线开口向下，\n∴y2＞y1＞y3；\n故答案为y2＞y1＞y3．\n\n</details>",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质3"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z",
+      "qtype": "fill",
+      "answer": [
+        "y2＞y1＞y3"
+      ]
+    },
+    {
+      "id": "MAT_09A_U38CL_007",
+      "code": "MAT_09A_U38CL_007",
+      "subject": "数学",
+      "kind": "text",
+      "title": "填空题",
+      "source": "九创数学第38课时 二次函数的图象与性质3 课堂作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "在平面直角坐标系中，二次函数 $y=(x-3)^2$ 图象的顶点为 $A$，与 $y$ 轴交于点 $B$，若在该二次函数图象上取点 $C$，在 $x$ 轴上取点 $D$，使得四边形 $ABCD$ 为平行四边形，则点 $D$ 的坐标为____。\n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u38cl/p01.jpg)\n\n</details>",
+      "solution": "【官方解析】\n\n<details><summary>展开查看</summary>\n\n【解答】解：∵二次函数y＝（x﹣3）2，\n∴该函数的顶点坐标为（3，0），当x＝0 时，y＝9，\n∴点A 的坐标（3，0），点B 的坐标为（0，9），\n∵四边形ABCD 为平行四边形，点C 在二次函数图象上，点D 在x 轴上，\n∴点C（6，9），BC＝AD，\n∴BC＝6，\n∴AD＝6，\n∴点D 的横坐标为：3+6＝9，\n故点D 的坐标为（9，0），\n故答案为：（9，0）．\n三．解答题（共5 小题）\n\n</details>",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质3"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z"
+    },
+    {
+      "id": "MAT_09A_U38CL_008",
+      "code": "MAT_09A_U38CL_008",
+      "subject": "数学",
+      "kind": "text",
+      "title": "解答题",
+      "source": "九创数学第38课时 二次函数的图象与性质3 课堂作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "已知抛物线 $y=a(x+m)^2$ 经过点 $(2,-2)$，且对称轴是过点 $(3,0)$ 且平行于 $y$ 轴的直线。\n（1）此函数的解析式；\n（2）出此抛物线的开口方向、顶点坐标；\n（3）函数有最大值还是最小值？\n（4）把此抛物线向右平移 2 个单位得到的抛物线是什么？\n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u38cl/p01.jpg)\n\n</details>",
+      "solution": "【官方解析】\n\n<details><summary>展开查看</summary>\n\n【解答】解：（1）抛物线的对称轴为直线x＝﹣1．\n（2）填表如下：\nx\n…\n﹣7\n﹣5\n﹣3\n﹣1\n1\n3\n5\n…\ny\n…\n﹣9\n﹣4\n﹣1\n0\n﹣1\n﹣4\n﹣9\n…\n（3）描点作图如下：\n\n</details>",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质3"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z"
+    },
+    {
+      "id": "MAT_09A_U38CL_009",
+      "code": "MAT_09A_U38CL_009",
+      "subject": "数学",
+      "kind": "text",
+      "title": "解答题",
+      "source": "九创数学第38课时 二次函数的图象与性质3 课堂作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "如图，二次函数 $y=(x+2)^2$ 的图象与 $x$ 轴交于点 $A$，与 $y$ 轴交于点 $B$。\n（1）求点 $A$、$B$ 的坐标，并计算 $\\triangle AOB$ 的面积；\n（2）在对称轴上是否存在一点 $P$，使以 $P$、$A$、$O$、$B$ 为顶点的四边形为平行四边形？若存在，求出点 $P$ 的坐标；若不存在，请说明理由。\n\n<div class=\"fig-row\"><img src=\"math9a/mat_09a_u38cl/figs/p01_q09_x33.jpg\" alt=\"本题配图\"></div>\n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u38cl/p01.jpg)\n\n</details>",
+      "solution": "【官方解析】\n\n<details><summary>展开查看</summary>\n\n【解答】解：（1）∵抛物线y＝a（x+m）2 的对称轴是过点（3，0）且平行于y 轴的直线．\n∴m＝﹣3，\n把（2，﹣2）代入得，﹣2＝a（2﹣3）2，\n解得a＝﹣2，\n∴此函数的解析式为y＝﹣2（x﹣3）2；\n（2）由y＝﹣2（x﹣3）2 可知，抛物线开口向下，顶点为（3，0）；\n（3）∵抛物线的开口向下，\n∴函数有最大值为0；\n（4）∵此抛物线向右平移2 个单位，\n∴得到的抛物线是y＝﹣2（x﹣5）2．\n\n</details>",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质3"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z"
+    },
+    {
+      "id": "MAT_09A_U38CL_010",
+      "code": "MAT_09A_U38CL_010",
+      "subject": "数学",
+      "kind": "text",
+      "title": "解答题",
+      "source": "九创数学第38课时 二次函数的图象与性质3 课堂作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "已知：如图，抛物线 $y=ax^2+bx+c$ 的顶点为 $C(1,0)$，且与直线 $l$：$y=x+m$ 交 $y$ 轴于同一点 $B(0,1)$，与直线 $l$ 交于另一点 $A$，$D$ 为抛物线的对称轴与直线 $l$ 的交点，$P$ 为线段 $AB$ 上的一动点（不与点 $A$、$B$ 重合），过点 $P$ 作 $y$ 轴的平行线交抛物线于点 $E$。\n（1）求抛物线和直线 $l$ 的函数解析式，及另一交点 $A$ 的坐标；\n（2）求 $\\triangle ABE$ 的最大面积是多少？\n\n<div class=\"fig-row\"><img src=\"math9a/mat_09a_u38cl/figs/p02_q10_x36.jpg\" alt=\"本题配图\"></div>\n\n<details><summary>查看原题扫描图（第 2 页）</summary>\n\n![原题第2页](math9a/mat_09a_u38cl/p02.jpg)\n\n</details>",
+      "solution": "【官方解析】\n\n<details><summary>展开查看</summary>\n\n【解答】解：（1）当x＝0 时，y＝22＝4，即B 点坐标是（0，4），\n当y＝0 时，（x+2）2＝0，解得x＝﹣2，即A 点坐标是（﹣2，0）；\nS△AOB＝\n|AO|•|BO|＝\n×|﹣2|×|4|＝4；\n（2）y＝（x+2）2 的对称轴是直线x＝﹣2；\n（3）∵以P，A，O，B 为顶点的四边形为平行四边形，\n∴AP＝OB＝4，\n当点P 在点A 的上方时，点P 的坐标为（﹣2，4），\n当点P 在点A 的下方时，点P 的坐标为（﹣2，﹣4），\n综上所述，点P 的坐标为（﹣2，4）或（﹣2，﹣4）时，以P，A，O，B 为顶点的四边形为平行四边形．\n\n</details>",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质3"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z"
+    },
+    {
+      "id": "MAT_09A_U38CL_011",
+      "code": "MAT_09A_U38CL_011",
+      "subject": "数学",
+      "kind": "text",
+      "title": "解答题",
+      "source": "九创数学第38课时 二次函数的图象与性质3 课堂作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "如图，已知一次函数 $y=\\frac{1}{2}x+2$ 的图象与 $x$ 轴交于点 $A$，与二次函数的图象交于 $y$ 轴上的一点 $B$，另一交点为 $D$，二次函数图象的顶点 $C$ 在 $x$ 轴的正半轴上，且 $OC=2$。\n（1）求二次函数的表达式；\n（2）设 $P$ 为 $x$ 轴上的一个动点，当 $\\triangle PBD$ 为直角三角形，且 $Rt\\triangle PBD$ 面积最小时，求点 $P$ 的坐标；\n（3）当 $0\\leq x\\leq 2$ 时，抛物线的一段 $BC$ 上是否存在一点 $Q$，使点 $Q$ 到直线 $AD$ 的距离等于 $\\sqrt{5}$？若存在，请求出此时点 $Q$ 的坐标；若不存在，请说明理由。\n\n<div class=\"fig-row\"><img src=\"math9a/mat_09a_u38cl/figs/p02_q11_x37.jpg\" alt=\"本题配图\"></div>\n\n<details><summary>查看原题扫描图（第 2 页）</summary>\n\n![原题第2页](math9a/mat_09a_u38cl/p02.jpg)\n\n</details>",
+      "solution": "【官方解析】\n\n<details><summary>展开查看</summary>\n\n【解答】解：（1）∵抛物线y＝ax2+bx+c 的顶点为C（1，0），\n∴设此抛物线的解析式为：y＝a（x﹣1）2，\n∵点B（0，1）在此抛物线上，\n∴a＝1，\n∴此抛物线的解析式为：y＝（x﹣1）2＝x2﹣2x+1；\n\n∵直线l：y＝x+m 交y 轴于点B（0，1），\n∴1＝0+m，\n解得：m＝1，\n∴直线l 的函数解析式为y＝x+1；\n联立得：\n，\n解得：\n或\n，\n故点A 的坐标为：（3，4）；\n（2）过点E 作EG⊥y 轴于点G，过点A 作AF⊥EG 于点F，\n设E（x，x2﹣2x+1），\n∴EG＝x，EF＝3﹣x，BG＝1﹣（x2﹣2x+1）＝﹣x2+2x，AF＝4﹣（x2﹣2x+1）＝﹣x2+2x+3，GF＝3，\n∴S△ABE＝S 梯形ABGF﹣S△BEG﹣S△AEF＝\n（BG+AF）•GF﹣\nBG•EG﹣\nEF•AF\n＝\n×[（﹣x2+2x）+（﹣x2+2x+3）]×3﹣\n×（﹣x2+2x）×x﹣\n×（3﹣x）×（﹣x2+2x+3）\n＝﹣\n＝﹣\n（x﹣\n）2+\n，\n∴当x＝\n时，S△ABE 的最大值为：\n，\n∴△ABE 的最大面积是\n；\n（3）存在．\n∵PE∥y 轴，CD∥y 轴，\n∴PE∥CD，\n∴当PE＝CD 时，四边形PECD 为平行四边形，\n∵点D 在直线y＝x+1 上，且点D 的横坐标为1，\n∴点D（1，2），\n∴CD＝2，\n设P（x，x+1），则点E（x，x2﹣2x+1），\n∴PE＝（x+1）﹣（x2﹣2x+1）＝﹣x2+3x＝2，\n即x2﹣3x+2＝0，\n解得：x＝1 或x＝2，\n故点P 的坐标为：（2，3）．\n\n</details>",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质3"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z"
+    },
+    {
+      "id": "MAT_09A_U38HW_001",
+      "code": "MAT_09A_U38HW_001",
+      "subject": "数学",
+      "kind": "text",
+      "title": "选择题",
+      "source": "九创数学第38课时 二次函数的图象与性质3 家庭作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "对于函数 $y=-2(x+1)^2$，下列说法正确的是\n\nA．当 $x>-2$ 时，$y$ 随 $x$ 的增大而减小　　B．当 $x<0$ 时，$y$ 随 $x$ 的增大而增大　　C．当 $x>-1$ 时，$y$ 随 $x$ 的增大而增大　　D．当 $x>-1$ 时，$y$ 随 $x$ 的增大而减小\n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u38hw/p01.jpg)\n\n</details>",
+      "solution": "【官方解析】\n\n<details><summary>展开查看</summary>\n\n【解答】解：函数y＝﹣2（x+1）2 的对称轴为x＝﹣1，则当x＞﹣1 时y 随x 增大而减小，当x＜﹣1 时，y 随x\n增大而增大，故A、B、C 错误，D 正确．\n故选D．\n\n</details>",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质3"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z",
+      "qtype": "choice",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "id": "MAT_09A_U38HW_002",
+      "code": "MAT_09A_U38HW_002",
+      "subject": "数学",
+      "kind": "text",
+      "title": "选择题",
+      "source": "九创数学第38课时 二次函数的图象与性质3 家庭作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "已知二次函数 $y=3(x-a)^2$ 的图象上，当 $x>2$ 时，$y$ 随 $x$ 的增大而增大，则 $a$ 的取值范围是\n\nA．$a<2$　　B．$a\\geq 2$　　C．$a\\leq 2$　　D．$a\\leq -2$\n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u38hw/p01.jpg)\n\n</details>",
+      "solution": "【官方解析】\n\n<details><summary>展开查看</summary>\n\n【解答】解：二次函数y＝3（x﹣a）2 的对称轴为直线x＝a，\n∵当x＞a 时，y 的值随x 值的增大而增大，\n∴a≤2．\n故选：C．\n\n</details>",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质3"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z",
+      "qtype": "choice",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "id": "MAT_09A_U38HW_003",
+      "code": "MAT_09A_U38HW_003",
+      "subject": "数学",
+      "kind": "text",
+      "title": "选择题",
+      "source": "九创数学第38课时 二次函数的图象与性质3 家庭作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "已知二次函数 $y=-(x-h)^2$（$h$ 为常数），当自变量 $x$ 的值满足 $2\\leq x\\leq 5$ 时，与其对应的函数值 $y$ 的最大值为 $-1$，则 $h$ 的值为\n\nA．$3$ 或 $4$　　B．$1$ 或 $6$　　C．$1$ 或 $3$　　D．$4$ 或 $6$\n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u38hw/p01.jpg)\n\n</details>",
+      "solution": "【官方解析】\n\n<details><summary>展开查看</summary>\n\n【解答】解：当h＜2 时，则x＝2 时，函数值y 有最大值，\n故﹣（2﹣h）2＝﹣1，\n解得：h1＝1，h2＝3（舍去）；\n当2≤h≤5 时，y＝﹣（x﹣h）2 的最大值为0，不符合题意；\n当h＞5 时，则x＝5 时，函数值y 有最大值，\n故﹣（5﹣h）2＝﹣1，\n解得：h3＝4（舍去），h4＝6．\n综上所述：h 的值为1 或6．\n故选：B．\n\n</details>",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质3"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z",
+      "qtype": "choice",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "id": "MAT_09A_U38HW_004",
+      "code": "MAT_09A_U38HW_004",
+      "subject": "数学",
+      "kind": "text",
+      "title": "选择题",
+      "source": "九创数学第38课时 二次函数的图象与性质3 家庭作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "坐标平面上有两个二次函数的图形，其顶点 $P$、$Q$ 皆在 $x$ 轴上，且有一水平线与两图形相交于 $A$、$B$、$C$、$D$ 四点，各点位置如图所示，若 $AB=10$，$BC=5$，$CD=6$，则 $PQ$ 的长度为何\n\nA．$7$　　B．$8$　　C．$9$　　D．$10$\n\n<div class=\"fig-row\"><img src=\"math9a/mat_09a_u38hw/figs/p01_q04_x29.jpg\" alt=\"本题配图\"></div>\n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u38hw/p01.jpg)\n\n</details>",
+      "solution": "【官方解析】\n\n<details><summary>展开查看</summary>\n\n【解答】解：∵AB＝10，BC＝5，\n∴AC＝AB+BC＝15，\n∴xC﹣xP＝\n，\n∵BC＝5，CD＝6，\n∴BD＝BC+CD＝11，\n∴xQ﹣xB＝\n，\n∴PQ＝xQ﹣xP＝（xQ﹣xB）+（xC﹣xP）﹣（xC﹣xB）＝\n+\n﹣5＝8，\n故选：B．\n二．填空题（共3 小题）\n\n</details>",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质3"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z",
+      "qtype": "choice",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "id": "MAT_09A_U38HW_005",
+      "code": "MAT_09A_U38HW_005",
+      "subject": "数学",
+      "kind": "text",
+      "title": "填空题",
+      "source": "九创数学第38课时 二次函数的图象与性质3 家庭作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "已知二次函数 $y=3(x-a)^2-2$，当 $x>2$ 时，$y$ 随 $x$ 的增大而增大，则 $a$ 的取值范围是______.\n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u38hw/p01.jpg)\n\n</details>",
+      "solution": "【官方解析】\n\n<details><summary>展开查看</summary>\n\n【解答】解：二次函数y＝3（x﹣a）2﹣2 的对称轴为直线x＝a，\n∵当x＞a 时，y 的值随x 值的增大而增大，\n∴a≤2．\n故答案为：a≤2．\n\n</details>",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质3"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z",
+      "qtype": "fill",
+      "answer": [
+        "a≤2"
+      ]
+    },
+    {
+      "id": "MAT_09A_U38HW_006",
+      "code": "MAT_09A_U38HW_006",
+      "subject": "数学",
+      "kind": "text",
+      "title": "填空题",
+      "source": "九创数学第38课时 二次函数的图象与性质3 家庭作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "已知点 $P(x,y)$ 在二次函数 $y=2(x+1)^2$ 的图象上：（1）当 $0<x<1$ 时，$y$ 的取值范围是______；（2）当 $-2<x<1$ 时，$y$ 的取值范围是______；（3）当 $-4\\leq x<1$ 时，$y$ 的取值范围是______.\n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u38hw/p01.jpg)\n\n</details>",
+      "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质3"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z"
+    },
+    {
+      "id": "MAT_09A_U38HW_007",
+      "code": "MAT_09A_U38HW_007",
+      "subject": "数学",
+      "kind": "text",
+      "title": "填空题",
+      "source": "九创数学第38课时 二次函数的图象与性质3 家庭作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "如图，$P$ 是抛物线 $y=2(x-2)^2$ 对称轴上的一个动点，直线 $x=t$ 平行 $y$ 轴，分别与 $y=x$、抛物线交于点 $A$、$B$. 若 $\\triangle ABP$ 是以点 $A$ 或点 $B$ 为直角顶点的等腰直角三角形，求满足条件的 $t$ 的值，则 $t=$______.\n\n<div class=\"fig-row\"><img src=\"math9a/mat_09a_u38hw/figs/p01_q07_x30.jpg\" alt=\"本题配图\"></div>\n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u38hw/p01.jpg)\n\n</details>",
+      "solution": "【官方解析】\n\n<details><summary>展开查看</summary>\n\n【解答】解：∵y＝2（x﹣2）2，\n∴y＝2x2﹣8x+8，\n\n∵直线x＝t 分别与直线y＝x、抛物线y＝2x2﹣8x+8 交于点A、B 两点，\n∴设A（t，t），B（t，2t2﹣8t+8），AB＝|t﹣（2t2﹣8t+8）|＝|2t2﹣9t+8|，\n①当△ABP 是以点A 为直角顶点的等腰直角三角形时，∠PAB＝90°，此时PA＝AB＝|t﹣2|，\n即|2t2﹣9t+8|＝|t﹣2|，\n∴2t2﹣9t+8＝t﹣2，或2t2﹣9t+8＝2﹣t，\n解得t＝\n或1 或3；\n②当△ABP 是以点B 为直角顶点的等腰直角三角形时，则∠PBA＝90°，此时PB＝AB＝|t﹣2|，结果同上．\n故答案为：\n或1 或3．\n三．解答题（共5 小题）\n\n</details>",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质3"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z",
+      "qtype": "fill",
+      "answer": [
+        "或1 或3"
+      ]
+    },
+    {
+      "id": "MAT_09A_U38HW_008",
+      "code": "MAT_09A_U38HW_008",
+      "subject": "数学",
+      "kind": "text",
+      "title": "解答题",
+      "source": "九创数学第38课时 二次函数的图象与性质3 家庭作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "已知抛物线 $y=a(x-h)^2$，当 $x=2$ 时，有最大值，且抛物线过点 $(1,-3)$. （1）求抛物线的解析式；（2）当 $x$ 为何值时，$y$ 随 $x$ 的增大而增大；（3）求抛物线与 $y$ 轴的交点坐标.\n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u38hw/p01.jpg)\n\n</details>",
+      "solution": "【官方解析】\n\n<details><summary>展开查看</summary>\n\n【解答】解：根据题意得y＝a（x﹣2）2，\n把（1，﹣3）代入得a＝﹣3，\n所以二次函数解析式为y＝﹣3（x﹣2）2，\n∴当x＞2 时，y 随着x 的增大而减小．\n\n</details>",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质3"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z"
+    },
+    {
+      "id": "MAT_09A_U38HW_009",
+      "code": "MAT_09A_U38HW_009",
+      "subject": "数学",
+      "kind": "text",
+      "title": "解答题",
+      "source": "九创数学第38课时 二次函数的图象与性质3 家庭作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "如图，抛物线的顶点 $M$ 在 $x$ 轴上，抛物线与 $y$ 轴交于点 $N$，且 $OM=ON=4$，矩形 $ABCD$ 的顶点 $A$、$B$ 在抛物线上，$C$、$D$ 在 $x$ 轴上. （1）求抛物线的解析式；（2）设点 $A$ 的横坐标为 $t$（$t>4$），矩形 $ABCD$ 的周长为 $l$，求 $l$ 与 $t$ 之间函数关系式.\n\n<div class=\"fig-row\"><img src=\"math9a/mat_09a_u38hw/figs/p02_q09_x33.jpg\" alt=\"本题配图\"></div>\n\n<details><summary>查看原题扫描图（第 2 页）</summary>\n\n![原题第2页](math9a/mat_09a_u38hw/p02.jpg)\n\n</details>",
+      "solution": "【官方解析】\n\n<details><summary>展开查看</summary>\n\n【解答】解：（1）∵抛物线y＝a（x﹣h）2，当x＝2 时，有最大值，\n∴抛物线的解析式为：y＝a（x﹣2）2，\n∵抛物线过点（1，﹣3），\n∴﹣3＝a（1﹣2）2，\n∴解得a＝﹣3，\n∴此抛物线的解析式y＝﹣3（x﹣2）2．\n（2）因为抛物线的对称轴为直线x＝2，抛物线开口向下，\n所以当x＜2 时，y 随x 的增大而增大．\n（3）当x＝0 时，y＝﹣3（x﹣2）2＝﹣12，\n所以抛物线y＝﹣3（x﹣2）2 与y 轴的交点坐标为（0，﹣12）．\n\n</details>",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质3"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z"
+    },
+    {
+      "id": "MAT_09A_U38HW_010",
+      "code": "MAT_09A_U38HW_010",
+      "subject": "数学",
+      "kind": "text",
+      "title": "解答题",
+      "source": "九创数学第38课时 二次函数的图象与性质3 家庭作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "如图，已知点 $A(-4,8)$ 和点 $B(2,n)$ 在抛物线 $y=ax^2$ 上. （1）求 $a$ 的值及点 $B$ 关于 $x$ 轴对称点 $P$ 的坐标，并在 $x$ 轴上找一点 $Q$，使得 $AQ+QB$ 最短，求出点 $Q$ 的坐标；（2）平移抛物线 $y=ax^2$，记平移后点 $A$ 的对应点为 $A'$，点 $B$ 的对应点为 $B'$，点 $C(-2,0)$ 和点 $D(-4,0)$ 是 $x$ 轴上的两个定点. 当抛物线向左平移到某个位置时，$A'C+CB'$ 最短，求此时抛物线的函数解析式？\n\n<div class=\"fig-row\"><img src=\"math9a/mat_09a_u38hw/figs/p02_q10_x34.jpg\" alt=\"本题配图\"></div>\n\n<details><summary>查看原题扫描图（第 2 页）</summary>\n\n![原题第2页](math9a/mat_09a_u38hw/p02.jpg)\n\n</details>",
+      "solution": "【官方解析】\n\n<details><summary>展开查看</summary>\n\n【解答】解：（1）∵OM＝ON＝4，\n∴M 点坐标为（4，0），N 点坐标为（0，4），\n设抛物线解析式为y＝a（x﹣4）2，\n把N（0，4）代入得16a＝4，解得a＝\n，\n所以抛物线的解析式为y＝\n（x﹣4）2＝\nx2﹣2x+4；\n（2）∵点A 的横坐标为t，\n∴DM＝t﹣4，\n∴CD＝2DM＝2（t﹣4）＝2t﹣8，\n把x＝t 代入y＝\nx2﹣2x+4 得y＝\nt2﹣2t+4，\n∴AD＝\nt2﹣2t+4，\n∴l＝2（AD+CD）\n＝2（\nt2﹣2t+4+2t﹣8）\n＝\nt2﹣8（t＞4）．\n\n</details>",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质3"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z"
+    },
+    {
+      "id": "MAT_09A_U38HW_011",
+      "code": "MAT_09A_U38HW_011",
+      "subject": "数学",
+      "kind": "text",
+      "title": "解答题",
+      "source": "九创数学第38课时 二次函数的图象与性质3 家庭作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "如图所示，抛物线 $y=-(x-m)^2$ 的顶点为 $A$，直线 $l: y=\\sqrt{3}x-\\sqrt{3}m$ 与 $y$ 轴的交点为 $B$，其中 $m>0$. （1）写出抛物线对称轴及顶点 $A$ 的坐标；（用含有 $m$ 的代数式表示）（2）证明点 $A$ 在直线 $l$ 上，并求 $\\angle OAB$ 的度数；（3）动点 $Q$ 在抛物线的对称轴上，在对称轴左侧的抛物线上是否存在点 $P$，使以 $P$、$Q$、$A$ 为顶点的三角形与 $\\triangle OAB$ 全等？若存在，求出 $m$ 的值，并写出所有符合上述条件的 $P$ 点坐标；若不存在，说明理由.\n\n<div class=\"fig-row\"><img src=\"math9a/mat_09a_u38hw/figs/p02_q11_x35.jpg\" alt=\"本题配图\"></div>\n\n<details><summary>查看原题扫描图（第 2 页）</summary>\n\n![原题第2页](math9a/mat_09a_u38hw/p02.jpg)\n\n</details>",
+      "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质3"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z"
+    },
+    {
+      "id": "MAT_09A_U39HW_001",
+      "code": "MAT_09A_U39HW_001",
+      "subject": "数学",
+      "kind": "text",
+      "title": "选择题",
+      "source": "九创数学第39课时 二次函数的图象与性质4 家庭作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "函数 $y=-\\frac{1}{2}(x+3)^2-3$ 的图象是一条抛物线，关于该抛物线下列说法错误的是\n\nA．开口向下　　B．顶点是 $(-3,-3)$　　C．当 $x<-3$ 时，$y$ 随 $x$ 的增大而增大　　D．可以看作把抛物线 $y=-\\frac{1}{2}x^2$ 向下平移3个单位，再向右平移3个单位\n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u39hw/p01.jpg)\n\n</details>",
+      "solution": "【官方解析】\n\n<details><summary>展开查看</summary>\n\n【解答】解：A．∵﹣\n＜0，\n∴抛物线开口向下，正确，不符合题意；\nB．顶点是（﹣3，﹣3），正确，不符合题意；\nC．当x＜﹣3 时，y 随x 的增大而增大，正确，不符合题意；\nD．应为可以看作把抛物线y＝﹣\nx2 向下平移3 个单位，再向左平移3 个单位，原说法错误，符合题意．\n故选：D．\n\n</details>",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质4"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z",
+      "qtype": "choice",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "id": "MAT_09A_U39HW_002",
+      "code": "MAT_09A_U39HW_002",
+      "subject": "数学",
+      "kind": "text",
+      "title": "选择题",
+      "source": "九创数学第39课时 二次函数的图象与性质4 家庭作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "关于二次函数 $y=(x-1)^2+5$，下列说法正确的是\n\nA．函数图象的开口向下　　B．函数图象的顶点坐标是 $(-1,5)$　　C．该函数有最大值，最大值是5　　D．当 $x>1$ 时，$y$ 随 $x$ 的增大而增大\n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u39hw/p01.jpg)\n\n</details>",
+      "solution": "【官方解析】\n\n<details><summary>展开查看</summary>\n\n【解答】解：y＝（x﹣1）2+5 中，\nx2 的系数为1，1＞0，函数图象开口向上，A 错误；\n函数图象的顶点坐标是（1，5），B 错误；\n函数图象开口向上，有最小值为5，C 错误；\n函数图象的对称轴为x＝1，x＜1 时y 随x 的增大而减小；x＞1 时，y 随x 的增大而增大，D 正确．\n故选：D．\n\n</details>",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质4"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z",
+      "qtype": "choice",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "id": "MAT_09A_U39HW_003",
+      "code": "MAT_09A_U39HW_003",
+      "subject": "数学",
+      "kind": "text",
+      "title": "选择题",
+      "source": "九创数学第39课时 二次函数的图象与性质4 家庭作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "二次函数 $y=-\\frac{1}{2}(x-1)^2+5$，当 $m\\leq x\\leq n$ 且 $mn<0$ 时，$y$ 的最小值为 $2m$，最大值为 $2n$，则 $m+n$ 的值为\n\nA．$\\frac{5}{2}$　　B．2　　C．$\\frac{3}{2}$　　D．$\\frac{1}{2}$\n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u39hw/p01.jpg)\n\n</details>",
+      "solution": "【官方解析】\n\n<details><summary>展开查看</summary>\n\n【解答】解：二次函数y＝﹣（x﹣1）2+5 的大致图象如下：\n．\n①当m＜0≤x≤n＜1 时，当x＝m 时y 取最小值，即2m＝﹣（m﹣1）2+5，\n解得：m＝﹣2 或m＝2（舍去）．\n当x＝n 时y 取最大值，即2n＝﹣（n﹣1）2+5，\n解得：n＝2 或n＝﹣2（均不合题意，舍去）；\n②当m＜0≤x≤1＜n 时，当x＝m 时y 取最小值，即2m＝﹣（m﹣1）2+5，\n解得：m＝﹣2．\n当x＝1 时y 取最大值，即2n＝﹣（1﹣1）2+5，\n解得：n＝\n，\n③当m＜0＜x≤n 时，x＝n 时y 取最小值，x＝1 时y 取最大值，\n2m＝﹣（n﹣1）2+5，n＝\n，\n∴m＝\n，\n∵m＜0，\n\n∴此种情形不合题意，\n所以m+n＝﹣2+\n＝\n．\n故选：D．\n二．填空题（共3 小题）\n\n</details>",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质4"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z",
+      "qtype": "choice",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "id": "MAT_09A_U39HW_004",
+      "code": "MAT_09A_U39HW_004",
+      "subject": "数学",
+      "kind": "text",
+      "title": "填空题",
+      "source": "九创数学第39课时 二次函数的图象与性质4 家庭作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "关于二次函数 $y=2(x-4)^2+6$，下列说法正确的是______（写序号）：①最大值为4；②对称轴为直线 $x=4$；③最大值为6；④最小值为6.\n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u39hw/p01.jpg)\n\n</details>",
+      "solution": "【官方解析】\n\n<details><summary>展开查看</summary>\n\n【解答】解：∵y＝2（x﹣4）2+6 中，a＝2＞0，\n∴函数的开口向上，顶点是（1，6），对称轴是直线x＝4，该函数有最小值为6，\n故②④正确．\n故答案为：②④．\n\n</details>",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质4"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z",
+      "qtype": "fill",
+      "answer": [
+        "②④"
+      ]
+    },
+    {
+      "id": "MAT_09A_U39HW_005",
+      "code": "MAT_09A_U39HW_005",
+      "subject": "数学",
+      "kind": "text",
+      "title": "填空题",
+      "source": "九创数学第39课时 二次函数的图象与性质4 家庭作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "把抛物线 $y=2(x-1)^2+1$ 向左平移2个单位长度再向下平移3个单位长度后所得到的抛物线的函数表达式是______.\n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u39hw/p01.jpg)\n\n</details>",
+      "solution": "【官方解析】\n\n<details><summary>展开查看</summary>\n\n【解答】解：把抛物线y＝2（x﹣1）2+1 向左平移2 个单位长度再向下平移3 个单位长度后，得到的抛物线的函\n数表达式为：y＝2（x﹣1+2）2+1﹣3，即y＝2（x+1）2﹣2．\n故答案为y＝2（x+1）2﹣2．\n\n</details>",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质4"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z"
+    },
+    {
+      "id": "MAT_09A_U39HW_006",
+      "code": "MAT_09A_U39HW_006",
+      "subject": "数学",
+      "kind": "text",
+      "title": "填空题",
+      "source": "九创数学第39课时 二次函数的图象与性质4 家庭作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "已知二次函数 $y=(x-3a)^2-(3a+2)$（$a$ 为常数），当 $a$ 取不同的值时，其图象构成一个“抛物线系”．图中分别是当 $a=-1$，$a=-\\frac{1}{3}$，$a=1$ 时二次函数的图象，则它们的顶点所满足的函数关系式为______.\n\n<div class=\"fig-row\"><img src=\"math9a/mat_09a_u39hw/figs/p01_q06_x34.jpg\" alt=\"本题配图\"></div>\n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u39hw/p01.jpg)\n\n</details>",
+      "solution": "【官方解析】\n\n<details><summary>展开查看</summary>\n\n【解答】解：由已知得抛物线顶点坐标为（3a，﹣3a﹣2），\n设x＝3a①，y＝﹣3a﹣2②，\n①+②，消去a 得，x+y＝﹣2，\n即y＝﹣x﹣2．\n三．解答题（共5 小题）\n\n</details>",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质4"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z"
+    },
+    {
+      "id": "MAT_09A_U39HW_007",
+      "code": "MAT_09A_U39HW_007",
+      "subject": "数学",
+      "kind": "text",
+      "title": "解答题",
+      "source": "九创数学第39课时 二次函数的图象与性质4 家庭作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "将抛物线 $y=ax^2+2$ 沿 $x$ 轴平移后所得的新抛物线的顶点的横坐标为3，且新抛物线经过点 $(1,-2)$. （1）求 $a$ 的值；（2）在平面直角坐标系中，画出新抛物线的大致图象；（3）若新抛物线上的点 $A(m,y_1)$、$B(n,y_2)$ 都在对称轴的同一侧，且 $m<n$，试比较 $y_1$ 与 $y_2$ 的大小.\n\n<div class=\"fig-row\"><img src=\"math9a/mat_09a_u39hw/figs/p01_q07_x35.jpg\" alt=\"本题配图\"></div>\n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u39hw/p01.jpg)\n\n</details>",
+      "solution": "【官方解析】\n\n<details><summary>展开查看</summary>\n\n【解答】解：（1）∵抛物线y＝ax2+2 的顶点坐标为（0，2），\n而抛物线y＝ax2+2 沿x 轴平移后所得的新抛物线的顶点的横坐标为3，\n∴平移后的抛物线的顶点坐标为（3，2），\n则平移的抛物线解析式可设为y＝a（x﹣3）2+2，\n把（1，﹣2）代入得a（1﹣3）2+2＝﹣2，\n解得a＝﹣1；\n（2）平移的抛物线解析式可设为y＝﹣（x﹣3）2+2，\n如图，\n\n（3）当m＜n＜3 时，y1＜y2；\n当3＜m＜n，则y1＞y2．\n\n</details>",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质4"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z"
+    },
+    {
+      "id": "MAT_09A_U39HW_008",
+      "code": "MAT_09A_U39HW_008",
+      "subject": "数学",
+      "kind": "text",
+      "title": "解答题",
+      "source": "九创数学第39课时 二次函数的图象与性质4 家庭作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "如图，在平面直角坐标系 $xOy$ 中，抛物线 $y=a(x+1)^2-3$ 与 $x$ 轴交于 $A$、$B$ 两点（点 $A$ 在点 $B$ 的左侧），与 $y$ 轴交于点 $C(0,-\\frac{8}{3})$，顶点为 $D$，对称轴与 $x$ 轴交于点 $H$. （1）求 $a$ 的值及点 $A$、$B$ 的坐标；（2）连接 $AD$、$DC$、$CB$，求四边形 $ABCD$ 的面积.\n\n<div class=\"fig-row\"><img src=\"math9a/mat_09a_u39hw/figs/p01_q08_x36.jpg\" alt=\"本题配图\"></div>\n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u39hw/p01.jpg)\n\n</details>",
+      "solution": "【官方解析】\n\n<details><summary>展开查看</summary>\n\n【解答】解：（1）∵抛物线与y 轴交于点C（0，﹣\n），\n∴a﹣3＝﹣\n，\n解得：a＝\n，\n∴y＝\n（x+1）2﹣3\n当y＝0 时，有\n（x+1）2﹣3＝0，\n∴x1＝2，x2＝﹣4，\n∴A（﹣4，0），B（2，0）．\n（2）∵A（﹣4，0），B（2，0），C（0，﹣\n），D（﹣1，﹣3）\n∴S 四边形ABCD＝S△ADH+S 梯形OCDH+S△BOC＝\n×3×3+\n（\n+3）×1+\n×2×\n＝10．\n\n</details>",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质4"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z"
+    },
+    {
+      "id": "MAT_09A_U39HW_009",
+      "code": "MAT_09A_U39HW_009",
+      "subject": "数学",
+      "kind": "text",
+      "title": "填空题",
+      "source": "九创数学第39课时 二次函数的图象与性质4 家庭作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "已知一个二次函数图象上部分点的横坐标 $x$ 与纵坐标 $y$ 的对应值如表所示：$x$：…，$-3$，$-2$，$-1$，$0$，$1$，…；$y$：…，$0$，$-3$，$-4$，$-3$，$0$，…. （1）这个二次函数图形的顶点坐标为______；（2）当 $-2<x<0$ 时，$y$ 的取值范围为______.\n\n<details><summary>查看原题扫描图（第 2 页）</summary>\n\n![原题第2页](math9a/mat_09a_u39hw/p02.jpg)\n\n</details>",
+      "solution": "【官方解析】\n\n<details><summary>展开查看</summary>\n\n【解答】解：（1）由题意可得二次函数的顶点坐标为（﹣1，﹣4），\n故答案为：（﹣1，﹣4）\n（2）如图所示为所画的函数图象；\n（3）根据图示，当x＝0 时，y＝﹣3，\n当x＝﹣2，y＝﹣3，\n\n∴y 的取值范围为：﹣4≤y＜﹣3．\n故答案为：﹣4≤y＜﹣3．\n\n</details>",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质4"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z"
+    },
+    {
+      "id": "MAT_09A_U39HW_010",
+      "code": "MAT_09A_U39HW_010",
+      "subject": "数学",
+      "kind": "text",
+      "title": "解答题",
+      "source": "九创数学第39课时 二次函数的图象与性质4 家庭作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "已知二次函数的部分图象如图所示. （1）求这个二次函数的解析式；（2）直接写出满足 $y<0$ 时，$x$ 的取值范围.\n\n<div class=\"fig-row\"><img src=\"math9a/mat_09a_u39hw/figs/p02_q10_x39.jpg\" alt=\"本题配图\"></div>\n\n<details><summary>查看原题扫描图（第 2 页）</summary>\n\n![原题第2页](math9a/mat_09a_u39hw/p02.jpg)\n\n</details>",
+      "solution": "【官方解析】\n\n<details><summary>展开查看</summary>\n\n【解答】解：（1）由图象可知抛物线的顶点（3，﹣4），与x 轴交于（1，0），\n∴设抛物线的解析式为y＝a（x﹣3）2﹣4，\n把（1，0）代入得，0＝a（1﹣3）2﹣4，\n解得a＝1，\n∴二次函数解析式为y＝（x﹣3）2﹣4．\n（2）抛物线开口向上，对称轴为直线x＝3，与x 轴交于（1，0），\n∴抛物线与x 轴的另一个交点为（5，0），\n∴满足y＜0 的x 的取值范围是1＜x＜5．\n\n</details>",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质4"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z"
+    },
+    {
+      "id": "MAT_09A_U39HW_011",
+      "code": "MAT_09A_U39HW_011",
+      "subject": "数学",
+      "kind": "text",
+      "title": "解答题",
+      "source": "九创数学第39课时 二次函数的图象与性质4 家庭作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "在平面直角坐标系中，抛物线 $y=(x-m)^2+1$ 存在两点 $A(m-1,y_1)$，$B(m+2,y_2)$. （1）求抛物线的对称轴；（用含 $m$ 的式子表示）（2）记抛物线在 $A$、$B$ 之间的部分为图象 $F$（包括 $A$、$B$ 两点），$y$ 轴上一动点 $C(0,a)$，过点 $C$ 作垂直于 $y$ 轴的直线 $l$ 与 $F$ 有且只有一个交点，求 $a$ 的取值范围.\n\n<details><summary>查看原题扫描图（第 2 页）</summary>\n\n![原题第2页](math9a/mat_09a_u39hw/p02.jpg)\n\n</details>",
+      "solution": "【官方解析】\n\n<details><summary>展开查看</summary>\n\n【解答】解：（1）∵y＝x2﹣2mx+m2+1＝（x﹣m）2+1，\n∴抛物线的对称轴为：x＝m；\n（2）由y＝x2﹣2mx+m2+1＝（x﹣m）2+1 可知：\n抛物线的顶点坐标为：（m，1），\n当x＝m﹣1 时：\n，\n当x＝m+2 时：\n，\n∴A（m﹣1，2），B（m+2，5），\n∵C（0，a），\n\n∴过点C 垂直于y 轴的直线l：y＝a，如图：\n由图象可知：当a＝1 或2＜a≤5 时，直线l 与F 有且仅有一个交点，\n∴a 的取值范围为：a＝1 或2＜a≤5；\n（3）∵A（m﹣1，2），B（m+2，5），\n∴t≥|y2﹣y1|＝5﹣2＝3，\n当x＝2 时，\n，\n∴M（2，m2﹣4m+5），\n①当M 在点A 的左侧，即：m﹣1＞2，m＞3 时，y 随x 的增大而减小，\n∴M 点的纵坐标最大，A 点的纵坐标最小，\n∴t＝m2﹣4m+5﹣2＝m2﹣4m+3≥3，\n解得：m≥4 或m≤0（舍掉）；\n②当M 在点A 与顶点坐标之间时，此时t＜2﹣1，即t＜1，不符合题意；\n③当M 在坐标轴右侧，即m＜2 时，\ny3≤2 时，A 点的纵坐标最大，抛物线的顶点处的纵坐标最小：t＝2﹣1＝1，此时t＜3 不符合题意；\n当y3＞2 时，此时M 点的纵坐标最大，抛物线的顶点处的纵坐标最小，\n∴t＝m2﹣4m+5﹣1＝m2﹣4m+4≥3，\n解得：\n（舍），或\n；\n∴\n；\n综上：\n或m≥4．\n\n</details>",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质4"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z"
+    },
+    {
+      "id": "MAT_09A_U39HW_012",
+      "code": "MAT_09A_U39HW_012",
+      "subject": "数学",
+      "kind": "text",
+      "title": "解答题",
+      "source": "九创数学第39课时 二次函数的图象与性质4 家庭作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "如图，顶点为 $M$ 的抛物线 $y=a(x+1)^2-4$ 分别与 $x$ 轴相交于点 $A$、$B$（点 $A$ 在点 $B$ 的右侧），与 $y$ 轴相交于点 $C(0,-3)$. （1）求抛物线的函数表达式；（2）判断 $\\triangle BCM$ 是否为直角三角形，并说明理由；（3）抛物线上是否存在点 $N$，使得以点 $A$、$B$、$N$ 为顶点的三角形的面积与 $S_{\\triangle ABC}$ 的面积相等？若存在，求出点 $N$ 的坐标；若不存在，请说明理由.\n\n<div class=\"fig-row\"><img src=\"math9a/mat_09a_u39hw/figs/p02_q12_x40.jpg\" alt=\"本题配图\"></div>\n\n<details><summary>查看原题扫描图（第 2 页）</summary>\n\n![原题第2页](math9a/mat_09a_u39hw/p02.jpg)\n\n</details>",
+      "solution": "【官方解析】\n\n<details><summary>展开查看</summary>\n\n【解答】解：（1）抛物线y＝a（x+1）2﹣4 与y 轴相交于点C（0，﹣3）．\n∴﹣3＝a﹣4，解得：a＝1，\n∴抛物线解析式为y＝（x+1）2﹣4＝x2+2x﹣3；\n（2）∵B（﹣3，0）M（﹣1，﹣4）C（0，﹣3），\n∴BC2＝18\nBM2＝20\nMC2＝2，\n∵BM2＝BC2+MC2，\n∴△BCM 为直角三角形；\n（3）存在，理由：\n由点C 的坐标知，OC＝3，\n∵以点A，B，N 为顶点的三角形的面积与S△ABC 的面积相等，\n∴|yN|＝OC＝3，\n即x2+2x﹣3＝±3，\n解得x＝0（舍去）或﹣2 或\n，\n∴N 点坐标为（﹣2，﹣3）（\n﹣1，3）（﹣\n﹣1，3）\n\n</details>",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质4"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z"
+    },
+    {
+      "id": "MAT_09A_U40CL_001",
+      "code": "MAT_09A_U40CL_001",
+      "subject": "数学",
+      "kind": "text",
+      "title": "选择题",
+      "source": "九创数学第40课时 二次函数的图象与性质5 课堂作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "已知函数 $y=-x^2+x$，当函数值 $y$ 随 $x$ 的增大而增大时，$x$ 的取值范围是\n\nA．$x<\\frac{1}{2}$　　B．$x>\\frac{1}{2}$　　C．$x<-\\frac{1}{2}$　　D．$x>-\\frac{1}{2}$\n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u40cl/p01.jpg)\n\n</details>",
+      "solution": "【官方解析】\n\n<details><summary>展开查看</summary>\n\n【解答】解：∵﹣1＜0\n故抛物线开口向下，\n对称轴为\n，\n故当函数值y 随x 的增大而增大时，x 的取值范围是\n．\n故选：A．\n\n</details>",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质5"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z",
+      "qtype": "choice",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "id": "MAT_09A_U40CL_002",
+      "code": "MAT_09A_U40CL_002",
+      "subject": "数学",
+      "kind": "text",
+      "title": "选择题",
+      "source": "九创数学第40课时 二次函数的图象与性质5 课堂作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "将函数 $y=ax^2+bx+c$（$a\\neq0$）的图象向下平移两个单位，以下错误的是\n\nA．开口方向不变　　B．对称轴不变　　C．$y$ 随 $x$ 的变化情况不变　　D．与 $y$ 轴的交点不变\n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u40cl/p01.jpg)\n\n</details>",
+      "solution": "【官方解析】\n\n<details><summary>展开查看</summary>\n\n【解答】解：A、将函数y＝ax2+bx+c（a≠0）的图象向下平移两个单位，a 不变，开口方向不变，故不符合题意．\nB、将函数y＝ax2+bx+c（a≠0）的图象向下平移两个单位，顶点的横坐标不变，对称轴不变，故不符合题意．\nC、将函数y＝ax2+bx+c（a≠0）的图象向下平移两个单位，抛物线的开口方向不变，对称轴不变，则y 随x 的\n变化情况不变，故不符合题意．\nD、将函数y＝ax2+bx+c（a≠0）的图象向下平移两个单位，与y 轴的交点也向下平移两个单位，故符合题意．\n故选：D．\n\n</details>",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质5"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z",
+      "qtype": "choice",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "id": "MAT_09A_U40CL_003",
+      "code": "MAT_09A_U40CL_003",
+      "subject": "数学",
+      "kind": "text",
+      "title": "选择题",
+      "source": "九创数学第40课时 二次函数的图象与性质5 课堂作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "在同一平面直角坐标系中，若抛物线 $y=x^2+(2m-1)x+2m-4$ 与 $y=x^2-(3m+n)x+n$ 关于 $y$ 轴对称，则符合条件的 $m$、$n$ 的值为\n\nA．$m=\\frac{5}{7}$，$n=-\\frac{18}{7}$　　B．$m=5$，$n=-6$　　C．$m=-1$，$n=6$　　D．$m=1$，$n=-2$\n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u40cl/p01.jpg)\n\n</details>",
+      "solution": "【官方解析】\n\n<details><summary>展开查看</summary>\n\n【解答】解：∵抛物线y＝x2+（2m﹣1）x+2m﹣4 与y＝x2﹣（3m+n）x+n 关于y 轴对称，\n∴\n，解之得\n，\n∴则符合条件的m，n 的值为m＝1，n＝﹣2，\n故选：D．\n\n</details>",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质5"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z",
+      "qtype": "choice",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "id": "MAT_09A_U40CL_004",
+      "code": "MAT_09A_U40CL_004",
+      "subject": "数学",
+      "kind": "text",
+      "title": "选择题",
+      "source": "九创数学第40课时 二次函数的图象与性质5 课堂作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "已知抛物线 $y=x^2+kx-k^2$ 的对称轴在 $y$ 轴右侧，现将该抛物线先向右平移 $3$ 个单位长度，再向上平移 $1$ 个单位长度后，得到的抛物线正好经过坐标原点，则 $k$ 的值是\n\nA．$-5$ 或 $2$　　B．$-5$　　C．$2$　　D．$-2$\n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u40cl/p01.jpg)\n\n</details>",
+      "solution": "【官方解析】\n\n<details><summary>展开查看</summary>\n\n【解答】解：∵抛物线y＝x2+kx﹣k2 的对称轴在y 轴右侧，\n∴x＝﹣\n＞0，\n∴k＜0．\n∵抛物线y＝x2+kx﹣k2＝（x+\n）2﹣\n．\n∴将该抛物线先向右平移3 个单位长度，再向上平移1 个单位长度后，得到的抛物线的表达式是：y＝（x+\n﹣3）\n2﹣\n+1，\n∴将（0，0）代入，得0＝（0+\n﹣3）2﹣\n+1，\n解得k1＝2（舍去），k2＝﹣5．\n故选：B．\n\n</details>",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质5"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z",
+      "qtype": "choice",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "id": "MAT_09A_U40CL_005",
+      "code": "MAT_09A_U40CL_005",
+      "subject": "数学",
+      "kind": "text",
+      "title": "选择题",
+      "source": "九创数学第40课时 二次函数的图象与性质5 课堂作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "一次函数 $y=ax+b$（$a\\neq0$）与二次函数 $y=ax^2+2x+b$（$a\\neq0$）在同一平面直角坐标系中的图象可能是\n\nA．如图A　　B．如图B　　C．如图C　　D．如图D\n\n<div class=\"fig-row\"><img src=\"math9a/mat_09a_u40cl/figs/p01_q05_x29.jpg\" alt=\"本题配图\"><img src=\"math9a/mat_09a_u40cl/figs/p01_q05_x30.jpg\" alt=\"本题配图\"><img src=\"math9a/mat_09a_u40cl/figs/p01_q05_x31.jpg\" alt=\"本题配图\"><img src=\"math9a/mat_09a_u40cl/figs/p01_q05_x32.jpg\" alt=\"本题配图\"></div>\n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u40cl/p01.jpg)\n\n</details>",
+      "solution": "【官方解析】\n\n<details><summary>展开查看</summary>\n\n【解答】解：A、由抛物线可知，a＞0，得b＞0，由直线可知，a＜0，b＞0，故本选项错误；\nB、由抛物线可知，a＜0，b＞0，由直线可知，a＞0，b＜0，故本选项错误；\nC、由抛物线可知，a＜0，b＞0，由直线可知，a＜0，b＜0，故本选项错误；\nD、由抛物线可知，a＞0，b＞0，由直线可知，a＞0，b＞0，且交y 轴同一点，故本选项正确．\n故选：D．\n\n</details>",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质5"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z",
+      "qtype": "choice",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "id": "MAT_09A_U40CL_006",
+      "code": "MAT_09A_U40CL_006",
+      "subject": "数学",
+      "kind": "text",
+      "title": "选择题",
+      "source": "九创数学第40课时 二次函数的图象与性质5 课堂作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "在平面直角坐标系中，将抛物线 $y=x^2-(m-1)x+m$（$m>1$）沿 $y$ 轴向下平移 $3$ 个单位，则平移后得到的抛物线的顶点一定在\n\nA．第一象限　　B．第二象限　　C．第三象限　　D．第四象限\n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u40cl/p01.jpg)\n\n</details>",
+      "solution": "【官方解析】\n\n<details><summary>展开查看</summary>\n\n【解答】解：∵y＝x2﹣（m﹣1）x+m＝（x﹣\n）2+m﹣\n，\n∴该抛物线顶点坐标是（\n，m﹣\n），\n∴将其沿y 轴向下平移3 个单位后得到的抛物线的顶点坐标是（\n，m﹣\n﹣3），\n∵m＞1，\n∴m﹣1＞0，\n∴\n＞0，\n∵m﹣\n﹣3＝\n＝\n＝﹣\n﹣1＜0，\n∴点（\n，m﹣\n﹣3）在第四象限；\n故选：D．\n二．填空题（共4 小题）\n\n</details>",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质5"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z",
+      "qtype": "choice",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "id": "MAT_09A_U40CL_007",
+      "code": "MAT_09A_U40CL_007",
+      "subject": "数学",
+      "kind": "text",
+      "title": "填空题",
+      "source": "九创数学第40课时 二次函数的图象与性质5 课堂作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "已知函数 $y=ax^2-4ax+1$（$a\\neq0$），则该函数图象的对称轴方程为______.\n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u40cl/p01.jpg)\n\n</details>",
+      "solution": "【官方解析】\n\n<details><summary>展开查看</summary>\n\n【解答】解：∵y＝ax2﹣4ax+1（a≠0），\n∴该函数图象的对称轴方程为x＝﹣\n＝2，\n故答案为：x＝2．\n\n</details>",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质5"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z",
+      "qtype": "fill",
+      "answer": [
+        "x＝2"
+      ]
+    },
+    {
+      "id": "MAT_09A_U40CL_008",
+      "code": "MAT_09A_U40CL_008",
+      "subject": "数学",
+      "kind": "text",
+      "title": "填空题",
+      "source": "九创数学第40课时 二次函数的图象与性质5 课堂作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "$a$、$b$、$c$ 是实数，点 $A(a+1,b)$、$B(a+2,c)$ 在二次函数 $y=x^2-2ax+3$ 的图象上，则 $b$、$c$ 的大小关系是 $b$______$c$（用“$>$”或“$<$”号填空）\n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u40cl/p01.jpg)\n\n</details>",
+      "solution": "【官方解析】\n\n<details><summary>展开查看</summary>\n\n【解答】解：∵二次函数y＝x2﹣2ax+3 的图象的对称轴为x＝a，二次项系数1＞0，\n∴抛物线的开口向上，在对称轴的右边，y 随x 的增大而增大，\n∵a+1＜a+2，点A（a+1、b）、B（a+2，c）在二次函数y＝x2﹣2ax+3 的图象上，\n∴b＜c，\n故答案为：＜．\n\n</details>",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质5"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z"
+    },
+    {
+      "id": "MAT_09A_U40CL_009",
+      "code": "MAT_09A_U40CL_009",
+      "subject": "数学",
+      "kind": "text",
+      "title": "填空题",
+      "source": "九创数学第40课时 二次函数的图象与性质5 课堂作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "已知抛物线 $y=a(x-h)^2+k$ 与 $x$ 轴有两个交点 $A(-1,0)$，$B(3,0)$，抛物线 $y=a(x-h-m)^2+k$ 与 $x$ 轴的一个交点是 $(4,0)$，则 $m$ 的值是______.\n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u40cl/p01.jpg)\n\n</details>",
+      "solution": "【官方解析】\n\n<details><summary>展开查看</summary>\n\n【解答】解：当m＞0 时，抛物线y＝a（x﹣h﹣m）2+k 是由抛物线y＝a（x﹣h）2+k 向右平移m 个单位得到，\n当m＜0 时，抛物线y＝a（x﹣h﹣m）2+k 是由抛物线y＝a（x﹣h）2+k 向左平移m 个单位得到，\n∵抛物线y＝a（x﹣h）2+k 与x 轴有两个交点A（﹣1，0），B（3，0），\n当点（4，0）与（﹣1，0）为对应点时，由于4﹣（﹣1）＝5，\n∴抛物线y＝a（x﹣h﹣m）2+k 是由抛物线y＝a（x﹣h）2+k 向右平移5 个单位得到，\n∴m＝5；\n当点（4，0）与（3，0）为对应点时，由于4﹣3＝1，\n∴抛物线y＝a（x﹣h﹣m）2+k 是由抛物线y＝a（x﹣h）2+k 向右平移1 个单位得到，\n∴m＝1，\n综上m 的值是5 或1．\n故答案为：5 或1．\n\n</details>",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质5"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z",
+      "qtype": "fill",
+      "answer": [
+        "5 或1"
+      ]
+    },
+    {
+      "id": "MAT_09A_U40CL_010",
+      "code": "MAT_09A_U40CL_010",
+      "subject": "数学",
+      "kind": "text",
+      "title": "填空题",
+      "source": "九创数学第40课时 二次函数的图象与性质5 课堂作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "已知二次函数 $y=2x^2-4x-1$ 在 $0\\leq x\\leq a$ 时，$y$ 取得的最大值为 $15$，则 $a$ 的值为______.\n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u40cl/p01.jpg)\n\n</details>",
+      "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质5"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z"
+    },
+    {
+      "id": "MAT_09A_U40CL_011",
+      "code": "MAT_09A_U40CL_011",
+      "subject": "数学",
+      "kind": "text",
+      "title": "解答题",
+      "source": "九创数学第40课时 二次函数的图象与性质5 课堂作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "已知抛物线 $y=2x^2-4x-6$.\n（1）请用配方法求出顶点的坐标；\n（2）如果该抛物线沿 $x$ 轴向左平移 $m$（$m>0$）个单位后经过原点，求 $m$ 的值.\n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u40cl/p01.jpg)\n\n</details>",
+      "solution": "【官方解析】\n\n<details><summary>展开查看</summary>\n\n【解答】解：（1）y＝2x2﹣4x﹣6\n＝2（x2﹣2x）﹣6\n＝2（x﹣1）2﹣8，\n故该函数的顶点坐标为：（1，﹣8）；\n（2）当y＝0 时，0＝2（x﹣1）2﹣8，\n解得：x1＝﹣1，x2＝3，\n即图象与x 轴的交点坐标为：（﹣1，0），（3，0），\n故该抛物线沿x 轴向左平移3 个单位后经过原点，\n即m＝3．\n\n</details>",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质5"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z"
+    },
+    {
+      "id": "MAT_09A_U40CL_012",
+      "code": "MAT_09A_U40CL_012",
+      "subject": "数学",
+      "kind": "text",
+      "title": "解答题",
+      "source": "九创数学第40课时 二次函数的图象与性质5 课堂作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "已知函数 $y=ax^2+bx-1$（$a\\neq0$）的图象的对称轴为直线 $x=-1$，其最高点在直线 $y=2x+4$ 上\n（1）求 $a$、$b$ 的值；\n（2）将该函数图象沿 $y$ 轴怎样平移，能经过点 $(-2,3)$\n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u40cl/p01.jpg)\n\n</details>",
+      "solution": "【官方解析】\n\n<details><summary>展开查看</summary>\n\n【解答】解：（1）∵抛物线y＝ax2+bx﹣1 的对称轴为x＝﹣1，\n∴根据题意可知最高点（顶点）即为抛物线和直线的交点，\n∴把x＝﹣1 代入y＝2x+4，求得y＝2，\n∴顶点坐标为（﹣1，2），\n\n∴\n，解得a＝﹣3，b＝﹣6；\n（2）∵y＝﹣3x2﹣6x﹣1＝﹣3（x+1）2+2，\n∴设平移后的解析式为y＝﹣3（x+1）2+k，\n∵经过点（﹣2，3），\n∴﹣3+k＝3，解得k＝6，\n∴平移后的解析式为y＝﹣3（x+1）+6，\n∴函数图象沿y 轴向上平移4 个单位，能经过点（﹣2，3）．\n\n</details>",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质5"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z"
+    },
+    {
+      "id": "MAT_09A_U40CL_013",
+      "code": "MAT_09A_U40CL_013",
+      "subject": "数学",
+      "kind": "text",
+      "title": "解答题",
+      "source": "九创数学第40课时 二次函数的图象与性质5 课堂作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "如图，已知抛物线 $y=-x^2+mx+3$ 与 $x$ 轴交于 $A$、$B$ 两点，与 $y$ 轴交于点 $C$，点 $B$ 的坐标为 $(3,0)$.\n（1）求 $m$ 的值及抛物线的顶点坐标；\n（2）点 $P$ 是抛物线对称轴 $l$ 上的一个动点，当 $PA+PC$ 的值最小时，求点 $P$ 的坐标；\n（3）点 $M$ 是抛物线在第一象限内图象上的任意一点，求当 $\\triangle BCM$ 的面积最大时点 $M$ 的坐标.\n\n<div class=\"fig-row\"><img src=\"math9a/mat_09a_u40cl/figs/p02_q13_x35.jpg\" alt=\"本题配图\"></div>\n\n<details><summary>查看原题扫描图（第 2 页）</summary>\n\n![原题第2页](math9a/mat_09a_u40cl/p02.jpg)\n\n</details>",
+      "solution": "【官方解析】\n\n<details><summary>展开查看</summary>\n\n【解答】解：（1）将点B 的坐标代入抛物线表达式得：0＝﹣9+3m+3，解得：m＝2，\n则函数对称轴为：x＝﹣\n＝1，则顶点的坐标为（1，4）；\n（2）函数的表达式为：y＝﹣x2+2x+3，令y＝0，则x＝3 或﹣1，令x＝0，则y＝3，\n故点A、C 的坐标分别为（﹣1，0）、（0，3），\n点A 关于函数对称轴的对称点为B，连接BC 交函数对称轴于点P，此时点P 即为所求点，\n将点B、C 的坐标代入一次函数表达式：y＝kx+b 得：\n，解得：\n，\n故直线BC 的表达式为：y＝﹣x+3，\n当x＝1 时，y＝2，故点P（1，2）；\n（3）过点M 作MH∥y 轴交BC 于点H，\n\n设点M（x，﹣x2+2x+3），则点H（x，3﹣x），\nS△BCM＝\nMH×OB＝\n×3（﹣x2+2x+3﹣3+x）＝﹣\n（x﹣\n）2+\n，\n∵﹣\n＜0，故S△BCM 有最大值，此时x＝\n，\n故点M（\n，\n）．\n\n</details>",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质5"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z"
+    },
+    {
+      "id": "MAT_09A_U40CL_014",
+      "code": "MAT_09A_U40CL_014",
+      "subject": "数学",
+      "kind": "text",
+      "title": "解答题",
+      "source": "九创数学第40课时 二次函数的图象与性质5 课堂作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "如图①，二次函数 $y=-x^2+bx+4$ 的图象与直线 $l$ 交于 $A(-1,2)$、$B(3,n)$ 两点，点 $P$ 是 $x$ 轴上的一个动点，过点 $P$ 作 $x$ 轴的垂线交直线 $l$ 于点 $M$，交该二次函数的图象于点 $N$，设点 $P$ 的横坐标为 $m$.\n（1）$b=$______，$n=$______；\n（2）若点 $N$ 在点 $M$ 的上方，且 $MN=3$，求 $m$ 的值；\n（3）将直线 $AB$ 向上平移 $4$ 个单位长度，分别与 $x$ 轴、$y$ 轴交于点 $C$、$D$（如图②）. 记 $\\triangle NBC$ 的面积为 $S_1$，$\\triangle NAC$ 的面积为 $S_2$，是否存在 $m$，使得点 $N$ 在直线 $AC$ 的上方，且满足 $S_1-S_2=6$？若存在，求出 $m$ 及相应的 $S_1$、$S_2$ 的值；若不存在，请说明理由.\n\n<div class=\"fig-row\"><img src=\"math9a/mat_09a_u40cl/figs/p02_q14_x41.jpg\" alt=\"本题配图\"></div>\n\n<details><summary>查看原题扫描图（第 2 页）</summary>\n\n![原题第2页](math9a/mat_09a_u40cl/p02.jpg)\n\n</details>",
+      "solution": "【官方解析】\n\n<details><summary>展开查看</summary>\n\n【解答】解：（1）将点A（﹣1，2）代入二次函数y＝﹣x2+bx+4 中，得﹣1﹣b+4＝2，\n∴b＝1，\n∴二次函数的解析式为y＝﹣x2+x+4，\n将点B（3，n）代入二次函数y＝﹣x2+x+4 中，得n＝﹣9+3+4＝﹣2，\n故答案为：1，﹣2；\n（2）设直线AB 的解析式为y＝kx+a，由（1）知，点B（3，﹣2），\n∵A（﹣1，2），\n∴\n，解得：\n，\n∴直线AB 的解析式为y＝﹣x+1，\n由（1）知，二次函数的解析式为y＝﹣x2+x+4，\n∵点P（m，0），\n∴M（m，﹣m+1），N（m，﹣m2+m+4），\n∵点N 在点M 的上方，且MN＝3，\n∴﹣m2+m+4﹣（﹣m+1）＝3，\n∴m＝0 或m＝2；\n（3）存在，理由：\n如图，由（2）知，直线AB 的解析式为y＝﹣x+1，\n\n∴直线CD 的解析式为y＝﹣x+1+4＝﹣x+5，\n令y＝0，则﹣x+5＝0，\n∴x＝5，\n∴C（5，0），\n∵A（﹣1，2），B（3，﹣2），\n∴直线AC 的解析式为y＝﹣\nx+\n，直线BC 的解析式为y＝x﹣5，\n过点N 作y 轴的平行线交AC 于K，交BC 于H，\n∵点P（m，0），\n∴N（m，﹣m2+m+4），K（m，﹣\nm+\n），H（m，m﹣5），\n∴NK＝﹣m2+m+4+\nm﹣\n＝﹣m2+\nm+\n，NH＝﹣m2+9，\n∴S2＝S△NAC＝\nNK×（xC﹣xA）＝\n（﹣m2+\nm+\n）×6＝﹣3m2+4m+7，\nS1＝S△NBC＝\nNH×（xC﹣xB）＝﹣m2+9，\n∵S1﹣S2＝6，\n∴﹣m2+9﹣（﹣3m2+4m+7）＝6，\n∴m＝1+\n（由于点N 在直线AC 上方，所以，舍去）或m＝1﹣\n；\n∴S2＝﹣3m2+4m+7＝﹣3（1﹣\n）2+4（1﹣\n）+7＝2\n﹣1，\nS1＝﹣m2+9＝﹣（1﹣\n）2+9＝2\n+5\n\n</details>",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质5"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z"
+    },
+    {
+      "id": "MAT_09A_U41HW_001",
+      "code": "MAT_09A_U41HW_001",
+      "subject": "数学",
+      "kind": "text",
+      "title": "选择题",
+      "source": "九创数学第41课时 二次函数的图象与性质（综合）家庭作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "若二次函数 $y=2(x-m)^2$，当 $x\\le 1$ 时，y随x的增大而减小，则m的取值范围是（ ）\n\nA．$m=1$　　B．$m>1$　　C．$m\\ge 1$　　D．$m\\le 1$\n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u41hw/p01.jpg)\n\n</details>",
+      "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质综合"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z",
+      "qtype": "choice",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "id": "MAT_09A_U41HW_002",
+      "code": "MAT_09A_U41HW_002",
+      "subject": "数学",
+      "kind": "text",
+      "title": "选择题",
+      "source": "九创数学第41课时 二次函数的图象与性质（综合）家庭作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "如图，抛物线 $y=ax^2+bx+1$ 的顶点在直线 $y=kx+1$ 上，对称轴为直线 $x=1$，下面四个结论：① $ab<0$，② $b<\\frac{1}{3}$，③ $a=-k$，④ 当 $0<x<1$ 时，$ax+b>k$。其中错误的结论是（ ）\n\nA．①　　B．②　　C．③　　D．④\n\n<div class=\"fig-row\"><img src=\"math9a/mat_09a_u41hw/figs/p01_q02_x39.jpg\" alt=\"本题配图\"></div>\n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u41hw/p01.jpg)\n\n</details>",
+      "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质综合"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z",
+      "qtype": "choice",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "id": "MAT_09A_U41HW_003",
+      "code": "MAT_09A_U41HW_003",
+      "subject": "数学",
+      "kind": "text",
+      "title": "填空题",
+      "source": "九创数学第41课时 二次函数的图象与性质（综合）家庭作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "已知二次函数 $y=a(x-1)^2-a(a\\ne 0)$，当 $-1\\le x\\le 4$ 时，y的最小值为 $-6$，则a的值为______。\n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u41hw/p01.jpg)\n\n</details>",
+      "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质综合"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z"
+    },
+    {
+      "id": "MAT_09A_U41HW_004",
+      "code": "MAT_09A_U41HW_004",
+      "subject": "数学",
+      "kind": "text",
+      "title": "填空题",
+      "source": "九创数学第41课时 二次函数的图象与性质（综合）家庭作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "先将抛物线所有点的横坐标缩短到原来的 $\\frac{1}{2}$，纵坐标不变，再把所得到的抛物线沿x轴向右平移2个单位长度，得到抛物线 $y=x^2-3x+2$，则原抛物线为______。\n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u41hw/p01.jpg)\n\n</details>",
+      "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质综合"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z",
+      "qtype": "fill",
+      "answer": [
+        "6 或−"
+      ]
+    },
+    {
+      "id": "MAT_09A_U41HW_005",
+      "code": "MAT_09A_U41HW_005",
+      "subject": "数学",
+      "kind": "text",
+      "title": "填空题",
+      "source": "九创数学第41课时 二次函数的图象与性质（综合）家庭作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "如图，在平面直角坐标系中，A、B两点的坐标分别为 $(2,0)$，$(0,2)$，二次函数 $y=x^2-2ax+b$（a，b是常数）的图像的顶点在线段AB上，则b的最小值为______。\n\n<div class=\"fig-row\"><img src=\"math9a/mat_09a_u41hw/figs/p01_q05_x40.jpg\" alt=\"本题配图\"></div>\n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u41hw/p01.jpg)\n\n</details>",
+      "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质综合"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z"
+    },
+    {
+      "id": "MAT_09A_U41HW_006",
+      "code": "MAT_09A_U41HW_006",
+      "subject": "数学",
+      "kind": "text",
+      "title": "填空题",
+      "source": "九创数学第41课时 二次函数的图象与性质（综合）家庭作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "如图是二次函数 $y=ax^2+bx+c$ 图像的一部分，其对称轴是直线 $x=-1$，且过点 $(-3,0)$，有以下结论：① $abc>0$；② $4a+2b+c>0$；③ $a-b+c\\le m(am+b)+c$（m为任意实数）；④ 若方程 $a(x+3)(1-x)=-1$ 的两根为 $x_1$，$x_2$，且 $x_1<x_2$，则 $-3<x_1<x_2<1$，⑤ $5a>b$，其中说法正确的有______。\n\n<div class=\"fig-row\"><img src=\"math9a/mat_09a_u41hw/figs/p01_q06_x41.png\" alt=\"本题配图\"></div>\n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u41hw/p01.jpg)\n\n</details>",
+      "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质综合"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z",
+      "qtype": "fill",
+      "answer": [
+        "②③⑤"
+      ]
+    },
+    {
+      "id": "MAT_09A_U41HW_007",
+      "code": "MAT_09A_U41HW_007",
+      "subject": "数学",
+      "kind": "text",
+      "title": "填空题",
+      "source": "九创数学第41课时 二次函数的图象与性质（综合）家庭作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "已知二次函数 $y=-x^2+2mx+1$（m是常数）。(1) 若 $m=-1$。①该函数的顶点坐标为______；②当 $-2\\le x\\le 2$ 时，该函数的最大值______；(2) 已知该函数上有两点 $A(x_1,y_1)$、$B(x_2,y_2)$，当 $1<x_1<x_2$ 时，总有 $y_1>y_2$，则m的取值范围是______。\n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u41hw/p01.jpg)\n\n</details>",
+      "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质综合"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z"
+    },
+    {
+      "id": "MAT_09A_U41HW_008",
+      "code": "MAT_09A_U41HW_008",
+      "subject": "数学",
+      "kind": "text",
+      "title": "选择题",
+      "source": "九创数学第41课时 二次函数的图象与性质（综合）家庭作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "二次函数 $y=-(x-1)^2+5$，当 $m\\le x\\le n$ 且 $mn<0$ 时，y的最小值为 $2m$，最大值为 $2n$，则 $m+n$ 的值为（ ）\n\nA．$\\frac{5}{2}$　　B．$2$　　C．$\\frac{3}{2}$　　D．$\\frac{1}{2}$\n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u41hw/p01.jpg)\n\n</details>",
+      "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质综合"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z"
+    },
+    {
+      "id": "MAT_09A_U41HW_009",
+      "code": "MAT_09A_U41HW_009",
+      "subject": "数学",
+      "kind": "text",
+      "title": "选择题",
+      "source": "九创数学第41课时 二次函数的图象与性质（综合）家庭作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "当 $-2\\le x\\le 1$ 时，二次函数 $y=-(x-m)^2+m^2+1$ 有最大值4，则实数m的值是（ ）\n\nA．2或$\\sqrt{3}$　　B．2或$\\sqrt{3}$或$-\\sqrt{3}$或$-\\frac{7}{4}$　　C．2或$-\\sqrt{3}$或$-\\frac{7}{4}$　　D．2或$-\\sqrt{3}$\n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_u41hw/p01.jpg)\n\n</details>",
+      "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质综合"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z"
+    },
+    {
+      "id": "MAT_09A_U41HW_010",
+      "code": "MAT_09A_U41HW_010",
+      "subject": "数学",
+      "kind": "text",
+      "title": "选择题",
+      "source": "九创数学第41课时 二次函数的图象与性质（综合）家庭作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "已知，在同一直角坐标系中一次函数 $y=-x+3$，二次函数 $y=-x^2+2x+3$，一平行于x轴的直线 $y=m$ 与一次函数交于A点，与二次函数图像交于B、C两点，若A、B、C三点的横坐标分别为a、b、c，且 $a<b<c$，则 $a+b+c$ 的值（ ）\n\nA．$a+b+c>-1$　　B．$1<a+b+c<2$　　C．$-1<a+b+c<2$　　D．$a+b+c<2$\n\n<details><summary>查看原题扫描图（第 2 页）</summary>\n\n![原题第2页](math9a/mat_09a_u41hw/p02.jpg)\n\n</details>",
+      "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质综合"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z"
+    },
+    {
+      "id": "MAT_09A_U41HW_011",
+      "code": "MAT_09A_U41HW_011",
+      "subject": "数学",
+      "kind": "text",
+      "title": "选择题",
+      "source": "九创数学第41课时 二次函数的图象与性质（综合）家庭作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "已知抛物线 $y=ax^2+bx+3$ 在坐标系中的位置如图所示，它与x，y轴的交点分别为A，B，P是其对称轴 $x=1$ 上的动点，根据图中提供的信息，以下结论中不正确的是（ ）\n\nA．$2a+b=0$　　B．$a>-\\frac{3}{2}$　　C．$\\triangle PAB$ 周长的最小值是 $\\sqrt{5}+3\\sqrt{2}$　　D．$x=3$ 是 $ax^2+bx+3=0$ 的一个根\n\n<div class=\"fig-row\"><img src=\"math9a/mat_09a_u41hw/figs/p02_q11_x45.jpg\" alt=\"本题配图\"></div>\n\n<details><summary>查看原题扫描图（第 2 页）</summary>\n\n![原题第2页](math9a/mat_09a_u41hw/p02.jpg)\n\n</details>",
+      "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质综合"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z"
+    },
+    {
+      "id": "MAT_09A_U41HW_012",
+      "code": "MAT_09A_U41HW_012",
+      "subject": "数学",
+      "kind": "text",
+      "title": "填空题",
+      "source": "九创数学第41课时 二次函数的图象与性质（综合）家庭作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "已知两点 $A(-3,y_1)$、$B(2,y_2)$ 均在抛物线 $y=ax^2+bx+c$ 上，点 $C(x_0,y_0)$ 是抛物线的顶点，若 $y_1<y_2\\le y_0$，则 $x_0$ 的取值范围是______。\n\n<details><summary>查看原题扫描图（第 2 页）</summary>\n\n![原题第2页](math9a/mat_09a_u41hw/p02.jpg)\n\n</details>",
+      "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质综合"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z"
+    },
+    {
+      "id": "MAT_09A_U41HW_013",
+      "code": "MAT_09A_U41HW_013",
+      "subject": "数学",
+      "kind": "text",
+      "title": "填空题",
+      "source": "九创数学第41课时 二次函数的图象与性质（综合）家庭作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "如图，在平面直角坐标系中有 $M(1,2)$，$N(3,3)$ 两点，如果抛物线 $y=ax^2(a>0)$ 与线段MN没有公共点，则a的取值范围是______。\n\n<div class=\"fig-row\"><img src=\"math9a/mat_09a_u41hw/figs/p02_q13_x46.jpg\" alt=\"本题配图\"></div>\n\n<details><summary>查看原题扫描图（第 2 页）</summary>\n\n![原题第2页](math9a/mat_09a_u41hw/p02.jpg)\n\n</details>",
+      "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质综合"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z"
+    },
+    {
+      "id": "MAT_09A_U41HW_014",
+      "code": "MAT_09A_U41HW_014",
+      "subject": "数学",
+      "kind": "text",
+      "title": "选择题",
+      "source": "九创数学第41课时 二次函数的图象与性质（综合）家庭作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "在平面直角坐标系中，将函数 $y=(x-1)^2+4$ 的图象先向左平移2个单位长度，再向下平移1个单位长度，所得抛物线对应的函数表达式为（ ）\n\nA．$y=(x+1)^2+5$　　B．$y=(x+1)^2+3$　　C．$y=(x-3)^2+3$　　D．$y=(x-3)^2+5$\n\n<details><summary>查看原题扫描图（第 2 页）</summary>\n\n![原题第2页](math9a/mat_09a_u41hw/p02.jpg)\n\n</details>",
+      "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质综合"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z"
+    },
+    {
+      "id": "MAT_09A_U41HW_015",
+      "code": "MAT_09A_U41HW_015",
+      "subject": "数学",
+      "kind": "text",
+      "title": "填空题",
+      "source": "九创数学第41课时 二次函数的图象与性质（综合）家庭作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "在平面直角坐标系xOy中，函数 $y=x^2+4x+4$ 的图象经过点 $(m,y_1)$ 和 $(m+1,y_2)$。若 $m>0$，则 $y_1$______$y_2$（填“>”“=”或“<”）。\n\n<details><summary>查看原题扫描图（第 2 页）</summary>\n\n![原题第2页](math9a/mat_09a_u41hw/p02.jpg)\n\n</details>",
+      "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质综合"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z"
+    },
+    {
+      "id": "MAT_09A_U41HW_016",
+      "code": "MAT_09A_U41HW_016",
+      "subject": "数学",
+      "kind": "text",
+      "title": "填空题",
+      "source": "九创数学第41课时 二次函数的图象与性质（综合）家庭作业",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "已知二次函数 $y=ax^2+bx+c$（a，b，c为常数，$a<0$）的图像过点 $A(-1,-1)$，则下列说法正确的是______。（填写所有正确说法的序号）① $a-b+c=-1$；② 若 $b>0$，则当 $-1<x<1$ 时，y随x的增大而增大；③ 若 $0<b<-2a$，则 $9a+3b+c<0$；④ 若关于x的一元二次方程 $ax^2+bx+c=x$ 有两个相等的实数根，则 $2a+b<1$。\n\n<details><summary>查看原题扫描图（第 2 页）</summary>\n\n![原题第2页](math9a/mat_09a_u41hw/p02.jpg)\n\n</details>",
+      "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
+      "tags": [
+        "二次函数",
+        "二次函数的图象与性质综合"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z"
+    },
+    {
+      "id": "MAT_09A_UT08_001",
+      "code": "MAT_09A_UT08_001",
+      "subject": "数学",
+      "kind": "text",
+      "title": "选择题",
+      "source": "九创数学限时作业8",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "抛物线 $y=3x^2+1$ 的顶点坐标为（ ）\n\nA．(3,0)　　B．(0,3)　　C．(1,0)　　D．(0,1)\n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_ut08/p01.jpg)\n\n</details>",
+      "solution": "【官方解析】\n\n<details><summary>展开查看</summary>\n\n【解答】解：抛物线\n属于\n的形式，顶点坐标为\n，其中\n，\n∴顶点坐标为\n．\n\n</details>",
+      "tags": [
+        "二次函数",
+        "限时作业8"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z",
+      "qtype": "choice",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "id": "MAT_09A_UT08_002",
+      "code": "MAT_09A_UT08_002",
+      "subject": "数学",
+      "kind": "text",
+      "title": "选择题",
+      "source": "九创数学限时作业8",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "一元二次方程 $x^2-2x+3=0$ 的根的情况是（ ）\n\nA．没有实数根　　B．有两个相等的实数根　　C．有两个不相等的实数根　　D．无法判断根的情况\n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_ut08/p01.jpg)\n\n</details>",
+      "solution": "【官方解析】\n\n<details><summary>展开查看</summary>\n\n【解答】解：∵一元二次方程为\n，\n∴\n，\n，\n.\n∵\n，\n∴方程没有实数根．\n\n</details>",
+      "tags": [
+        "二次函数",
+        "限时作业8"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z",
+      "qtype": "choice",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "id": "MAT_09A_UT08_003",
+      "code": "MAT_09A_UT08_003",
+      "subject": "数学",
+      "kind": "text",
+      "title": "选择题",
+      "source": "九创数学限时作业8",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "将抛物线 $y=-2x^2$ 向右平移5个单位长度，再向下平移2个单位长度，得到的抛物线是（ ）\n\nA．$y=-2(x-5)^2-2$　　B．$y=-2(x-5)^2+2$　　C．$y=-2(x+5)^2+2$　　D．$y=-2(x+5)^2-2$\n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_ut08/p01.jpg)\n\n</details>",
+      "solution": "【官方解析】\n\n<details><summary>展开查看</summary>\n\n【解答】解：二次函数\n的顶点坐标为\n，\n向右平移个单位长度，再向下平移\n个单位长度，得到的抛物线的顶点坐标为\n，\n平移后得到的抛物线的解析式为\n．\n\n</details>",
+      "tags": [
+        "二次函数",
+        "限时作业8"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z",
+      "qtype": "choice",
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "id": "MAT_09A_UT08_004",
+      "code": "MAT_09A_UT08_004",
+      "subject": "数学",
+      "kind": "text",
+      "title": "选择题",
+      "source": "九创数学限时作业8",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "在一次体育测试中，八（6）班的15名女生的仰卧起坐成绩如下表：成绩（次/分钟）38、39、40、41、42、43、44、45；人数1、0、2、3、4、3、1、1。该15名女生的仰卧起坐成绩的中位数和众数分别是（ ）\n\nA．41，42　　B．41，43　　C．42，42　　D．43，42\n\n<details><summary>查看原题扫描图（第 1 页）</summary>\n\n![原题第1页](math9a/mat_09a_ut08/p01.jpg)\n\n</details>",
+      "solution": "【官方解析】\n\n<details><summary>展开查看</summary>\n\n【解答】解：将数据按照从小到大顺序排列：38，40，40，41，41，41，42，42，42，42，43，43，43，44，45．\n\n∵总人数\n，\n∴中位数为第个数据，即为\n；\n∵\n出现\n次，出现的次数最多，\n∴众数为\n；\n∴中位数和众数分别为\n和\n．\n\n</details>",
+      "tags": [
+        "二次函数",
+        "限时作业8"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z",
+      "qtype": "choice",
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "id": "MAT_09A_UT08_005",
+      "code": "MAT_09A_UT08_005",
+      "subject": "数学",
+      "kind": "text",
+      "title": "选择题",
+      "source": "九创数学限时作业8",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "若反比例函数 $y=\\frac{k}{x}(k\\neq0)(k<0)$，则下列结论正确的是（ ）\n\nA．图象位于第一、三象限　　B．在每个象限内，y随x的增大而增大　　C．y随x的增大而增大　　D．函数图象与坐标轴有交点\n\n<details><summary>查看原题扫描图（第 2 页）</summary>\n\n![原题第2页](math9a/mat_09a_ut08/p02.jpg)\n\n</details>",
+      "solution": "【官方解析】\n\n<details><summary>展开查看</summary>\n\n【解答】解：已知反比例函数\n中\n．\n∵\n，\n∴函数图象位于第二、四象限，故A 错误；\n∵\n时，在每个象限内，\n随\n的增大而增大，\n∴B 正确；\nC 选项未限定在同一象限内，增减性不成立，故C 错误；\n∵\n，\n，\n∴函数图象与坐标轴无交点，故D 错误．\n\n</details>",
+      "tags": [
+        "二次函数",
+        "限时作业8"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z",
+      "qtype": "choice",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "id": "MAT_09A_UT08_006",
+      "code": "MAT_09A_UT08_006",
+      "subject": "数学",
+      "kind": "text",
+      "title": "选择题",
+      "source": "九创数学限时作业8",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "已知圆锥的底面圆半径为5，母线长为12，则该圆锥的侧面积为（ ）\n\nA．30　　B．$60\\pi$　　C．$20\\pi$　　D．60\n\n<details><summary>查看原题扫描图（第 2 页）</summary>\n\n![原题第2页](math9a/mat_09a_ut08/p02.jpg)\n\n</details>",
+      "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
+      "tags": [
+        "二次函数",
+        "限时作业8"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z",
+      "qtype": "choice",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "id": "MAT_09A_UT08_007",
+      "code": "MAT_09A_UT08_007",
+      "subject": "数学",
+      "kind": "text",
+      "title": "选择题",
+      "source": "九创数学限时作业8",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "如图，一个圆形飞镖盘被等分成8个扇形，若每次投掷飞镖都能扎中飞镖盘，则随机投掷一次飞镖，恰好扎中阴影部分的概率是（ ）\n\nA．$\\frac{1}{8}$　　B．$\\frac{1}{4}$　　C．$\\frac{1}{3}$　　D．$\\frac{3}{8}$\n\n<div class=\"fig-row\"><img src=\"math9a/mat_09a_ut08/figs/p02_q07_x102.png\" alt=\"本题配图\"></div>\n\n<details><summary>查看原题扫描图（第 2 页）</summary>\n\n![原题第2页](math9a/mat_09a_ut08/p02.jpg)\n\n</details>",
+      "solution": "【官方解析】\n\n<details><summary>展开查看</summary>\n\n【解答】解：∵圆形飞镖盘被等分成8 个扇形，其中阴影部分占3 个扇形，\n∴恰好扎中阴影部分的概率是\n．\n\n</details>",
+      "tags": [
+        "二次函数",
+        "限时作业8"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z",
+      "qtype": "choice",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "id": "MAT_09A_UT08_008",
+      "code": "MAT_09A_UT08_008",
+      "subject": "数学",
+      "kind": "text",
+      "title": "选择题",
+      "source": "九创数学限时作业8",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "点 $A(m-1,y_1)$，$B(m,y_2)$ 都在二次函数 $y=(x-1)^2$ 的图象上。若 $y_1<y_2$，则 $m$ 的取值范围为（ ）\n\nA．$m>2$　　B．$m>\\frac{3}{2}$　　C．$m<1$　　D．$\\frac{3}{2}<m<2$\n\n<details><summary>查看原题扫描图（第 3 页）</summary>\n\n![原题第3页](math9a/mat_09a_ut08/p03.jpg)\n\n</details>",
+      "solution": "【官方解析】\n\n<details><summary>展开查看</summary>\n\n【解答】解：∵点A（m﹣1，y1），B（m，y2）都在二次函数y＝（x﹣1）2 的图象上，\n∴y1＝（m﹣1﹣1）2＝（m﹣2）2，\ny2＝（m﹣1）2，\n∵y1＜y2，\n∴（m﹣2）2＜（m﹣1）2，\n∴（m﹣2）2﹣（m﹣1）2＜0，\n即﹣2m+3＜0，\n∴m＞\n，\n故选：B．\n\n</details>",
+      "tags": [
+        "二次函数",
+        "限时作业8"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z",
+      "qtype": "choice",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "id": "MAT_09A_UT08_009",
+      "code": "MAT_09A_UT08_009",
+      "subject": "数学",
+      "kind": "text",
+      "title": "选择题",
+      "source": "九创数学限时作业8",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "若关于 $x$ 的一元二次方程 $ax^2+bx+2=0(a\\neq0)$ 有一解为 $x=-2026$，则一元二次方程 $a(x-2)^2+bx=2b-2$ 必有一解为（ ）\n\nA．$x=-2022$　　B．$x=-2024$　　C．$x=2026$　　D．$x=2028$\n\n<details><summary>查看原题扫描图（第 3 页）</summary>\n\n![原题第3页](math9a/mat_09a_ut08/p03.jpg)\n\n</details>",
+      "solution": "【官方解析】\n\n<details><summary>展开查看</summary>\n\n【解答】解：∵关于\n的一元二次方程\n有一解为\n，\n∴\n．\n整理方程\n，\n得\n，\n令\n，则方程变为\n，与原方程结构完全相同，\n∴该方程的一个解为\n，\n即\n，解得\n．\n\n</details>",
+      "tags": [
+        "二次函数",
+        "限时作业8"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z",
+      "qtype": "choice",
+      "answer": [
+        "B"
+      ]
+    },
+    {
+      "id": "MAT_09A_UT08_010",
+      "code": "MAT_09A_UT08_010",
+      "subject": "数学",
+      "kind": "text",
+      "title": "选择题",
+      "source": "九创数学限时作业8",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "如图，在矩形 $ABCD$ 中，点 $E$ 在 $BC$ 边上，扇形 $MEN$ 与 $AD$ 边相切于点 $F$，点 $M$、$N$ 分别在 $AB$、$CD$ 边上，$\\odot O$ 是 $\\triangle MBE$ 的内切圆。若 $AB=3$，$BC=4$，$\\angle MEN=90^\\circ$，则 $\\odot O$ 的半径为（ ）\n\nA．2　　B．1　　C．0.7　　D．0.5\n\n<div class=\"fig-row\"><img src=\"math9a/mat_09a_ut08/figs/p03_q10_x179.png\" alt=\"本题配图\"></div>\n\n<details><summary>查看原题扫描图（第 3 页）</summary>\n\n![原题第3页](math9a/mat_09a_ut08/p03.jpg)\n\n</details>",
+      "solution": "【官方解析】\n\n<details><summary>展开查看</summary>\n\n【解答】解：如图，连接\n，\n∵矩形\n，\n∴\n，\n∵扇形\n与\n边相切于点F，\n∴\n，即\n，\n∴四边形\n是矩形，\n∴\n，\n∴\n，\n∵\n，\n∴\n，\n∴\n，\n∴\n，\n∴\n，\n设\n，\n，则\n，\n在\n中，\n，\n∴\n，\n∴\n，\n∴\n，\n∵\n是\n的内切圆，\n∴\n的半径\n．\n\n</details>",
+      "tags": [
+        "二次函数",
+        "限时作业8"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z",
+      "qtype": "choice",
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "id": "MAT_09A_UT08_011",
+      "code": "MAT_09A_UT08_011",
+      "subject": "数学",
+      "kind": "text",
+      "title": "填空题",
+      "source": "九创数学限时作业8",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "$\\odot O$ 的半径为6，$P$ 为平面上一点，$OP=4$，则 $P$ 在 $\\odot O$ ____（内、上或外）\n\n<details><summary>查看原题扫描图（第 4 页）</summary>\n\n![原题第4页](math9a/mat_09a_ut08/p04.jpg)\n\n</details>",
+      "solution": "【官方解析】\n\n<details><summary>展开查看</summary>\n\n【解答】解：∵\n的半径\n，点\n到圆心的距离\n．\n∴点\n在\n内．\n\n</details>",
+      "tags": [
+        "二次函数",
+        "限时作业8"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z"
+    },
+    {
+      "id": "MAT_09A_UT08_012",
+      "code": "MAT_09A_UT08_012",
+      "subject": "数学",
+      "kind": "text",
+      "title": "填空题",
+      "source": "九创数学限时作业8",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "若关于 $x$ 的一元二次方程 $x^2-4x+k=0$ 的一个根是 $-2$，则另一个根是____.\n\n<details><summary>查看原题扫描图（第 5 页）</summary>\n\n![原题第5页](math9a/mat_09a_ut08/p05.jpg)\n\n</details>",
+      "solution": "【官方解析】\n\n<details><summary>展开查看</summary>\n\n【解答】解：设方程的另一个根为\n，\n∵一元二次方程\n的两根之和为\n，\n∴对于方程\n，\n，\n，两根之和为\n，\n∵方程的一个根为\n，\n∴\n，\n∴\n．\n\n</details>",
+      "tags": [
+        "二次函数",
+        "限时作业8"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z"
+    },
+    {
+      "id": "MAT_09A_UT08_013",
+      "code": "MAT_09A_UT08_013",
+      "subject": "数学",
+      "kind": "text",
+      "title": "填空题",
+      "source": "九创数学限时作业8",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "将抛物线 $y=(x-3)^2-2$ 向右平移____个单位长度后经过点 $A(2,2)$.\n\n<details><summary>查看原题扫描图（第 5 页）</summary>\n\n![原题第5页](math9a/mat_09a_ut08/p05.jpg)\n\n</details>",
+      "solution": "【官方解析】\n\n<details><summary>展开查看</summary>\n\n【解答】解：∵将抛物线y＝（x﹣3）2﹣2 向右平移后经过点A（2，2），\n∴设平移后解析式为：y＝（x﹣3﹣a）2﹣2（a 为平移的单位，a＞0），\n则2＝（2﹣3﹣a）2﹣2，\n解得：a＝1 或a＝﹣3（不符题意，舍去），\n故答案为：1．\n\n</details>",
+      "tags": [
+        "二次函数",
+        "限时作业8"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z"
+    },
+    {
+      "id": "MAT_09A_UT08_014",
+      "code": "MAT_09A_UT08_014",
+      "subject": "数学",
+      "kind": "text",
+      "title": "填空题",
+      "source": "九创数学限时作业8",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "若反比例函数 $y=\\frac{2}{x}$ 的图象上有两点 $A(1,y_1)$、$B(2,y_2)$，则 $y_1$____$y_2$（填“>”或“=”或“<”）.\n\n<details><summary>查看原题扫描图（第 5 页）</summary>\n\n![原题第5页](math9a/mat_09a_ut08/p05.jpg)\n\n</details>",
+      "solution": "【官方解析】\n\n<details><summary>展开查看</summary>\n\n【解答】解：∵点\n在反比例函数\n的图象上，\n∴将\n代入解析式，得\n，\n∵点\n在反比例函数\n的图象上，\n∴将\n代入解析式，得\n，\n∵\n，\n∴\n．\n\n</details>",
+      "tags": [
+        "二次函数",
+        "限时作业8"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z"
+    },
+    {
+      "id": "MAT_09A_UT08_015",
+      "code": "MAT_09A_UT08_015",
+      "subject": "数学",
+      "kind": "text",
+      "title": "填空题",
+      "source": "九创数学限时作业8",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "有一组数据1，2，3，6，这组数据的离差平方和是____.\n\n<details><summary>查看原题扫描图（第 5 页）</summary>\n\n![原题第5页](math9a/mat_09a_ut08/p05.jpg)\n\n</details>",
+      "solution": "【官方解析】\n\n<details><summary>展开查看</summary>\n\n【解答】解：∵给定数据为1，2，3，6，共4 个数据．\n∴数据的平均数\n．\n\n∴离差平方和为\n．\n．\n\n</details>",
+      "tags": [
+        "二次函数",
+        "限时作业8"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z",
+      "qtype": "fill",
+      "answer": [
+        "14"
+      ]
+    },
+    {
+      "id": "MAT_09A_UT08_016",
+      "code": "MAT_09A_UT08_016",
+      "subject": "数学",
+      "kind": "text",
+      "title": "填空题",
+      "source": "九创数学限时作业8",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "$A(-2,y_1)$、$B(1,y_2)$、$C(2,y_3)$ 是抛物线 $y=-2(x+1)^2+k$ 上三点，$y_1$、$y_2$、$y_3$ 的大小关系为____.\n\n<details><summary>查看原题扫描图（第 6 页）</summary>\n\n![原题第6页](math9a/mat_09a_ut08/p06.jpg)\n\n</details>",
+      "solution": "【官方解析】\n\n<details><summary>展开查看</summary>\n\n【解答】解：∵抛物线y＝﹣2（x+1）2+k 的开口向下，对称轴为直线x＝﹣1，\n而C（2，y3）离直线x＝﹣1 的距离最远，A（﹣2，y1）点离直线x＝﹣1 最近，\n∴y1＞y2＞y3．\n故答案为：y1＞y2＞y3．\n\n</details>",
+      "tags": [
+        "二次函数",
+        "限时作业8"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z",
+      "qtype": "fill",
+      "answer": [
+        "y1＞y2＞y3"
+      ]
+    },
+    {
+      "id": "MAT_09A_UT08_017",
+      "code": "MAT_09A_UT08_017",
+      "subject": "数学",
+      "kind": "text",
+      "title": "填空题",
+      "source": "九创数学限时作业8",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "如图，在等腰直角三角形 $ABC$ 中，$\\angle BAC=90^\\circ$，$BC=4$。以点 $C$ 为圆心，$AC$ 为半径画弧，交 $BC$ 于点 $E$；以点 $B$ 为圆心，$BA$ 为半径画弧，交 $BC$ 于点 $F$，则图中阴影部分的面积是____.\n\n<div class=\"fig-row\"><img src=\"math9a/mat_09a_ut08/figs/p06_q17_x305.jpg\" alt=\"本题配图\"><img src=\"math9a/mat_09a_ut08/figs/p06_q17_x314.png\" alt=\"本题配图\"><img src=\"math9a/mat_09a_ut08/figs/p06_q17_x316.png\" alt=\"本题配图\"></div>\n\n<details><summary>查看原题扫描图（第 6 页）</summary>\n\n![原题第6页](math9a/mat_09a_ut08/p06.jpg)\n\n</details>",
+      "solution": "【官方解析】\n\n<details><summary>展开查看</summary>\n\n【解答】解：等腰直角三角形\n中，\n，\n，\n，\n，\n右下角的阴影面积表示为：\n，\n故整个阴影的面积为：\n．\n\n</details>",
+      "tags": [
+        "二次函数",
+        "限时作业8"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z"
+    },
+    {
+      "id": "MAT_09A_UT08_018",
+      "code": "MAT_09A_UT08_018",
+      "subject": "数学",
+      "kind": "text",
+      "title": "填空题",
+      "source": "九创数学限时作业8",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "如图，在平面直角坐标系中，正方形 $OABC$ 的边长为4，边 $OA$、$OC$ 分别在 $x$ 轴、$y$ 轴的正半轴上，把正方形 $OABC$ 的内部及边上，横、纵坐标均为整数的点称为好点。点 $P$ 为抛物线 $y=-(x-m)^2+m+2$ 的顶点。若点 $P$ 在正方形 $OABC$ 内部，该抛物线下方（包括边界）恰好存在8个好点，求 $m$ 的取值范围.\n\n<div class=\"fig-row\"><img src=\"math9a/mat_09a_ut08/figs/p06_q18_x320.jpg\" alt=\"本题配图\"></div>\n\n<details><summary>查看原题扫描图（第 6 页）</summary>\n\n![原题第6页](math9a/mat_09a_ut08/p06.jpg)\n\n</details>",
+      "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
+      "tags": [
+        "二次函数",
+        "限时作业8"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z"
+    },
+    {
+      "id": "MAT_09A_UT08_019",
+      "code": "MAT_09A_UT08_019",
+      "subject": "数学",
+      "kind": "text",
+      "title": "解答题",
+      "source": "九创数学限时作业8",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "解方程：(1) $x^2-6x+5=0$；(2) $x(x+3)=2x+6$.\n\n<details><summary>查看原题扫描图（第 7 页）</summary>\n\n![原题第7页](math9a/mat_09a_ut08/p07.jpg)\n\n</details>",
+      "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
+      "tags": [
+        "二次函数",
+        "限时作业8"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z"
+    },
+    {
+      "id": "MAT_09A_UT08_020",
+      "code": "MAT_09A_UT08_020",
+      "subject": "数学",
+      "kind": "text",
+      "title": "解答题",
+      "source": "九创数学限时作业8",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "如图，一次函数 $y=kx+b$（$k$、$b$ 为常数，且 $k\\neq0$）的图象与反比例函数 $y=\\frac{m}{x}$（$m$ 为常数，且 $m\\neq0$）的图象相交于 $A(-4,n)$、$B(2,-4)$ 两点，与 $x$ 轴交于点 $C$。(1)求反比例函数的解析式和点 $A$ 的坐标；(2)连接 $OA$、$OB$，求 $\\triangle AOB$ 的面积.\n\n<details><summary>查看原题扫描图（第 7 页）</summary>\n\n![原题第7页](math9a/mat_09a_ut08/p07.jpg)\n\n</details>",
+      "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
+      "tags": [
+        "二次函数",
+        "限时作业8"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z"
+    },
+    {
+      "id": "MAT_09A_UT08_021",
+      "code": "MAT_09A_UT08_021",
+      "subject": "数学",
+      "kind": "text",
+      "title": "解答题",
+      "source": "九创数学限时作业8",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "【数据收集】某校为提高学生跳绳能力，组织跳绳训练。在组织跳绳训练前抽取了15名男生的1分钟跳绳测试成绩，获得以下按序排列后的数据（单位：次）：108，122，124，125，131，138，145，148，152，158，161，167，169，178，181。【数据整理】训练一个月后，对这15位男同学又一次进行1分钟的跳绳测试。右图是训练前后跳绳成绩的箱线图。(1)【数据分析】在训练前的箱线图中：$a$=____，$b$=____，$c$=____；(2)【数据应用】若学校以训练后的成绩为依据，要制定男生1分钟跳绳成绩优秀的标准，要让跳绳成绩前25%的男生达到优秀，则优秀的标准可制定为测试成绩达到____次；(3)结合箱线图，请从中间水平或者成绩稳定性的角度评价这一个月的训练效果.\n\n<div class=\"fig-row\"><img src=\"math9a/mat_09a_ut08/figs/p08_q21_x407.jpg\" alt=\"本题配图\"></div>\n\n<details><summary>查看原题扫描图（第 8 页）</summary>\n\n![原题第8页](math9a/mat_09a_ut08/p08.jpg)\n\n</details>",
+      "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
+      "tags": [
+        "二次函数",
+        "限时作业8"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z"
+    },
+    {
+      "id": "MAT_09A_UT08_022",
+      "code": "MAT_09A_UT08_022",
+      "subject": "数学",
+      "kind": "text",
+      "title": "解答题",
+      "source": "九创数学限时作业8",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "2026爱知名古屋亚运会落下帷幕，中国体育代表团斩获169金89银83铜，总计341枚奖牌，创造亚运会境外参赛金牌数历史最佳战绩！九年级开展“亚运逐梦，青春自强”主题班会。老师准备三张运动员获奖图片，分别记为A，B，C。现将三张图片背面朝上放置（图片背面完全相同）。(1)老师请小丽任意抽取一张，正好抽到她喜欢的项目女子乒乓球团体的概率为____；(2)三张图片搅匀后小明先从中随机抽取一张，不放回，小刚再从剩余的两张图片中随机抽取一张，然后两人根据抽到的图片介绍对应的亚运比赛项目。用画树状图或列表的方法，求小明和小刚介绍的都是团体项目的概率.\n\n<div class=\"fig-row\"><img src=\"math9a/mat_09a_ut08/figs/p09_q22_x426.png\" alt=\"本题配图\"></div>\n\n<details><summary>查看原题扫描图（第 9 页）</summary>\n\n![原题第9页](math9a/mat_09a_ut08/p09.jpg)\n\n</details>",
+      "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
+      "tags": [
+        "二次函数",
+        "限时作业8"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z"
+    },
+    {
+      "id": "MAT_09A_UT08_023",
+      "code": "MAT_09A_UT08_023",
+      "subject": "数学",
+      "kind": "text",
+      "title": "解答题",
+      "source": "九创数学限时作业8",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "杭州特产专卖店春季热销春笋干货，经销商统计了3月份到5月份的销量，3月份销售2500千克，5月份销售3600千克，且从3月份到5月份销售量的月增长率相同。(1)求该专卖店春笋干货销售量的月增长率；(2)该春笋干货进价为每千克25元，按每千克45元出售，平均每天可售出100千克。市场调查发现：单价每降低1元，平均每天销量可增加10千克。①若该专卖店想平均每天获利2090元，为尽可能让利于顾客，每千克春笋干货应降价多少元？②当每千克春笋干货降价____元时，专卖店取得最大利润，最大利润是____元.\n\n<details><summary>查看原题扫描图（第 9 页）</summary>\n\n![原题第9页](math9a/mat_09a_ut08/p09.jpg)\n\n</details>",
+      "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
+      "tags": [
+        "二次函数",
+        "限时作业8"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z"
+    },
+    {
+      "id": "MAT_09A_UT08_024",
+      "code": "MAT_09A_UT08_024",
+      "subject": "数学",
+      "kind": "text",
+      "title": "解答题",
+      "source": "九创数学限时作业8",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "新定义：已知关于 $x$ 的一元二次方程 $a_1x^2+b_1x+c_1=0$ 的两根之和 $x_1+x_2$ 与两根之积 $x_1\\cdot x_2$ 分别是另一个一元二次方程 $a_2x^2+b_2x+c_2=0$ 的两个根，则一元二次方程 $a_2x^2+b_2x+c_2=0$ 称为一元二次方程 $a_1x^2+b_1x+c_1=0$ 的“再生韦达方程”，一元二次方程 $a_1x^2+b_1x+c_1=0$ 称为“原生方程”。比如：一元二次方程 $x^2-2x-3=0$ 的两根分别为 $x_1=3$，$x_2=-1$，则 $x_1+x_2=2$，$x_1\\cdot x_2=-3$，所以它的“再生韦达方程”为 $x^2+x-6=0$。(1)已知一元二次方程 $x^2-5x+6=0$，则 $x_1+x_2$=____，$x_1\\cdot x_2$=____，并求它的“再生韦达方程”；(2)已知“再生韦达方程”$x^2+x-30=0$，求它的“原生方程”.\n\n<details><summary>查看原题扫描图（第 10 页）</summary>\n\n![原题第10页](math9a/mat_09a_ut08/p10.jpg)\n\n</details>",
+      "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
+      "tags": [
+        "二次函数",
+        "限时作业8"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z"
+    },
+    {
+      "id": "MAT_09A_UT08_025",
+      "code": "MAT_09A_UT08_025",
+      "subject": "数学",
+      "kind": "text",
+      "title": "解答题",
+      "source": "九创数学限时作业8",
+      "difficulty": "未评级",
+      "link": "",
+      "content": "【概念认识】在同一个圆中两条互相垂直且相等的弦定义为“等垂弦”，两条弦所在直线的交点为等垂弦的分割点。如图①，$AB$、$CD$ 是 $\\odot O$ 的弦，如果 $AB=CD$，$AB\\perp CD$，垂足为 $E$，则 $AB$、$CD$ 是等垂弦，$E$ 为等垂 $AB$、$CD$ 的分割点。【数学理解】(1)如图②，$AB$ 是 $\\odot O$ 的弦，作 $OC\\perp OA$、$OD\\perp OB$，分别交 $\\odot O$ 于点 $C$、$D$，连接 $CD$。求证：$AB$、$CD$ 是 $\\odot O$ 的等垂弦；(2)在 $\\odot O$ 中，$\\odot O$ 的半径为5，$E$ 为等垂弦 $AB$、$CD$ 的分割点，$\\frac{BE}{AE}=\\frac{1}{3}$，求 $AB$ 的长度；【问题解决】(3)$AB$、$CD$ 是 $\\odot O$ 的两条弦，$CD=\\frac{1}{2}AB$，且 $CD\\perp AB$，垂足为 $F$。若 $\\odot O$ 的半径为 $r$，$AB=mr$（$m$ 为常数），垂足 $F$ 与 $\\odot O$ 的位置关系随 $m$ 的值变化而变化，直接写出点 $F$ 与 $\\odot O$ 的位置关系及对应的 $m$ 的取值范围。【图①：$\\odot O$ 中弦 $AB$ 水平、弦 $CD$ 竖直，交于圆内点 $E$；图②：$A$ 左 $B$ 右上为弦 $AB$ 两端，$C$ 在顶部、$D$ 在底部，$OC\\perp OA$、$OD\\perp OB$；图③：$\\odot O$ 中弦 $AB$】\n\n<div class=\"fig-row\"><img src=\"math9a/mat_09a_ut08/figs/p11_q25_x512.jpg\" alt=\"本题配图\"><img src=\"math9a/mat_09a_ut08/figs/p11_q25_x527.jpg\" alt=\"本题配图\"></div>\n\n<details><summary>查看原题扫描图（第 11 页）</summary>\n\n![原题第11页](math9a/mat_09a_ut08/p11.jpg)\n\n</details>",
+      "solution": "本题为原始试卷题目，官方解析见下方原题 PDF 对应页面。",
+      "tags": [
+        "二次函数",
+        "限时作业8"
+      ],
+      "images": [],
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "updatedAt": "2026-12-05T07:32:44.556Z"
     }
   ],
   "lists": [
@@ -14230,6 +16291,196 @@
         "MAT_09A_UT05_008",
         "MAT_09A_UT05_009",
         "MAT_09A_UT05_010"
+      ]
+    },
+    {
+      "id": "list_U37HW",
+      "code": "U37HW",
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "title": "九上数学·第37课时 二次函数的图象与性质2 家庭作业",
+      "category": "进阶",
+      "type": "我的题单",
+      "author": "题目库",
+      "favorites": 0,
+      "description": "九创数学第37课时 二次函数的图象与性质2 家庭作业，共 10 题。2026-12 新导入。",
+      "codes": [
+        "MAT_09A_U37HW_001",
+        "MAT_09A_U37HW_002",
+        "MAT_09A_U37HW_003",
+        "MAT_09A_U37HW_004",
+        "MAT_09A_U37HW_005",
+        "MAT_09A_U37HW_006",
+        "MAT_09A_U37HW_007",
+        "MAT_09A_U37HW_008",
+        "MAT_09A_U37HW_009",
+        "MAT_09A_U37HW_010"
+      ]
+    },
+    {
+      "id": "list_U38CL",
+      "code": "U38CL",
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "title": "九上数学·第38课时 二次函数的图象与性质3 课堂作业",
+      "category": "进阶",
+      "type": "我的题单",
+      "author": "题目库",
+      "favorites": 0,
+      "description": "九创数学第38课时 二次函数的图象与性质3 课堂作业，共 11 题。2026-12 新导入。",
+      "codes": [
+        "MAT_09A_U38CL_001",
+        "MAT_09A_U38CL_002",
+        "MAT_09A_U38CL_003",
+        "MAT_09A_U38CL_004",
+        "MAT_09A_U38CL_005",
+        "MAT_09A_U38CL_006",
+        "MAT_09A_U38CL_007",
+        "MAT_09A_U38CL_008",
+        "MAT_09A_U38CL_009",
+        "MAT_09A_U38CL_010",
+        "MAT_09A_U38CL_011"
+      ]
+    },
+    {
+      "id": "list_U38HW",
+      "code": "U38HW",
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "title": "九上数学·第38课时 二次函数的图象与性质3 家庭作业",
+      "category": "进阶",
+      "type": "我的题单",
+      "author": "题目库",
+      "favorites": 0,
+      "description": "九创数学第38课时 二次函数的图象与性质3 家庭作业，共 11 题。2026-12 新导入。",
+      "codes": [
+        "MAT_09A_U38HW_001",
+        "MAT_09A_U38HW_002",
+        "MAT_09A_U38HW_003",
+        "MAT_09A_U38HW_004",
+        "MAT_09A_U38HW_005",
+        "MAT_09A_U38HW_006",
+        "MAT_09A_U38HW_007",
+        "MAT_09A_U38HW_008",
+        "MAT_09A_U38HW_009",
+        "MAT_09A_U38HW_010",
+        "MAT_09A_U38HW_011"
+      ]
+    },
+    {
+      "id": "list_U39HW",
+      "code": "U39HW",
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "title": "九上数学·第39课时 二次函数的图象与性质4 家庭作业",
+      "category": "进阶",
+      "type": "我的题单",
+      "author": "题目库",
+      "favorites": 0,
+      "description": "九创数学第39课时 二次函数的图象与性质4 家庭作业，共 12 题。2026-12 新导入。",
+      "codes": [
+        "MAT_09A_U39HW_001",
+        "MAT_09A_U39HW_002",
+        "MAT_09A_U39HW_003",
+        "MAT_09A_U39HW_004",
+        "MAT_09A_U39HW_005",
+        "MAT_09A_U39HW_006",
+        "MAT_09A_U39HW_007",
+        "MAT_09A_U39HW_008",
+        "MAT_09A_U39HW_009",
+        "MAT_09A_U39HW_010",
+        "MAT_09A_U39HW_011",
+        "MAT_09A_U39HW_012"
+      ]
+    },
+    {
+      "id": "list_U40CL",
+      "code": "U40CL",
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "title": "九上数学·第40课时 二次函数的图象与性质5 课堂作业",
+      "category": "进阶",
+      "type": "我的题单",
+      "author": "题目库",
+      "favorites": 0,
+      "description": "九创数学第40课时 二次函数的图象与性质5 课堂作业，共 14 题。2026-12 新导入。",
+      "codes": [
+        "MAT_09A_U40CL_001",
+        "MAT_09A_U40CL_002",
+        "MAT_09A_U40CL_003",
+        "MAT_09A_U40CL_004",
+        "MAT_09A_U40CL_005",
+        "MAT_09A_U40CL_006",
+        "MAT_09A_U40CL_007",
+        "MAT_09A_U40CL_008",
+        "MAT_09A_U40CL_009",
+        "MAT_09A_U40CL_010",
+        "MAT_09A_U40CL_011",
+        "MAT_09A_U40CL_012",
+        "MAT_09A_U40CL_013",
+        "MAT_09A_U40CL_014"
+      ]
+    },
+    {
+      "id": "list_U41HW",
+      "code": "U41HW",
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "title": "九上数学·第41课时 二次函数的图象与性质（综合）家庭作业",
+      "category": "进阶",
+      "type": "我的题单",
+      "author": "题目库",
+      "favorites": 0,
+      "description": "九创数学第41课时 二次函数的图象与性质（综合）家庭作业，共 16 题。2026-12 新导入。",
+      "codes": [
+        "MAT_09A_U41HW_001",
+        "MAT_09A_U41HW_002",
+        "MAT_09A_U41HW_003",
+        "MAT_09A_U41HW_004",
+        "MAT_09A_U41HW_005",
+        "MAT_09A_U41HW_006",
+        "MAT_09A_U41HW_007",
+        "MAT_09A_U41HW_008",
+        "MAT_09A_U41HW_009",
+        "MAT_09A_U41HW_010",
+        "MAT_09A_U41HW_011",
+        "MAT_09A_U41HW_012",
+        "MAT_09A_U41HW_013",
+        "MAT_09A_U41HW_014",
+        "MAT_09A_U41HW_015",
+        "MAT_09A_U41HW_016"
+      ]
+    },
+    {
+      "id": "list_UT08",
+      "code": "UT08",
+      "createdAt": "2026-12-05T07:32:44.556Z",
+      "title": "九上数学·限时作业8",
+      "category": "进阶",
+      "type": "我的题单",
+      "author": "题目库",
+      "favorites": 0,
+      "description": "九创数学限时作业8，共 25 题。2026-12 新导入。",
+      "codes": [
+        "MAT_09A_UT08_001",
+        "MAT_09A_UT08_002",
+        "MAT_09A_UT08_003",
+        "MAT_09A_UT08_004",
+        "MAT_09A_UT08_005",
+        "MAT_09A_UT08_006",
+        "MAT_09A_UT08_007",
+        "MAT_09A_UT08_008",
+        "MAT_09A_UT08_009",
+        "MAT_09A_UT08_010",
+        "MAT_09A_UT08_011",
+        "MAT_09A_UT08_012",
+        "MAT_09A_UT08_013",
+        "MAT_09A_UT08_014",
+        "MAT_09A_UT08_015",
+        "MAT_09A_UT08_016",
+        "MAT_09A_UT08_017",
+        "MAT_09A_UT08_018",
+        "MAT_09A_UT08_019",
+        "MAT_09A_UT08_020",
+        "MAT_09A_UT08_021",
+        "MAT_09A_UT08_022",
+        "MAT_09A_UT08_023",
+        "MAT_09A_UT08_024",
+        "MAT_09A_UT08_025"
       ]
     }
   ],
