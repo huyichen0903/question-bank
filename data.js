@@ -7923,86 +7923,6 @@
       "updatedAt": "2026-11-30T10:55:15.375Z"
     },
     {
-      "id": "MAT_09A_U13CL_001",
-      "code": "MAT_09A_U13CL_001",
-      "subject": "数学",
-      "kind": "text",
-      "title": "填空题第1题·圆与圆的位置关系课堂",
-      "source": "九创数学第13课时 圆与圆的位置关系课堂作业",
-      "difficulty": "未评级",
-      "link": "",
-      "content": "已知⊙A与⊙B外切，⊙C与⊙A、⊙B都内切，且AB＝5，AC＝6，BC＝7，那么⊙C的半径长是　   　．",
-      "solution": "",
-      "tags": [
-        "圆与圆的位置关系",
-        "两圆的位置关系计算",
-        "圆与圆的位置关系课堂"
-      ],
-      "images": [],
-      "createdAt": "2026-11-30T10:55:15.375Z",
-      "updatedAt": "2026-11-30T10:55:15.375Z"
-    },
-    {
-      "id": "MAT_09A_U13CL_002",
-      "code": "MAT_09A_U13CL_002",
-      "subject": "数学",
-      "kind": "text",
-      "title": "填空题第2题·圆与圆的位置关系课堂",
-      "source": "九创数学第13课时 圆与圆的位置关系课堂作业",
-      "difficulty": "未评级",
-      "link": "",
-      "content": "已知⊙A的半径AB长是5，点C在AB上，且AC＝3，如果⊙C与⊙A有公共点，那么⊙C的半径长r的取值范围是　   　．",
-      "solution": "",
-      "tags": [
-        "圆与圆的位置关系",
-        "两圆的位置关系计算",
-        "圆与圆的位置关系课堂"
-      ],
-      "images": [],
-      "createdAt": "2026-11-30T10:55:15.375Z",
-      "updatedAt": "2026-11-30T10:55:15.375Z"
-    },
-    {
-      "id": "MAT_09A_U13CL_003",
-      "code": "MAT_09A_U13CL_003",
-      "subject": "数学",
-      "kind": "text",
-      "title": "填空题第3题·圆与圆的位置关系课堂",
-      "source": "九创数学第13课时 圆与圆的位置关系课堂作业",
-      "difficulty": "未评级",
-      "link": "",
-      "content": "如图，已知∠POQ＝30°，点A、B在射线OQ上（点A在点O、B之间），半径长为2的⊙A与直线OP相切，半径长为3的⊙B与⊙A相交，那么OB的取值范围是　   　．\n\n第6题图第6题图第6题图第6题图第3题图第3题图第3题图第3题图第7题图第7题图第7题图第7题图![f](math9a/mat_09a_u13cl/image1.png)  ![f](math9a/mat_09a_u13cl/image2.png)   ![f](math9a/mat_09a_u13cl/image3.png)",
-      "solution": "",
-      "tags": [
-        "圆与圆的位置关系",
-        "两圆的位置关系计算",
-        "圆与圆的位置关系课堂"
-      ],
-      "images": [],
-      "createdAt": "2026-11-30T10:55:15.375Z",
-      "updatedAt": "2026-11-30T10:55:15.375Z"
-    },
-    {
-      "id": "MAT_09A_U13CL_004",
-      "code": "MAT_09A_U13CL_004",
-      "subject": "数学",
-      "kind": "text",
-      "title": "选择题第4题·圆与圆的位置关系课堂",
-      "source": "九创数学第13课时 圆与圆的位置关系课堂作业",
-      "difficulty": "未评级",
-      "link": "",
-      "content": "已知：关于x的一元二次方程x2﹣（R+r）x+$\\frac{1}{4}$d2＝0有两个相等的实数根，其中R、r分别是⊙O1、⊙O2的半径，d为两圆的圆心距，则⊙O1与⊙O2的位置关系是　   　．\n\nA．外离 B．外切 C．相交 D．内含",
-      "solution": "",
-      "tags": [
-        "圆与圆的位置关系",
-        "两圆的位置关系计算",
-        "圆与圆的位置关系课堂"
-      ],
-      "images": [],
-      "createdAt": "2026-11-30T10:55:15.375Z",
-      "updatedAt": "2026-11-30T10:55:15.375Z"
-    },
-    {
       "id": "MAT_09A_U13CL_005",
       "code": "MAT_09A_U13CL_005",
       "subject": "数学",
@@ -8012,7 +7932,7 @@
       "difficulty": "未评级",
       "link": "",
       "content": "在Rt△ABC中，∠ABC＝90°，AB＝6，BC＝8．分别以点A、C为圆心画圆，如果点B在⊙A上，⊙C与⊙A相交，且点A在⊙C外，那么⊙C的半径长r的取值范围是　   　．",
-      "solution": "",
+      "solution": "【解答】解：在Rt△ABC中，∠ABC＝90°，AB＝6，BC＝8，由勾股定理得：AC＝![f](math9a/mat_09a_u13cl/image14.png)＝10，![f](math9a/mat_09a_u13cl/image15.png)\n\n∵点B在⊙A上，\n\n∴⊙A的半径是6，\n\n设⊙A交AC于D，则AD＝6，CD＝10﹣6＝4，\n\n∵点A在⊙C外，\n\n∴⊙C的半径小于10，\n\n即r的取值范围是4＜r＜10，\n\n故答案为：4＜r＜10．",
       "tags": [
         "圆与圆的位置关系",
         "两圆的位置关系计算",
@@ -8032,7 +7952,7 @@
       "difficulty": "未评级",
       "link": "",
       "content": "如图，在矩形ABCD中，过点A的圆O交边AB于点E，交边AD于点F，已知AD＝5，AE＝2，AF＝4．如果以点D为圆心，r为半径的圆D与圆O有两个公共点，那么r的取值范围是　   　．",
-      "solution": "",
+      "solution": "【解答】解：如图，连接EF，\n\n![f](math9a/mat_09a_u13cl/image19.png)\n\n∵四边形ABCD是矩形，\n\n∴∠BAC＝90°，\n\n则EF是⊙O的直径，\n\n取EF的中点O，连接OD，作OG⊥AF，\n\n则点G是AF的中点，\n\n∴GF＝![f](math9a/mat_09a_u13cl/image20.png)AF＝2，\n\n∴OG是△AEF的中位数，\n\n∴OG＝![f](math9a/mat_09a_u13cl/image20.png)AE＝1，\n\n∴OF＝![f](math9a/mat_09a_u13cl/image21.png)＝![f](math9a/mat_09a_u13cl/image22.png)，OD＝![f](math9a/mat_09a_u13cl/image23.png)＝![f](math9a/mat_09a_u13cl/image24.png)，\n\n∵圆D与圆O有两个公共点，\n\n∴![f](math9a/mat_09a_u13cl/image24.png)﹣![f](math9a/mat_09a_u13cl/image25.png)＜r＜![f](math9a/mat_09a_u13cl/image24.png)+![f](math9a/mat_09a_u13cl/image25.png)，\n\n故答案为：![f](math9a/mat_09a_u13cl/image24.png)﹣![f](math9a/mat_09a_u13cl/image25.png)＜r＜![f](math9a/mat_09a_u13cl/image24.png)+![f](math9a/mat_09a_u13cl/image25.png)．",
       "tags": [
         "圆与圆的位置关系",
         "圆与圆的位置关系课堂"
@@ -8051,7 +7971,7 @@
       "difficulty": "未评级",
       "link": "",
       "content": "如图，已知Rt△ABC，∠C＝90°，AC＝6，BC＝8，分别以点A，B为圆心画圆，如果点C在⊙A内，点B在⊙A外，且⊙B与⊙A外切，那么⊙B的半径r的取值范围是　   　．",
-      "solution": "",
+      "solution": "【解答】解：在Rt△ABC中，AC＝6，BC＝8，\n\n∴AB＝![f](math9a/mat_09a_u13cl/image27.png)＝10，\n\n∵分别以点A，B为圆心画圆，如果点C在⊙A内，点B在⊙A外，且⊙B与⊙A外切，\n\n∴0＜r＜4\n\n故答案为：0＜r＜4．",
       "tags": [
         "圆与圆的位置关系",
         "两圆的位置关系计算",
@@ -8071,30 +7991,10 @@
       "difficulty": "未评级",
       "link": "",
       "content": "在矩形ABCD中，AB＝5，BC＝12，点E是边AB上一点（不与A、B重合），以点A为圆心，AE为半径作⊙A，如果⊙C与⊙A外切，那么⊙C的半径r的取值范围是　   　．",
-      "solution": "",
+      "solution": "【解答】解：∵四边形ABCD为矩形，\n\n∴∠B＝90°，AD＝BC＝12，\n\n在Rt△ABC中，AC＝![f](math9a/mat_09a_u13cl/image28.png)＝13，\n\n∵以点A为圆心，AE为半径作⊙A，如果⊙C与⊙A外切，\n\n可得：⊙C的半径r的取值范围是8＜r＜13．\n\n故答案为：8＜r＜13\n\n三．解答题（共2小题）",
       "tags": [
         "圆与圆的位置关系",
         "两圆的位置关系计算",
-        "圆与圆的位置关系课堂"
-      ],
-      "images": [],
-      "createdAt": "2026-11-30T10:55:15.375Z",
-      "updatedAt": "2026-11-30T10:55:15.375Z"
-    },
-    {
-      "id": "MAT_09A_U13CL_009",
-      "code": "MAT_09A_U13CL_009",
-      "subject": "数学",
-      "kind": "text",
-      "title": "解答题第9题·圆与圆的位置关系课堂",
-      "source": "九创数学第13课时 圆与圆的位置关系课堂作业",
-      "difficulty": "未评级",
-      "link": "",
-      "content": "如图，已知AB⊥BC于B，DC⊥BC于C，AC、DB交于点P．\n\n（1）当以AB为直径作⊙O1与以CD为直径的⊙O2相切于点F时，判断△ABC和△DBC之间的关系，说明理由，并直接写出切点F到P之间的距离；\n\n（2）若BC＝AB+CD，以点P为圆心作⊙P，使⊙P与直线BC相切，判断⊙P与以BC为直径的⊙O之间的位置关系，并说明理由．\n\n![f](math9a/mat_09a_u13cl/image4.png)",
-      "solution": "",
-      "tags": [
-        "圆与圆的位置关系",
-        "切线的判定与性质",
         "圆与圆的位置关系课堂"
       ],
       "images": [],
@@ -8111,7 +8011,7 @@
       "difficulty": "未评级",
       "link": "",
       "content": "如图1，在直角坐标系中，点A的坐标为（0，10），点B的坐标为（10，0），⊙P和⊙Q的半径分别为4和1．P从A开始在线段AO上以3单位/秒的速度移动，Q从OB的中点C开始在线段CO上以1单位/秒的速度移动，当其中一个点到达原点O时，另一点也随即停止运动．圆心移动时，圆也跟着移动．设点P和点Q运动的时间为t（秒）．如图2，当0＜t＜$\\frac{10}{3}$时，设四边形APQB的面积为s．\n\n（1）求s与t的函数关系式；\n\n（2）如图3，当⊙P和⊙Q外切时，求s的值；\n\n（3）在运动的过程中，是否存在某一时刻，⊙P和⊙Q内切，若存在，直接写出点P的坐标；若不存在，说明理由．\n\n![f](math9a/mat_09a_u13cl/image5.png)",
-      "solution": "",
+      "solution": "【解答】解：（1）依题意，得AP＝3t，CQ＝t．\n\n∵点A的坐标为（0，10），点B的坐标为（10，0），OB的中点C，\n\n∴OP＝OA﹣AP＝10﹣3t，\n\nOQ＝OC﹣CQ＝![f](math9a/mat_09a_u13cl/image46.png)OB﹣CQ\n\n＝![f](math9a/mat_09a_u13cl/image46.png)×10﹣t\n\n＝5﹣t，\n\n∴S四边形APQB＝S△OAB﹣S△OPQ\n\n＝![f](math9a/mat_09a_u13cl/image46.png)OA•OB﹣![f](math9a/mat_09a_u13cl/image46.png)OP•OQ\n\n＝![f](math9a/mat_09a_u13cl/image46.png)×10×10﹣![f](math9a/mat_09a_u13cl/image47.png)（10﹣3t）（5﹣t），\n\n∴S四边形APQB＝![f](math9a/mat_09a_u13cl/image48.png)．\n\n（2）当⊙P和⊙Q外切时，PQ＝4+1＝5．\n\n在Rt△OPQ中，OP2+OQ2＝PQ2，\n\n∴（10﹣3t）2+（5﹣t）2＝25，\n\n∴t＝2或t＝5（舍去），\n\n当t＝2时，\n\ns＝![f](math9a/mat_09a_u13cl/image49.png)\n\n＝44，\n\n当⊙P和⊙Q外切时，s＝44．\n\n（3）在运动的过程中，存在某一时刻，⊙P和⊙Q内切．\n\n当⊙P和⊙Q内切时，PQ＝4﹣1＝3．\n\n在Rt△OPQ中，OP2+OQ2＝PQ2，\n\n∴（10﹣3t）2+（5﹣t）2＝9，\n\n解得t＝![f](math9a/mat_09a_u13cl/image50.png)，\n\n∴点P的坐标为（0，![f](math9a/mat_09a_u13cl/image51.png)）．\n\n声明：试题解析著作权属菁优网所有，未经书面同意，不得复制发布",
       "tags": [
         "圆与圆的位置关系",
         "两圆的位置关系计算",
@@ -8219,85 +8119,6 @@
       ]
     },
     {
-      "id": "MAT_09A_U13CL_005",
-      "code": "MAT_09A_U13CL_005",
-      "subject": "数学",
-      "kind": "text",
-      "title": "解答题第5题·圆与圆的位置关系课堂",
-      "source": "九创数学第13课时 圆与圆的位置关系课堂作业",
-      "difficulty": "未评级",
-      "link": "",
-      "content": "在Rt△ABC中，∠ABC＝90°，AB＝6，BC＝8．分别以点A、C为圆心画圆，如果点B在⊙A上，⊙C与⊙A相交，且点A在⊙C外，那么⊙C的半径长r的取值范围是　4＜r＜10　．",
-      "solution": "【解答】解：在Rt△ABC中，∠ABC＝90°，AB＝6，BC＝8，由勾股定理得：AC＝![f](math9a/mat_09a_u13cl/image14.png)＝10，![f](math9a/mat_09a_u13cl/image15.png)\n\n∵点B在⊙A上，\n\n∴⊙A的半径是6，\n\n设⊙A交AC于D，则AD＝6，CD＝10﹣6＝4，\n\n∵点A在⊙C外，\n\n∴⊙C的半径小于10，\n\n即r的取值范围是4＜r＜10，\n\n故答案为：4＜r＜10．",
-      "tags": [
-        "圆与圆的位置关系",
-        "两圆的位置关系计算",
-        "圆与圆的位置关系课堂"
-      ],
-      "images": [],
-      "createdAt": "2026-11-30T10:55:15.375Z",
-      "updatedAt": "2026-11-30T10:55:15.375Z"
-    },
-    {
-      "id": "MAT_09A_U13CL_006",
-      "code": "MAT_09A_U13CL_006",
-      "subject": "数学",
-      "kind": "text",
-      "title": "解答题第6题·圆与圆的位置关系课堂",
-      "source": "九创数学第13课时 圆与圆的位置关系课堂作业",
-      "difficulty": "未评级",
-      "link": "",
-      "content": "如图，在矩形ABCD中，过点A的圆O交边AB于点E，交边AD于点F，已知AD＝5，AE＝2，AF＝4．如果以点D为圆心，r为半径的圆D与圆O有两个公共点，那么r的取值范围是　![f](math9a/mat_09a_u13cl/image16.png)﹣![f](math9a/mat_09a_u13cl/image17.png)＜r＜![f](math9a/mat_09a_u13cl/image16.png)+![f](math9a/mat_09a_u13cl/image17.png)　．\n\n![f](math9a/mat_09a_u13cl/image18.png)",
-      "solution": "【解答】解：如图，连接EF，\n\n![f](math9a/mat_09a_u13cl/image19.png)\n\n∵四边形ABCD是矩形，\n\n∴∠BAC＝90°，\n\n则EF是⊙O的直径，\n\n取EF的中点O，连接OD，作OG⊥AF，\n\n则点G是AF的中点，\n\n∴GF＝![f](math9a/mat_09a_u13cl/image20.png)AF＝2，\n\n∴OG是△AEF的中位数，\n\n∴OG＝![f](math9a/mat_09a_u13cl/image20.png)AE＝1，\n\n∴OF＝![f](math9a/mat_09a_u13cl/image21.png)＝![f](math9a/mat_09a_u13cl/image22.png)，OD＝![f](math9a/mat_09a_u13cl/image23.png)＝![f](math9a/mat_09a_u13cl/image24.png)，\n\n∵圆D与圆O有两个公共点，\n\n∴![f](math9a/mat_09a_u13cl/image24.png)﹣![f](math9a/mat_09a_u13cl/image25.png)＜r＜![f](math9a/mat_09a_u13cl/image24.png)+![f](math9a/mat_09a_u13cl/image25.png)，\n\n故答案为：![f](math9a/mat_09a_u13cl/image24.png)﹣![f](math9a/mat_09a_u13cl/image25.png)＜r＜![f](math9a/mat_09a_u13cl/image24.png)+![f](math9a/mat_09a_u13cl/image25.png)．",
-      "tags": [
-        "圆与圆的位置关系",
-        "圆与圆的位置关系课堂"
-      ],
-      "images": [],
-      "createdAt": "2026-11-30T10:55:15.375Z",
-      "updatedAt": "2026-11-30T10:55:15.375Z"
-    },
-    {
-      "id": "MAT_09A_U13CL_007",
-      "code": "MAT_09A_U13CL_007",
-      "subject": "数学",
-      "kind": "text",
-      "title": "解答题第7题·圆与圆的位置关系课堂",
-      "source": "九创数学第13课时 圆与圆的位置关系课堂作业",
-      "difficulty": "未评级",
-      "link": "",
-      "content": "如图，已知Rt△ABC，∠C＝90°，AC＝6，BC＝8，分别以点A，B为圆心画圆，如果点C在⊙A内，点B在⊙A外，且⊙B与⊙A外切，那么⊙B的半径r的取值范围是　0＜r＜4　．\n\n![f](math9a/mat_09a_u13cl/image26.png)",
-      "solution": "【解答】解：在Rt△ABC中，AC＝6，BC＝8，\n\n∴AB＝![f](math9a/mat_09a_u13cl/image27.png)＝10，\n\n∵分别以点A，B为圆心画圆，如果点C在⊙A内，点B在⊙A外，且⊙B与⊙A外切，\n\n∴0＜r＜4\n\n故答案为：0＜r＜4．",
-      "tags": [
-        "圆与圆的位置关系",
-        "两圆的位置关系计算",
-        "圆与圆的位置关系课堂"
-      ],
-      "images": [],
-      "createdAt": "2026-11-30T10:55:15.375Z",
-      "updatedAt": "2026-11-30T10:55:15.375Z"
-    },
-    {
-      "id": "MAT_09A_U13CL_008",
-      "code": "MAT_09A_U13CL_008",
-      "subject": "数学",
-      "kind": "text",
-      "title": "解答题第8题·圆与圆的位置关系课堂",
-      "source": "九创数学第13课时 圆与圆的位置关系课堂作业",
-      "difficulty": "未评级",
-      "link": "",
-      "content": "在矩形ABCD中，AB＝5，BC＝12，点E是边AB上一点（不与A、B重合），以点A为圆心，AE为半径作⊙A，如果⊙C与⊙A外切，那么⊙C的半径r的取值范围是　8＜r＜13　．",
-      "solution": "【解答】解：∵四边形ABCD为矩形，\n\n∴∠B＝90°，AD＝BC＝12，\n\n在Rt△ABC中，AC＝![f](math9a/mat_09a_u13cl/image28.png)＝13，\n\n∵以点A为圆心，AE为半径作⊙A，如果⊙C与⊙A外切，\n\n可得：⊙C的半径r的取值范围是8＜r＜13．\n\n故答案为：8＜r＜13\n\n三．解答题（共2小题）",
-      "tags": [
-        "圆与圆的位置关系",
-        "两圆的位置关系计算",
-        "圆与圆的位置关系课堂"
-      ],
-      "images": [],
-      "createdAt": "2026-11-30T10:55:15.375Z",
-      "updatedAt": "2026-11-30T10:55:15.375Z"
-    },
-    {
       "id": "MAT_09A_U13CL_009",
       "code": "MAT_09A_U13CL_009",
       "subject": "数学",
@@ -8311,27 +8132,6 @@
       "tags": [
         "圆与圆的位置关系",
         "切线的判定与性质",
-        "圆与圆的位置关系课堂"
-      ],
-      "images": [],
-      "createdAt": "2026-11-30T10:55:15.375Z",
-      "updatedAt": "2026-11-30T10:55:15.375Z"
-    },
-    {
-      "id": "MAT_09A_U13CL_010",
-      "code": "MAT_09A_U13CL_010",
-      "subject": "数学",
-      "kind": "text",
-      "title": "解答题第10题·圆与圆的位置关系课堂",
-      "source": "九创数学第13课时 圆与圆的位置关系课堂作业",
-      "difficulty": "未评级",
-      "link": "",
-      "content": "如图1，在直角坐标系中，点A的坐标为（0，10），点B的坐标为（10，0），⊙P和⊙Q的半径分别为4和1．P从A开始在线段AO上以3单位/秒的速度移动，Q从OB的中点C开始在线段CO上以1单位/秒的速度移动，当其中一个点到达原点O时，另一点也随即停止运动．圆心移动时，圆也跟着移动．设点P和点Q运动的时间为t（秒）．如图2，当![f](math9a/mat_09a_u13cl/image44.png)时，设四边形APQB的面积为s．\n\n（1）求s与t的函数关系式；\n\n（2）如图3，当⊙P和⊙Q外切时，求s的值；\n\n（3）在运动的过程中，是否存在某一时刻，⊙P和⊙Q内切，若存在，直接写出点P的坐标；若不存在，说明理由．\n\n![f](math9a/mat_09a_u13cl/image45.png)",
-      "solution": "【解答】解：（1）依题意，得AP＝3t，CQ＝t．\n\n∵点A的坐标为（0，10），点B的坐标为（10，0），OB的中点C，\n\n∴OP＝OA﹣AP＝10﹣3t，\n\nOQ＝OC﹣CQ＝![f](math9a/mat_09a_u13cl/image46.png)OB﹣CQ\n\n＝![f](math9a/mat_09a_u13cl/image46.png)×10﹣t\n\n＝5﹣t，\n\n∴S四边形APQB＝S△OAB﹣S△OPQ\n\n＝![f](math9a/mat_09a_u13cl/image46.png)OA•OB﹣![f](math9a/mat_09a_u13cl/image46.png)OP•OQ\n\n＝![f](math9a/mat_09a_u13cl/image46.png)×10×10﹣![f](math9a/mat_09a_u13cl/image47.png)（10﹣3t）（5﹣t），\n\n∴S四边形APQB＝![f](math9a/mat_09a_u13cl/image48.png)．\n\n（2）当⊙P和⊙Q外切时，PQ＝4+1＝5．\n\n在Rt△OPQ中，OP2+OQ2＝PQ2，\n\n∴（10﹣3t）2+（5﹣t）2＝25，\n\n∴t＝2或t＝5（舍去），\n\n当t＝2时，\n\ns＝![f](math9a/mat_09a_u13cl/image49.png)\n\n＝44，\n\n当⊙P和⊙Q外切时，s＝44．\n\n（3）在运动的过程中，存在某一时刻，⊙P和⊙Q内切．\n\n当⊙P和⊙Q内切时，PQ＝4﹣1＝3．\n\n在Rt△OPQ中，OP2+OQ2＝PQ2，\n\n∴（10﹣3t）2+（5﹣t）2＝9，\n\n解得t＝![f](math9a/mat_09a_u13cl/image50.png)，\n\n∴点P的坐标为（0，![f](math9a/mat_09a_u13cl/image51.png)）．\n\n声明：试题解析著作权属菁优网所有，未经书面同意，不得复制发布",
-      "tags": [
-        "圆与圆的位置关系",
-        "两圆的位置关系计算",
-        "坐标系中的几何",
         "圆与圆的位置关系课堂"
       ],
       "images": [],
@@ -9391,194 +9191,6 @@
         "正多边形的计算",
         "旋转与翻折",
         "正多边形与圆家庭"
-      ],
-      "images": [],
-      "createdAt": "2026-11-30T10:55:15.375Z",
-      "updatedAt": "2026-11-30T10:55:15.375Z"
-    },
-    {
-      "id": "MAT_09A_UD922_001",
-      "code": "MAT_09A_UD922_001",
-      "subject": "数学",
-      "kind": "text",
-      "title": "选择题第1题·家庭",
-      "source": "九创数学家庭作业20260922",
-      "difficulty": "未评级",
-      "link": "",
-      "content": "如图，![f](math9a/mat_09a_ud922/image3.png)是![f](math9a/mat_09a_ud922/image4.png)的直径，![f](math9a/mat_09a_ud922/image5.png)，若![f](math9a/mat_09a_ud922/image6.png)，则![f](math9a/mat_09a_ud922/image7.png)的度数是（    ）\n\nA．$35$ B．$60$ C．$65$ D．$70$",
-      "solution": "",
-      "tags": [
-        "圆的概念"
-      ],
-      "images": [],
-      "createdAt": "2026-11-30T10:55:15.375Z",
-      "updatedAt": "2026-11-30T10:55:15.375Z",
-      "qtype": "choice",
-      "answer": [
-        "C"
-      ]
-    },
-    {
-      "id": "MAT_09A_UD922_002",
-      "code": "MAT_09A_UD922_002",
-      "subject": "数学",
-      "kind": "text",
-      "title": "选择题第2题·家庭",
-      "source": "九创数学家庭作业20260922",
-      "difficulty": "未评级",
-      "link": "",
-      "content": "下列说法中，不正确的是（   ）\n\n![f](math9a/mat_09a_ud922/image12.png)A．直径是最长的弦 B．长度相等的弧是等弧\n\nC．圆既是轴对称图形又是中心对称图形 D．同圆中，所有的半径都相等",
-      "solution": "",
-      "tags": [
-        "圆的概念",
-        "弦与弧",
-        "最值问题"
-      ],
-      "images": [],
-      "createdAt": "2026-11-30T10:55:15.375Z",
-      "updatedAt": "2026-11-30T10:55:15.375Z",
-      "qtype": "choice",
-      "answer": [
-        "D"
-      ]
-    },
-    {
-      "id": "MAT_09A_UD922_003",
-      "code": "MAT_09A_UD922_003",
-      "subject": "数学",
-      "kind": "text",
-      "title": "选择题第3题·家庭",
-      "source": "九创数学家庭作业20260922",
-      "difficulty": "未评级",
-      "link": "",
-      "content": "如图是一个隧道的横截面，它的形状是以点$O$为圆心的圆的一部分．如果![f](math9a/mat_09a_ud922/image14.png)是![f](math9a/mat_09a_ud922/image4.png)中弦$CD$的中点，$EM$经过圆心交![f](math9a/mat_09a_ud922/image4.png)于点![f](math9a/mat_09a_ud922/image17.png)，并且$CD=4m$，![f](math9a/mat_09a_ud922/image19.png)．则![f](math9a/mat_09a_ud922/image4.png)的半径为（   ）\n\nA．![f](math9a/mat_09a_ud922/image20.png) B．![f](math9a/mat_09a_ud922/image21.png) C．![f](math9a/mat_09a_ud922/image22.png) D．![f](math9a/mat_09a_ud922/image23.png)\n\n![f](math9a/mat_09a_ud922/image24.png)",
-      "solution": "",
-      "tags": [
-        "圆的概念",
-        "弦与弧"
-      ],
-      "images": [],
-      "createdAt": "2026-11-30T10:55:15.375Z",
-      "updatedAt": "2026-11-30T10:55:15.375Z",
-      "qtype": "choice",
-      "answer": [
-        "B"
-      ]
-    },
-    {
-      "id": "MAT_09A_UD922_004",
-      "code": "MAT_09A_UD922_004",
-      "subject": "数学",
-      "kind": "text",
-      "title": "选择题第4题·家庭",
-      "source": "九创数学家庭作业20260922",
-      "difficulty": "未评级",
-      "link": "",
-      "content": "如图，$BC$是![f](math9a/mat_09a_ud922/image4.png)的直径，弦![f](math9a/mat_09a_ud922/image26.png)是下半圆![f](math9a/mat_09a_ud922/image27.png)上一个动点，E为$AD$的中点，连接$BE$，则$BE$的最小值为（    ）\n\nA．![f](math9a/mat_09a_ud922/image30.png) B．$2$ C．$3$ D．$6$\n\n![f](math9a/mat_09a_ud922/image34.png)5．如图，$AD$是半圆$O$的直径，点![f](math9a/mat_09a_ud922/image35.png)、![f](math9a/mat_09a_ud922/image36.png)在半圆上，且![f](math9a/mat_09a_ud922/image37.png)，点$P$在$CD$上，若![f](math9a/mat_09a_ud922/image40.png)，则$POD$等于（   ）\n\nA．$15$ B．$20$ C．$25$ D．$30$\n\n![f](math9a/mat_09a_ud922/image46.png)6．如图，$AB$切![f](math9a/mat_09a_ud922/image4.png)于点![f](math9a/mat_09a_ud922/image35.png)，连结$OA$交![f](math9a/mat_09a_ud922/image4.png)于点![f](math9a/mat_09a_ud922/image49.png)交![f](math9a/mat_09a_ud922/image4.png)于点$D$，连接$CD$，若![f](math9a/mat_09a_ud922/image51.png)，则![f](math9a/mat_09a_ud922/image52.png)的度数为（    ）\n\nA．$25$ B．$35$ C．$40$ D．$50$\n\n![f](math9a/mat_09a_ud922/image55.png)7．已知![f](math9a/mat_09a_ud922/image56.png)内接于![f](math9a/mat_09a_ud922/image4.png)，![f](math9a/mat_09a_ud922/image57.png)于点D，如果![f](math9a/mat_09a_ud922/image58.png)，那么![f](math9a/mat_09a_ud922/image59.png)的度数为（     ）\n\nA．$16$ B．$32$ C．$16$或$164$ D．$32$或$148$",
-      "solution": "",
-      "tags": [
-        "圆的概念",
-        "弦与弧",
-        "动点问题",
-        "最值问题"
-      ],
-      "images": [],
-      "createdAt": "2026-11-30T10:55:15.375Z",
-      "updatedAt": "2026-11-30T10:55:15.375Z",
-      "qtype": "choice",
-      "answer": [
-        "B"
-      ]
-    },
-    {
-      "id": "MAT_09A_UD922_008",
-      "code": "MAT_09A_UD922_008",
-      "subject": "数学",
-      "kind": "text",
-      "title": "填空题第8题·家庭",
-      "source": "九创数学家庭作业20260922",
-      "difficulty": "未评级",
-      "link": "",
-      "content": "如图，![f](math9a/mat_09a_ud922/image56.png)中，$AB=ACAD$是![f](math9a/mat_09a_ud922/image65.png)的平分线，$EF$是$AC$的垂直平分线，交$AD$于点O．若![f](math9a/mat_09a_ud922/image68.png)，则![f](math9a/mat_09a_ud922/image56.png)外接圆的半径为________．",
-      "solution": "",
-      "tags": [
-        "圆的概念",
-        "三角形外接圆"
-      ],
-      "images": [],
-      "createdAt": "2026-11-30T10:55:15.375Z",
-      "updatedAt": "2026-11-30T10:55:15.375Z"
-    },
-    {
-      "id": "MAT_09A_UD922_009",
-      "code": "MAT_09A_UD922_009",
-      "subject": "数学",
-      "kind": "text",
-      "title": "填空题第9题·家庭",
-      "source": "九创数学家庭作业20260922",
-      "difficulty": "未评级",
-      "link": "",
-      "content": "点![f](math9a/mat_09a_ud922/image69.png)、![f](math9a/mat_09a_ud922/image35.png)、![f](math9a/mat_09a_ud922/image36.png)是![f](math9a/mat_09a_ud922/image4.png)上不同的三点，已知![f](math9a/mat_09a_ud922/image70.png)，则![f](math9a/mat_09a_ud922/image71.png)____度．\n\n![f](math9a/mat_09a_ud922/image72.png)10．如图，在![f](math9a/mat_09a_ud922/image73.png)中，![f](math9a/mat_09a_ud922/image74.png)，以点A为圆心，$AC$长为半径作圆，交$BC$于点D，交$AB$于点E．连接$DE$，![f](math9a/mat_09a_ud922/image76.png)，则![f](math9a/mat_09a_ud922/image77.png)的度数为________．\n\n![f](math9a/mat_09a_ud922/image78.png)",
-      "solution": "",
-      "tags": [
-        "圆的概念"
-      ],
-      "images": [],
-      "createdAt": "2026-11-30T10:55:15.375Z",
-      "updatedAt": "2026-11-30T10:55:15.375Z"
-    },
-    {
-      "id": "MAT_09A_UD922_011",
-      "code": "MAT_09A_UD922_011",
-      "subject": "数学",
-      "kind": "text",
-      "title": "填空题第11题·家庭",
-      "source": "九创数学家庭作业20260922",
-      "difficulty": "未评级",
-      "link": "",
-      "content": "如图，四边形![f](math9a/mat_09a_ud922/image79.png)是![f](math9a/mat_09a_ud922/image4.png)的内接四边形，$BE$是![f](math9a/mat_09a_ud922/image4.png)的直径，连接$CE$，若![f](math9a/mat_09a_ud922/image81.png)，![f](math9a/mat_09a_ud922/image82.png)________![f](math9a/mat_09a_ud922/image83.png)．",
-      "solution": "$2$",
-      "tags": [
-        "圆的概念",
-        "圆内接四边形"
-      ],
-      "images": [],
-      "createdAt": "2026-11-30T10:55:15.375Z",
-      "updatedAt": "2026-11-30T10:55:15.375Z"
-    },
-    {
-      "id": "MAT_09A_UD922_012",
-      "code": "MAT_09A_UD922_012",
-      "subject": "数学",
-      "kind": "text",
-      "title": "解答题第12题·家庭",
-      "source": "九创数学家庭作业20260922",
-      "difficulty": "未评级",
-      "link": "",
-      "content": "如下图，在一个大圆盘中，镶嵌着四个大小一样的小圆盘．已知大、小圆盘的直径都是整厘米数，涂色部分的面积为$7m$，求大、小圆盘的半径．\n\n![f](math9a/mat_09a_ud922/image85.png)",
-      "solution": "3",
-      "tags": [
-        "圆的概念"
-      ],
-      "images": [],
-      "createdAt": "2026-11-30T10:55:15.375Z",
-      "updatedAt": "2026-11-30T10:55:15.375Z"
-    },
-    {
-      "id": "MAT_09A_UD922_013",
-      "code": "MAT_09A_UD922_013",
-      "subject": "数学",
-      "kind": "text",
-      "title": "解答题第13题·家庭",
-      "source": "九创数学家庭作业20260922",
-      "difficulty": "未评级",
-      "link": "",
-      "content": "综合探究\n\n如图，在扇形$OMN$中，![f](math9a/mat_09a_ud922/image87.png)是![f](math9a/mat_09a_ud922/image88.png)上异于![f](math9a/mat_09a_ud922/image89.png)的动点，过点![f](math9a/mat_09a_ud922/image69.png)作![f](math9a/mat_09a_ud922/image90.png)于点![f](math9a/mat_09a_ud922/image35.png)，作![f](math9a/mat_09a_ud922/image91.png)于点![f](math9a/mat_09a_ud922/image36.png)，连接$BC$，点![f](math9a/mat_09a_ud922/image92.png)在线段$BC$上，且![f](math9a/mat_09a_ud922/image93.png)．\n\n(1)求证：四边形![f](math9a/mat_09a_ud922/image94.png)是平行四边形．\n\n![f](math9a/mat_09a_ud922/image95.png)(2)当点![f](math9a/mat_09a_ud922/image69.png)在![f](math9a/mat_09a_ud922/image88.png)上运动时，在![f](math9a/mat_09a_ud922/image96.png)中，是否存在长度不变的线段？若存在，请求出该线段的长度；若不存在，请说明理由．\n\n(3)求证：![f](math9a/mat_09a_ud922/image97.png)是定值．",
-      "solution": "140或60",
-      "tags": [
-        "圆的概念",
-        "扇形面积",
-        "动点问题"
       ],
       "images": [],
       "createdAt": "2026-11-30T10:55:15.375Z",
@@ -15874,16 +15486,6 @@
         "MAT_09A_U13CL_007",
         "MAT_09A_U13CL_008",
         "MAT_09A_U13CL_009",
-        "MAT_09A_U13CL_010",
-        "MAT_09A_U13CL_001",
-        "MAT_09A_U13CL_002",
-        "MAT_09A_U13CL_003",
-        "MAT_09A_U13CL_004",
-        "MAT_09A_U13CL_005",
-        "MAT_09A_U13CL_006",
-        "MAT_09A_U13CL_007",
-        "MAT_09A_U13CL_008",
-        "MAT_09A_U13CL_009",
         "MAT_09A_U13CL_010"
       ]
     },
@@ -15992,19 +15594,10 @@
         "MAT_09A_UD922_011",
         "MAT_09A_UD922_012",
         "MAT_09A_UD922_013",
-        "MAT_09A_UD922_001",
-        "MAT_09A_UD922_002",
-        "MAT_09A_UD922_003",
-        "MAT_09A_UD922_004",
         "MAT_09A_UD922_005",
         "MAT_09A_UD922_006",
         "MAT_09A_UD922_007",
-        "MAT_09A_UD922_008",
-        "MAT_09A_UD922_009",
         "MAT_09A_UD922_010",
-        "MAT_09A_UD922_011",
-        "MAT_09A_UD922_012",
-        "MAT_09A_UD922_013",
         "MAT_09A_UD922_014",
         "MAT_09A_UD922_015",
         "MAT_09A_UD922_016",
