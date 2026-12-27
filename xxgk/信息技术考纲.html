@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>信息技术复习考纲 · 2026.12</title>
+<style>
+:root{--bg:#f5f5f2;--card:#fff;--ink:#1c1f23;--muted:#6f7680;--line:#e7e7e2;--conn:#dcdad2}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;font-size:14px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.app{display:flex;min-height:100vh}
+
+/* ---------- sidebar ---------- */
+.side{width:236px;flex:none;position:sticky;top:0;height:100vh;padding:22px 14px;display:flex;flex-direction:column;gap:16px;border-right:1px solid var(--line);background:#fbfbf9}
+.brand{font-size:17px;font-weight:700;letter-spacing:.4px;padding:0 8px}
+.brand small{display:block;font-weight:400;color:var(--muted);font-size:12px;margin-top:2px;letter-spacing:0}
+nav{display:flex;flex-direction:column;gap:2px;overflow:auto}
+nav a{display:flex;align-items:center;gap:8px;padding:8px 10px;border-radius:8px;color:#3d434b;font-size:13.5px}
+nav a .dot{width:7px;height:7px;border-radius:50%;flex:none}
+nav a:hover{background:#f0f0ec}
+nav a.active{background:#fff;box-shadow:0 0 0 1px var(--line);font-weight:600;color:var(--ink)}
+.side-foot{margin-top:auto;font-size:12px;color:var(--muted);border-top:1px solid var(--line);padding-top:12px}
+.side-foot .cnt{margin-bottom:6px}
+.side-foot b{color:var(--ink);font-size:19px;font-weight:700}
+.mini{height:6px;background:#ececE7;border-radius:99px;overflow:hidden}
+.mini i{display:block;height:100%;width:0;background:#10b981;border-radius:99px;transition:width .25s}
+
+/* ---------- main ---------- */
+main{flex:1;min-width:0;padding:28px 34px 80px;max-width:1120px}
+.top{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:22px}
+h1{font-size:24px;margin:0;letter-spacing:.3px}
+.sub{color:var(--muted);font-size:13px;margin:4px 0 0}
+.tools{display:flex;flex-direction:column;align-items:flex-end;gap:8px}
+.acts{display:flex;gap:6px}
+.acts button{border:1px solid var(--line);background:#fff;color:#4b525b;font-size:12px;font-family:inherit;padding:5px 11px;border-radius:8px;cursor:pointer}
+.acts button:hover{background:#f3f3ee;color:var(--ink)}
+.search{position:relative}
+.search svg{position:absolute;left:11px;top:50%;transform:translateY(-50%);width:15px;height:15px;opacity:.4}
+.search input{width:320px;max-width:100%;padding:9px 12px 9px 34px;border:1px solid var(--line);border-radius:10px;background:#fff;font-size:13.5px;outline:none;font-family:inherit}
+.search input:focus{border-color:#a9b0b8;box-shadow:0 0 0 3px rgba(0,0,0,.04)}
+
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:12px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:13px 16px}
+.stat b{display:block;font-size:21px;font-weight:700;letter-spacing:.4px}
+.stat span{font-size:12px;color:var(--muted)}
+
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-bottom:28px}
+.panel h3{margin:0 0 10px;font-size:14px}
+.bar-row{display:grid;grid-template-columns:160px 1fr 42px;align-items:center;gap:10px;font-size:13px;margin:8px 0}
+.track{height:8px;background:#f0f0eb;border-radius:99px;overflow:hidden}
+.track i{display:block;height:100%;border-radius:99px}
+.bar-row span:last-child{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.legend{font-size:12px;color:var(--muted);margin-top:12px;display:flex;gap:16px;flex-wrap:wrap;align-items:center}
+.tag{display:inline-block;font-size:10.5px;line-height:1.35;padding:3px 5px;border-radius:4px;background:#f1f1ec;color:#8a8f98;font-weight:600;vertical-align:1px;margin-left:4px;white-space:normal;max-width:100%}
+
+/* ---------- tree ---------- */
+section.mod{margin-bottom:14px;scroll-margin-top:16px}
+.tree-wrap{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;overflow-x:auto}
+.tree-root,.tree-root ul{list-style:none;margin:0;padding:0}
+.tree-root ul{display:flex;flex-direction:column;position:relative;margin-left:26px}
+.node{position:relative;display:flex;align-items:center}
+.node>ul::before{content:"";position:absolute;left:-26px;top:50%;width:26px;height:1px;background:var(--conn)}
+.node>ul>.node::before{content:"";position:absolute;left:-26px;top:0;bottom:0;width:1px;background:var(--conn)}
+.node>ul>.node:first-child::before{top:50%}
+.node>ul>.node:last-child::before{bottom:50%}
+.node>ul>.node:only-child::before{display:none}
+.node>.label::before{content:"";position:absolute;left:-26px;top:50%;width:26px;height:1px;background:var(--conn)}
+.tree-root>.node>.label::before{display:none}
+.node.collapsed>ul{display:none}
+
+.label{position:relative;flex:none}
+.m-label{display:flex;align-items:center;gap:7px;width:182px;padding:8px 10px;border:1px solid var(--line);border-left:3px solid var(--c);border-radius:10px;background:#fff;cursor:pointer;user-select:none}
+.m-label:hover{background:#fafaf7}
+.mnum{width:26px;height:26px;border-radius:8px;background:var(--c);color:#fff;font-size:11.5px;font-weight:700;display:grid;place-items:center;flex:none;letter-spacing:.3px}
+.m-label .txt{font-weight:700;font-size:13.5px;flex:1;line-height:1.35}
+.mmeta{font-size:11px;color:var(--muted);font-variant-numeric:tabular-nums;flex:none}
+
+.b-label{display:flex;align-items:center;gap:4px;width:238px;padding:5px 8px 5px 4px;border-radius:8px;cursor:pointer;user-select:none}
+.b-label:hover{background:#f5f5f0}
+.b-label .txt{font-size:13.5px;font-weight:600;flex:1;line-height:1.45}
+.node.branch{padding:3px 0}
+.node.branch.done>.label .txt{color:#a3a8b0}
+.chk{flex:none;display:flex;align-items:center;padding:2px}
+.chk input{accent-color:var(--c);width:14px;height:14px;margin:0;cursor:pointer}
+
+.caret{width:16px;height:16px;flex:none;border:none;background:none;padding:0;color:#a3a8af;font-size:10px;line-height:1;cursor:pointer;transition:transform .15s}
+.node.collapsed>.label .caret{transform:rotate(-90deg)}
+
+.node.leaf{padding:2px 0}
+.leaf-label{display:flex;align-items:center;gap:7px;padding:1px 0;max-width:440px;font-size:13px;color:#3a4048}
+.leaf-label .dot{width:5px;height:5px;border-radius:50%;background:var(--c);opacity:.55;flex:none}
+.node.leaf.sup .dot{background:transparent;border:1px dashed #b9bdc4}
+
+/* example question */
+.node.egli{padding:6px 0 3px;align-items:flex-start}
+.node.egli>.label::before{top:24px}
+.eg{width:560px;max-width:100%;border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:#fbfbf7}
+.eg-h{display:flex;align-items:center;gap:6px;font-size:11px;color:#8a8f98;margin-bottom:3px}
+.eg-h .eg-badge{background:var(--c);color:#fff;border-radius:4px;padding:1px 5px;font-weight:600;font-size:10px;letter-spacing:.3px}
+.eg-q{font-size:13px;color:#2b3037;line-height:1.65}
+.eg-o{display:flex;flex-direction:column;gap:1px;margin-top:6px}
+.eg-o button{text-align:left;border:none;background:transparent;font-family:inherit;font-size:12.8px;line-height:1.6;color:#3d434b;padding:3px 7px;border-radius:6px;cursor:pointer}
+.eg-o button:hover{background:#f0f0e9}
+.eg-o button.ok{background:#e4f4ea;color:#1f6b3f;font-weight:600}
+.eg-o button.bad{background:#fdecea;color:#b3261e;text-decoration:line-through}
+.eg-a{display:none;margin-top:7px;font-size:12.5px;color:#2f6b4f;background:#eef7f1;border-radius:6px;padding:6px 9px;line-height:1.6}
+.eg.revealed .eg-a{display:block}
+.eg-a b{font-weight:700}
+
+mark{background:#ffe9a8;color:inherit;border-radius:2px;padding:0 1px}
+.empty{text-align:center;color:var(--muted);padding:70px 0;font-size:14px}
+.foot{color:#9aa0a8;font-size:12px;text-align:center;margin-top:30px;line-height:1.9}
+
+@media (max-width:860px){
+  .app{flex-direction:column}
+  .side{width:100%;height:auto;position:sticky;top:0;z-index:10;flex-direction:row;align-items:center;padding:9px 12px;gap:10px;overflow-x:auto;border-right:none;border-bottom:1px solid var(--line)}
+  .brand{padding:0;font-size:14px;white-space:nowrap}
+  .brand small,.side-foot{display:none}
+  nav{flex-direction:row;overflow:visible;gap:4px}
+  nav a{white-space:nowrap;padding:6px 9px;font-size:13px}
+  main{padding:18px 14px 60px}
+  .stats{grid-template-columns:1fr}
+  .bar-row{grid-template-columns:118px 1fr 40px}
+  .search input{width:100%}
+  .top{align-items:stretch}
+  .tools{align-items:stretch}
+  .acts button{flex:1}
+  .tree-wrap{padding:12px 10px}
+  .tree-root ul{margin-left:18px}
+  .node>ul::before{left:-18px;width:18px}
+  .node>ul>.node::before{left:-18px}
+  .node>.label::before{left:-18px;width:18px}
+  .m-label{width:112px;padding:6px 7px;gap:5px}
+  .mnum{width:22px;height:22px;font-size:10.5px}
+  .m-label .txt{font-size:12px}
+  .mmeta{display:none}
+  .b-label{width:146px;padding:4px 4px 4px 2px}
+  .b-label .txt{font-size:12.5px}
+  .leaf-label{font-size:12px;max-width:190px}
+  .eg{width:220px;padding:8px 9px}
+}
+@media print{
+  .side,.search,.acts{display:none}
+  main{padding:0;max-width:none}
+  body{background:#fff}
+  .tree-wrap{border:none;padding:0;overflow:visible}
+}
+</style>
+</head>
+<body>
+<div class="app">
+  <aside class="side">
+    <div class="brand">信息技术 · 考纲<small>2026.12 期末复习 · 16 页试卷整理</small></div>
+    <nav id="nav"></nav>
+    <div class="side-foot">
+      <div class="cnt">已掌握 <b id="doneN">0</b> / <span id="totalN">0</span> 分支</div>
+      <div class="mini"><i id="miniBar"></i></div>
+    </div>
+  </aside>
+
+  <main>
+    <header class="top">
+      <div>
+        <h1>信息技术复习考纲</h1>
+        <p class="sub">选择题 198 题 + 综合题 6 组，按知识模块重组成树；分支默认折叠，点节点展开，展开后附原题例题。</p>
+      </div>
+      <div class="tools">
+        <div class="search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+          <input id="q" type="search" placeholder="搜索考点，如 超声波 / RFID / MQTT">
+        </div>
+        <div class="acts">
+          <button id="expandAll" type="button">全部展开</button>
+          <button id="collapseAll" type="button">全部折叠</button>
+        </div>
+      </div>
+    </header>
+
+    <section id="top">
+      <div class="stats">
+        <div class="stat"><b>198</b><span>选择题（1–198）</span></div>
+        <div class="stat"><b>6 × 5</b><span>综合题（只列考点，不按情境展开）</span></div>
+        <div class="stat"><b>7</b><span>知识模块 / 45 分支 / 40 道例题</span></div>
+      </div>
+
+      <div class="panel">
+        <h3>题量权重估算</h3>
+        <div class="bar-row"><span>物联网 · 感知与识别</span><div class="track"><i style="width:25%;background:#10b981"></i></div><span>25%</span></div>
+        <div class="bar-row"><span>物联网 · 传输与系统</span><div class="track"><i style="width:20%;background:#0d9488"></i></div><span>20%</span></div>
+        <div class="bar-row"><span>互联网与网络基础</span><div class="track"><i style="width:25%;background:#0ea5e9"></i></div><span>25%</span></div>
+        <div class="bar-row"><span>数据与信息</span><div class="track"><i style="width:12%;background:#6366f1"></i></div><span>12%</span></div>
+        <div class="bar-row"><span>信息安全与自主可控</span><div class="track"><i style="width:10%;background:#ef4444"></i></div><span>10%</span></div>
+        <div class="bar-row"><span>新兴信息技术</span><div class="track"><i style="width:8%;background:#8b5cf6"></i></div><span>8%</span></div>
+        <div class="legend">
+          <span><span class="tag">为题库中不存在，AI认为也可能会考</span> 或虚线圆点标记的条目，为同级别补充知识点</span>
+          <span>分支展开后附 1 道原题例题，点击选项判对错</span>
+        </div>
+      </div>
+    </section>
+
+    <div id="content"></div>
+
+    <div class="foot">依据 16 页试卷整理 · 单选 198 题 + 综合题 6 组<br>勾选与折叠状态仅保存在本机浏览器</div>
+  </main>
+</div>
+
+<script>
+const MODULES = [
+{id:'m1',num:'01',title:'数据与信息',color:'#6366f1',branches:[
+  {t:'数据与信息的关系',s:1,items:[['数据是信息的载体',1],['信息是加工后有意义的数据',1],['数据→加工→信息→决策',1]]},
+  {t:'信息特征',items:[['载体依附性',1],['价值性',1],['共享性',1],'时效性','真伪性']},
+  {t:'信息获取',items:[['需求分析',1],['来源分类：一手/二手、正式/非正式',1],'搜索引擎四组件：爬虫/索引器/检索器/排序器','检索技巧：关键词、以图识图','个性化推荐与信息推送'],
+    eg:{n:'123',q:'在研究中国大运河“桥文化”时，小明提供了一张桥的图片，同学们可以使用“以图识图”的方式查找该桥的名称、历史等信息。这种搜索方式属于',o:['语音搜索','图片搜索','智能推送','关键词推荐'],a:'B',x:'“以图识图”即用图片作为检索条件，属于图片搜索。'}},
+  {t:'信息评价',items:[['准确性',1],['客观性',1],['时效性',1],['完整性',1],'来源权威性'],
+    eg:{n:'41',q:'在互联网上搜索信息时，通常需要对获取的信息进行评估，主要包括甄别内容的（　　）、判断信息的时效性等环节。',o:['真伪','时效性','类型','生成性'],a:'A',x:'评估信息先看内容真伪，再看时效性。'}},
+  {t:'信息呈现',items:['形式：文字/图片/音频/视频',['图表：柱形/折线/饼图',1],'按表达需求选素材'],
+    eg:{n:'7',q:'互联网中信息的呈现形式包括　①文字　②图片　③视频　④音频',o:['①②','①②③','②③④','①②③④'],a:'D',x:'文字、图片、视频、音频都是常见的信息呈现形式。'}},
+  {t:'信息加工与编码',s:1,items:['二进制与数制转换','字符编码：ASCII / GB2312 / Unicode','图像/音频/视频数字化','压缩：有损/无损','数据可视化']},
+  {t:'网页制作与发布',items:['HTML 标签：a / img / head / body / table / p','超链接：源链接 + 目标（网页/邮箱/文件）','页面布局','栏目按时间排序','发布规范：标注来源、版权'],
+    eg:{n:'125',q:'网页源代码是用超文本标记语言（HTML）编写的代码。网页中图片所对应的标签是',o:['<head>','<a>','<img>','<body>'],a:'C',x:'<img> 插入图片；<a> 是超链接，<head> 是网页头部，<body> 是主体。'}},
+  {t:'信息管理',items:['文件夹目录树、分类存储',['文件类型与扩展名',1],'云盘/网盘共享','在线文档协同',['数据库：表/记录/字段',1],'数据备份'],
+    eg:{n:'82',q:'在管理计算机文件时，通常采用文件夹的方式形成“目录树”。它的主要优势是',o:['自动备份文件防止丢失','使文件之间的层次结构清晰','实时同步多设备数据','加密保护敏感信息'],a:'B',x:'目录树用层次结构组织文件，分类清晰、便于查找。'}},
+  {t:'数字素养',items:['不传谣，等官方核实','AIGC 内容核查','原创与版权','信息安全意识'],
+    eg:{n:'87',q:'在转发或评论一条未经证实的“热点新闻”前，最应该倡导的做法是',o:['立即转发给亲朋好友，提醒大家注意','基于个人情绪和第一印象，发表评论表达立场','暂时保持冷静，等待权威媒体或官方机构发布核实后的信息','认为多数人转发的内容就是真实的，跟随大众一起传播'],a:'C',x:'未经核实的信息不转发、不评论，等权威渠道发布。'}}
+]},
+{id:'m2',num:'02',title:'互联网与网络基础',color:'#0ea5e9',branches:[
+  {t:'网络概述',items:[['功能：资源共享、数据通信',1],'分类：局域网/城域网/广域网（按覆盖范围）','拓扑：总线/星形/环型/树形/网状（双路径）'],
+    eg:{n:'119',q:'在网络拓扑结构中，能够满足任意两个节点之间均存在两条或两条以上独立通信路径的是',o:['总线结构','网状结构','星形结构','树形结构'],a:'B',x:'网状结构中任意两节点间有两条以上独立路径，可靠性高。'}},
+  {t:'网络硬件',items:['路由器：连接不同网络','交换机：连接多台终端','调制解调器 / 网卡 / 无线 AP',['传输介质：双绞线/光纤/同轴电缆/无线',1]],
+    eg:{n:'130',q:'在家庭或校园网络中，负责连接不同网络并转发数据的关键网络设备是',o:['路由器','扫描仪','网络打印机','投影仪'],a:'A',x:'路由器连接不同网络并转发数据包。'}},
+  {t:'网络协议',items:['TCP/IP：IP 分包 + TCP 保证可靠','HTTP / HTTPS',['FTP / SMTP / POP3',1],['分层：应用层/传输层/网络层/接口层',1]],
+    eg:{n:'11',q:'小明在浏览器的地址栏中输入“http://www.example.com”并按下回车后，成功访问了一个网站。浏览器和网站服务器之间的通信协议是',o:['TCP/IP 协议','HTTP 协议','FTP 协议','SMTP 协议'],a:'B',x:'浏览器访问网页用 HTTP（加密后为 HTTPS）。'}},
+  {t:'IP 与域名',items:['IP：网络唯一标识','IPv4：四段，每段 0–255','IPv6：128 位','IP 冲突','ping 检测连通性',['域名与 DNS 解析',1],['URL 结构：协议://主机:端口/路径',1]],
+    eg:{n:'171',q:'IPv4 由三个小数点分隔开的四个十进制整数组成，每个整数的取值范围为 0~255。下列 IP 地址中正确的是',o:['192.168','172.252.0','192.168.0.1','192.168.122.256'],a:'C',x:'须为四段且每段 0–255；A、B 少一段，D 的 256 超范围。'}},
+  {t:'网页与浏览器',items:['网页数据存于网站服务器','超链接跳转',['B/S 架构：浏览器—服务器',1],'HTML 标签'],
+    eg:{n:'45',q:'在网络断开后，用户通过浏览器刷新网页发现无法加载新数据，该现象说明网页数据存储的位置是',o:['本地计算机','网站服务器','本地浏览器缓存','计算机内存'],a:'B',x:'断网后无法加载新数据，说明网页数据存放在网站服务器，本地缓存只能显示旧内容。'}},
+  {t:'互联网应用特征',items:['突破时空限制','即时性 / 互动性 / 虚拟性'],
+    eg:{n:'196',q:'国家中小学智慧教育平台等公共教育平台开放了大量优质课程资源，让身处任何地区的学生都能突破课堂的时间和空间边界，开展自主学习。这体现了互联网应用的（　　）特征。',o:['不受时空地域限制，资源丰富多元','碎片化','即时性','内容精炼，传播速度快'],a:'A',x:'“突破时间和空间边界”对应不受时空地域限制。'}},
+  {t:'新形态',items:['移动互联网','共享经济：所有权与使用权分离','数字人民币：离线支付/小额匿名/可追溯/加密'],
+    eg:{n:'160',q:'共享经济的核心创新是什么',o:['彻底取消物品所有权','实现所有权与使用权的分离','完全依赖政府资源调配','要求供需双方线下交易'],a:'B',x:'共享经济不转移所有权，只让渡使用权。'}},
+  {t:'发展史',items:['三次浪潮：计算机→互联网→物联网','2009 感知中国中心（无锡）','世界互联网大会永久会址（乌镇）'],
+    eg:{n:'58',q:'2009 年，感知中国中心在（　　）落成，在中国物联网发展史上具有里程碑意义。',o:['上海','北京','深圳','无锡'],a:'D',x:'2009 年感知中国中心在无锡落成。'}}
+]},
+{id:'m3',num:'03',title:'物联网 · 感知与识别',color:'#10b981',branches:[
+  {t:'物联网概念',items:[['物物相连的互联网',1],'特征：全面感知/可靠传输/智能处理','三层架构：感知层→网络层→应用层'],
+    eg:{n:'56',q:'通过手机远程控制家里的扫地机器人打扫卫生，扫地机器人给生活带来的便利主要体现的技术是',o:['物联网','互联网','数字孪生','虚拟现实'],a:'A',x:'手机远程控制设备、设备联网协同，体现物联网（物物相连）。'}},
+  {t:'传感器',items:[['组成：敏感元件 + 转换元件',1],['性能指标：量程/精度/灵敏度/响应时间',1],['类型：物理/化学/生物',1],'光敏 / 温度 / 湿度','声音：振动→电信号','超声波：测距避障','红外：对射计数、自动门','压力 / 加速度（计步/姿态）','气体 / 化学 / 地磁（车位）',['模拟量→ADC→数字量',1]],
+    eg:{n:'144',q:'声音传感器感知声音信号的核心原理是',o:['将电信号转化为声音信号','利用光线反射判断声音强度','通过磁场变化直接识别声音频率','将声音的机械振动转化为电信号'],a:'D',x:'声音传感器把声波的机械振动转换为电信号。'}},
+  {t:'识别技术',items:['RFID：电子标签+读写器，非接触、批量、无源','条形码：信息量小、需逐件扫描','二维码：信息量大、可纠错',['NFC：近场通信',1],['图像识别 / 人脸识别 / 指纹识别',1]],
+    eg:{n:'181',q:'RFID 相比条形码的核心优势是',o:['批量读取','成本更低廉','无需电力支持','显示药品成分'],a:'A',x:'RFID 非接触、可同时批量读取多个标签，条形码需逐件扫描。'}},
+  {t:'执行器与控制部件',s:1,items:['LED / 蜂鸣器 / 继电器','电机 / 舵机 / 风扇','开发板：Arduino / 掌控板 / ESP32','摄像头 / GPS 模块']},
+  {t:'典型感知场景',items:['车位检测：地磁','倒车雷达：超声波','烟雾报警：烟雾+温度','智能路灯：光照+声音/红外','智能窗帘：光照强度','智能输液：液滴/滴速'],
+    eg:{n:'20',q:'汽车倒车雷达系统需要在各种天气和光照条件下，可靠地探测后方障碍物并测量距离。下列传感器中，最常用、成本较低且能基本满足此需求的是',o:['摄像头','激光传感器（激光雷达）','超声波传感器','红外传感器'],a:'C',x:'倒车雷达普遍采用超声波传感器测距，成本低、受光照影响小。'}}
+]},
+{id:'m4',num:'04',title:'物联网 · 传输·平台·系统开发',color:'#0d9488',branches:[
+  {t:'通信技术选型',items:[['依据：距离/速率/功耗/延迟/成本',1],'蓝牙：近距离、低功耗','Wi-Fi：家庭/局域网','ZigBee：低功耗组网（输液监控）','NB-IoT / LoRa：低功耗广域','5G：高速率/低时延/大连接','卫星：北斗定位≥4 颗、短报文'],
+    eg:{n:'186',q:'在智能家居中，合适的短距离数据传输技术是',o:['卫星通信','Wi-Fi','5G 通信','NB-IoT'],a:'B',x:'家庭内短距离设备互联用 Wi-Fi（或蓝牙）。'}},
+  {t:'物联网协议与平台',items:['MQTT：发布/订阅',['HTTP / CoAP',1],['云平台：数据存储/设备管理/规则引擎/可视化',1]],
+    eg:{n:'109',q:'物联网实验中 MQTT 协议主要作用是',o:['数据存储','设备间的消息发布与订阅','图像识别','数据加密'],a:'B',x:'MQTT 是基于发布/订阅模式的消息传输协议。'}},
+  {t:'系统开发流程',items:['需求分析→功能设计→硬件搭建→编程→调试→迭代','原型搭建：验证可行性','系统思维：分解与模块化'],
+    eg:{n:'36',q:'简易物联系统设计流程的起点是',o:['硬件采购','需求分析','代码编写','设备组装'],a:'B',x:'先明确要解决什么问题（需求分析），再设计、搭建、编程。'}},
+  {t:'控制逻辑',items:['阈值判断','条件组合：与/或/非',['分支与循环',1],['流程图符号：起止/处理/判断/输入输出',1],'执行器动作'],
+    eg:{n:'113',q:'某中学走廊灯控系统采用声光联合控制，当且仅当环境光强度≤30lx 且声音强度>40 分贝时，灯才会亮起。以下流程图条件设置正确的是',o:['①“环境光>30”，②“声音>40”','①“环境光≤30”，②“声音>40”','①“环境光≤30”，②“声音<40”','①“环境光>30”，②“声音<40”'],a:'A',x:'环境光>30 走“否”分支（说明光线暗），再判断声音>40 走“是”分支，灯亮。'}},
+  {t:'数据处理',items:['采集→传输→处理→控制→可视化','异常数据先判可疑再核查','数据清洗：剔除异常值',['均值/阈值比较',1]],
+    eg:{n:'110',q:'持续的暴雨导致智能路灯系统传感器进水。数据分析时需要剔除的数据是',o:['夜晚稳定低值（非零值）','与暴雨时段吻合的持续 0 值','阴天光线波动值','清晨的渐变值'],a:'B',x:'传感器进水时读数持续为 0，与实际光线不符，属异常值应剔除。'}},
+  {t:'应用领域',s:1,items:['智慧交通 / 智慧校园','智慧农业 / 智慧医疗','智能家居 / 智慧物流','工业物联网'],
+    eg:{n:'18',q:'在智慧物流中，通过对卫星定位、视频监控等可以实现',o:['物流车辆随意行驶，不规划路线','货物丢失无法追踪','车辆、货物状态实时监控，优化配送效率','增加物流成本，降低行业竞争力'],a:'C',x:'定位 + 视频监控 → 车辆与货物状态实时监控，优化配送。'}}
+]},
+{id:'m5',num:'05',title:'新兴信息技术',color:'#8b5cf6',branches:[
+  {t:'人工智能',items:[['三要素：数据/算法/算力',1],['机器学习：用数据训练模型',1],'语音识别 / 语音合成','图像识别 / 人脸识别',['自然语言处理 / 机器翻译',1],'智能推荐','自动驾驶：感知+决策','不属于 AI：3D 打印、扫码结账'],
+    eg:{n:'135',q:'智能汽车能够自动识别交通标志、行人与车辆，规划行驶路线、实现自动跟车和泊车等。这些功能主要依赖于',o:['人工智能技术，特别是其感知环境、自主决策的能力','大数据技术，存储和处理海量的道路图像数据','多媒体技术，用于在车载屏幕上清晰显示导航和周围环境','云计算技术，为车辆计算提供强大的远程服务器支持'],a:'A',x:'识别、决策、规划属于人工智能的感知与自主决策能力。'}},
+  {t:'大数据',items:[['特征：大量/多样/高速/价值密度低',1],['处理流程：采集→存储→分析→应用',1],'个性化推送'],
+    eg:{n:'175',q:'短视频平台根据用户点赞、收藏的视频类型，持续推送相似内容，这属于以下哪种技术的应用',o:['大数据','数字孪生','区块链','元宇宙'],a:'A',x:'基于用户行为数据持续推送，是大数据（用户画像 + 推荐）的典型应用。'}},
+  {t:'云计算',items:[['按需服务、资源池化',1],['服务模式：IaaS / PaaS / SaaS',1],'云存储'],
+    eg:{n:'137',q:'“云存储”技术最核心的特点是',o:['需要专用硬件设备','数据可随时随地访问','存储容量固定不变','仅支持文本文件'],a:'B',x:'云存储通过网络按需访问，数据随时随地可用。'}},
+  {t:'数字孪生',items:['虚拟模型与物理实体同步','仿真、分析、控制'],
+    eg:{n:'17',q:'在智慧城市的建设中，城市管理者创建了一个与真实城市同步运行、实时反映交通流量、能耗和公共设施状态的虚拟城市模型。这个虚拟模型最主要的功能是',o:['作为城市宣传片，向公众展示未来城市的宏伟蓝图','在虚拟环境中，对城市规划方案、应急响应策略等进行模拟和优化，辅助科学决策','存储城市所有的历史档案和建筑图纸，方便管理人员随时查阅','自动控制城市中的所有红绿灯和水电开关，完全替代人工管理'],a:'B',x:'与真实实体同步的虚拟模型，用于模拟、优化、辅助决策，即数字孪生。'}},
+  {t:'新一代通信与导航',items:[['5G：高速率/低时延/大连接',1],['北斗：定位/导航/授时/短报文',1],['卫星互联网',1]],
+    eg:{n:'104',q:'北斗卫星导航系统提供定位服务，至少需要接收（　　）颗卫星的信号。',o:['1','2','3','4'],a:'D',x:'卫星定位需同时接收至少 4 颗卫星信号，才能解算经度、纬度、高度和时间。'}},
+  {t:'其他新技术',items:[['区块链：去中心化、不可篡改',1],'元宇宙',['VR / AR / MR',1],'3D 打印（增材制造）'],
+    eg:{n:'16',q:'随着虚拟现实、物联网和人工智能等技术的迅猛发展，智能化逐渐成为互联网创新的发展趋势。下列选项中没有体现智能技术的是',o:['人脸识别','智能驾驶','3D 打印','智能制造'],a:'C',x:'3D 打印属于增材制造技术，不含智能感知与决策。'}}
+]},
+{id:'m6',num:'06',title:'信息安全与自主可控',color:'#ef4444',branches:[
+  {t:'信息安全目标',s:1,items:['机密性','完整性','可用性']},
+  {t:'风险源',items:['弱密码 / 默认密码','钓鱼网站 / 陌生二维码','公共 Wi-Fi / 恶意程序',['病毒/木马/勒索软件',1],['社会工程学',1],'文件过期 / 数据泄露'],
+    eg:{n:'53',q:'个人在使用公共 Wi-Fi 时，最可能面临的直接风险是',o:['设备电池耗电加快','网络速度变慢','数据被监听或篡改','账号自动登录其他设备'],a:'C',x:'公共 Wi-Fi 可能被伪造或监听，导致数据被窃听、篡改。'}},
+  {t:'防护手段',items:['防火墙 / 杀毒软件','加密传输 / 加密算法（移位替换）',['对称与非对称加密',1],['身份认证：口令/生物/多因素',1],['权限管理 / 最小权限',1],'修改默认密码 / 固件升级 / 打补丁','数据备份','选用正规厂商设备'],
+    eg:{n:'174',q:'维护互联网安全，需要从自身做起，注重个人隐私信息和重要数据的保护。我们中学生可以做到的是',o:['为方便记忆，在所有网站和 APP 中设置相同的、包含自己生日的简单密码','收到包含可疑链接的邮件或消息时，不轻易点击，先核实来源','为了获取免费资源，在安全性未知的网站填写真实的个人身份信息进行注册','在公共场所或网吧等公用电脑上登录个人账号后，为了方便下次使用，选择“记住密码”'],a:'B',x:'不点可疑链接、先核实来源，是中学生可做到的安全习惯。'}},
+  {t:'隐私保护',items:['个人信息与行为数据','网络虚拟身份','数据最小化','不共享控制权限'],
+    eg:{n:'117',q:'智能音箱可能泄露的核心隐私信息是',o:['设备制造产地','用户语音对话与生活习惯数据','设备运行温度','网络连接速度'],a:'B',x:'智能音箱持续采集语音指令与对话，涉及用户生活习惯等隐私。'}},
+  {t:'自主可控',items:['掌握核心技术','开源鸿蒙 / 国产芯片 / 国产操作系统','保障国家安全'],
+    eg:{n:'13',q:'同学们在讨论“自主可控”的话题，下列同学的观点，最符合“自主可控”对我国网络安全的核心作用的是',o:['小华：自主可控就是要求我们不买外国产品','小丽：自主可控的核心在于掌握关键技术，其根本目的是避免在关键领域受制于人，从而保障国家安全','小明：自主可控主要是国家层面的事，我们中学生只要会用电脑、能上网就行了','小刚：只要我们的网络防火墙足够强大，是不是自主可控的技术都无所谓'],a:'B',x:'自主可控的核心是掌握关键技术，避免关键领域受制于人。'}},
+  {t:'法律法规与伦理',s:1,items:['《网络安全法》','《数据安全法》','《个人信息保护法》','知识产权与版权'],
+    eg:{n:'81',q:'在制作“中国大运河文化”数字作品时，小刚想引用一篇大运河相关的论文中的内容。正确的做法是',o:['直接复制粘贴全文，当作自己写的','复制粘贴，稍微改几个词','在引用处明确标注原作者和来源','把原文直接抄下来'],a:'C',x:'引用他人成果必须注明原作者与来源，尊重知识产权。'}}
+]},
+{id:'m7',num:'07',title:'综合题高频考点',color:'#f59e0b',branches:[
+  {t:'感知层',items:['传感器选型：加速度/超声波/毫米波雷达/光敏/温湿度','RFID 电子标签与读写器、无线射频','图像识别（车牌/人脸）'],
+    eg:{n:'综合 2(1)',q:'智慧交通系统利用摄像头实时监测路口车流量、识别车辆信息。该过程依赖的主要技术是',o:['图像识别技术','语音识别技术','云计算技术','指纹识别技术'],a:'A',x:'摄像头采集画面并识别车辆、车流量，属于图像识别。'}},
+  {t:'网络层',items:['通信选型：蓝牙/5G/卫星/ZigBee','北斗定位≥4 颗、短报文'],
+    eg:{n:'综合 2(2)',q:'在智能驾驶技术中，被作为车辆的“高精度三维感知之眼”，能为驾驶系统提供精确、可靠的环境三维信息，这个设备是',o:['卫星导航定位器','声音传感器','毫米波雷达','超声波传感器'],a:'C',x:'毫米波雷达可提供精确的三维环境感知，常用于智能驾驶。'}},
+  {t:'应用层',items:['语音识别与语音合成','MQTT 发布/订阅','阈值判断与自动决策'],
+    eg:{n:'综合 1(5)',q:'在 ETC 系统中，负责处理交易信息并发送相关指令的是',o:['电子标签','读写器','闸杆控制器','管理中心'],a:'D',x:'管理中心负责处理交易信息并下发控制指令。'}},
+  {t:'系统开发',items:['需求分析→…→迭代','原型验证可行性'],
+    eg:{n:'29',q:'搭建物联系统原型而非真正复杂场景的意义在于',o:['直接用于生产环境','替代完整的物联系统','检验、测试或演示系统功能','仅用于理论研究'],a:'C',x:'原型用于验证可行性、检验或演示系统功能。'}},
+  {t:'数据与安全',items:['数据加密与备份','隐私保护','异常数据判断'],
+    eg:{n:'综合 2(4)',q:'随着物联网技术在交通领域的广泛应用，城市交通变得更加智能、高效、安全，但同时也带来了挑战和风险。下列措施中，能够有效保护用户隐私、保障数据安全的是',o:['交通平台将用户出行数据共享给第三方广告公司','交通管理系统权限设置为所有工作人员均可查看数据','智能停车场公开显示所有车辆的车牌及停放记录','对采集的车主信息、行驶数据等数据进行加密、备份'],a:'D',x:'对采集的数据加密、备份，才能防止泄露与丢失。'}}
+]}
+];
+
+const LS='it-syllabus-v1';
+let saved={};
+try{saved=JSON.parse(localStorage.getItem(LS)||'{}')}catch(e){saved={}}
+const doneSet=new Set(saved.done||[]), colSet=new Set(saved.collapsed||[]), openSet=new Set(saved.open||[]);
+const state={q:''};
+const $=s=>document.querySelector(s);
+const content=$('#content'), nav=$('#nav'), input=$('#q');
+
+function save(){localStorage.setItem(LS,JSON.stringify({done:[...doneSet],collapsed:[...colSet],open:[...openSet]}))}
+function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+function hl(text,q){
+  if(!q)return esc(text);
+  const low=text.toLowerCase(); let out='',i=0;
+  while(true){const k=low.indexOf(q,i); if(k<0){out+=esc(text.slice(i));break}
+    out+=esc(text.slice(i,k))+'<mark>'+esc(text.slice(k,k+q.length))+'</mark>'; i=k+q.length}
+  return out;
+}
+function norm(it){return Array.isArray(it)?{t:it[0],s:1}:{t:it,s:0}}
+
+// nav
+nav.innerHTML='<a href="#top" class="active"><span class="dot" style="background:#c9cdd3"></span>总览</a>'+
+  MODULES.map(m=>`<a href="#${m.id}"><span class="dot" style="background:${m.color}"></span>${esc(m.title)}</a>`).join('');
+
+function egHTML(eg){
+  if(!eg)return '';
+  return `<li class="node egli"><div class="label eg" data-a="${eg.a}">
+    <div class="eg-h"><span class="eg-badge">例题</span><span>原题 ${esc(eg.n)}</span></div>
+    <div class="eg-q">${esc(eg.q)}</div>
+    <div class="eg-o">${eg.o.map((o,i)=>`<button type="button" data-i="${i}">${'ABCD'[i]}. ${esc(o)}</button>`).join('')}</div>
+    <div class="eg-a"><b>答案：${eg.a}</b>${eg.x?'　'+esc(eg.x):''}</div>
+  </div></li>`;
+}
+
+function branchHTML(m,i,b,q){
+  const key=m.id+':'+i;
+  const egHit=!!q&&b.eg&&b.eg.q.toLowerCase().includes(q);
+  const titleHit=(!!q&&b.t.toLowerCase().includes(q))||egHit;
+  const items=b.items.map(norm);
+  let shown=items;
+  if(q&&!titleHit){shown=items.filter(it=>it.t.toLowerCase().includes(q)); if(!shown.length)return ''}
+  const done=doneSet.has(key);
+  const col=!openSet.has(key)&&!q;
+  const leaves=shown.map(it=>`<li class="node leaf${it.s?' sup':''}"><div class="label leaf-label"><i class="dot"></i><span>${hl(it.t,q)}</span></div></li>`).join('');
+  return `<li class="node branch${done?' done':''}${col?' collapsed':''}" data-key="${key}">
+    <div class="label b-label">
+      <button class="caret" type="button" aria-label="折叠">▾</button>
+      <span class="txt">${hl(b.t,q)}${b.s?'<span class="tag">为题库中不存在，AI认为也可能会考</span>':''}</span>
+      <label class="chk" title="标记已掌握"><input type="checkbox"${done?' checked':''}></label>
+    </div>
+    <ul>${leaves}${egHTML(b.eg)}</ul>
+  </li>`;
+}
+
+function render(){
+  const q=state.q.trim().toLowerCase();
+  let html='';
+  for(const m of MODULES){
+    const branches=m.branches.map((b,i)=>branchHTML(m,i,b,q)).filter(Boolean);
+    if(!branches.length)continue;
+    const col=colSet.has(m.id)&&!q;
+    html+=`<section class="mod" id="${m.id}" style="--c:${m.color}">
+      <div class="tree-wrap"><ul class="tree-root"><li class="node module${col?' collapsed':''}">
+        <div class="label m-label">
+          <button class="caret" type="button" aria-label="折叠">▾</button>
+          <span class="mnum">${m.num}</span>
+          <span class="txt">${esc(m.title)}</span>
+          <span class="mmeta"></span>
+        </div>
+        <ul>${branches.join('')}</ul>
+      </li></ul></div>
+    </section>`;
+  }
+  content.innerHTML=html||'<div class="empty">没有匹配的考点，换个关键词试试</div>';
+  updateMeta();
+}
+
+function updateMeta(){
+  let done=0,total=0;
+  for(const m of MODULES){
+    const n=m.branches.length, d=m.branches.filter((b,i)=>doneSet.has(m.id+':'+i)).length;
+    total+=n; done+=d;
+    const el=document.querySelector('#'+m.id+' .mmeta');
+    if(el)el.textContent=`${d}/${n}`;
+  }
+  $('#doneN').textContent=done; $('#totalN').textContent=total;
+  $('#miniBar').style.width=(total?done/total*100:0)+'%';
+}
+
+content.addEventListener('click',e=>{
+  const opt=e.target.closest('.eg-o button');
+  if(opt){
+    const card=opt.closest('.eg');
+    if(card.classList.contains('revealed'))return;
+    const ans=card.dataset.a, pick='ABCD'[opt.dataset.i];
+    card.classList.add('revealed');
+    if(pick===ans){opt.classList.add('ok')}
+    else{
+      opt.classList.add('bad');
+      [...card.querySelectorAll('.eg-o button')].forEach(b=>{if('ABCD'[b.dataset.i]===ans)b.classList.add('ok')});
+    }
+    return;
+  }
+  if(e.target.closest('.eg'))return;
+  if(e.target.closest('.chk'))return;
+  const lab=e.target.closest('.label'); if(!lab)return;
+  const li=lab.parentElement, key=li.dataset.key;
+  if(key){
+    if(li.classList.toggle('collapsed'))openSet.delete(key); else openSet.add(key);
+  }else{
+    const mod=li.closest('section.mod').id;
+    if(li.classList.toggle('collapsed'))colSet.add(mod); else colSet.delete(mod);
+  }
+  save();
+});
+content.addEventListener('change',e=>{
+  if(!e.target.matches('.chk input'))return;
+  const li=e.target.closest('.branch'), key=li.dataset.key;
+  if(e.target.checked){doneSet.add(key);li.classList.add('done')}else{doneSet.delete(key);li.classList.remove('done')}
+  save(); updateMeta();
+});
+
+input.addEventListener('input',()=>{state.q=input.value;render()});
+$('#expandAll').addEventListener('click',()=>{
+  MODULES.forEach(m=>{colSet.delete(m.id); m.branches.forEach((b,i)=>openSet.add(m.id+':'+i))});
+  save(); render();
+});
+$('#collapseAll').addEventListener('click',()=>{
+  MODULES.forEach(m=>{colSet.add(m.id); m.branches.forEach((b,i)=>openSet.delete(m.id+':'+i))});
+  save(); render();
+});
+document.addEventListener('keydown',e=>{
+  if(e.key==='/'&&document.activeElement!==input){e.preventDefault();input.focus()}
+  if(e.key==='Escape'&&document.activeElement===input){input.value='';state.q='';render();input.blur()}
+});
+
+// scroll spy
+const links=[...nav.querySelectorAll('a')];
+let ticking=false;
+function spy(){
+  ticking=false;
+  const y=window.scrollY+140;
+  let cur='top';
+  document.querySelectorAll('main section[id]').forEach(s=>{if(s.offsetTop<=y)cur=s.id});
+  links.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+cur));
+}
+window.addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(spy)}},{passive:true});
+links.forEach(a=>a.addEventListener('click',()=>{links.forEach(x=>x.classList.remove('active'));a.classList.add('active')}));
+
+render();
+</script>
+</body>
+</html>
